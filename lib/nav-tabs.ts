@@ -6,5 +6,6 @@ export type NavTab = {
 export const NAV_TABS: NavTab[] = [
   { href: '/tracker', label: 'Tracker' },
   { href: '/watchlist', label: 'Watchlist' },
-  { href: '/qa-bank', label: 'QA Bank' },
+  { href: '/behavioral-qa', label: 'Behavioral' },
+  { href: '/technical-qa', label: 'Technical' },
 ]

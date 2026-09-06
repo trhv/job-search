@@ -1,6 +1,6 @@
 import { NextResponse } from 'next/server'
-import { createEntry, listEntries } from '@/lib/qa-bank/service'
-import type { QAEntryInput } from '@/lib/qa-bank/types'
+import { createEntry, listEntries } from '@/lib/technical-qa/service'
+import type { TechnicalEntryInput } from '@/lib/technical-qa/types'
 
 export async function GET() {
   const entries = await listEntries()
@@ -8,7 +8,7 @@ export async function GET() {
 }
 
 export async function POST(request: Request) {
-  const input = (await request.json()) as QAEntryInput
+  const input = (await request.json()) as TechnicalEntryInput
   const entry = await createEntry(input)
   return NextResponse.json(entry, { status: 201 })
 }

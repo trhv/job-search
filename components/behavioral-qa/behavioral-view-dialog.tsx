@@ -2,14 +2,14 @@
 
 import { Badge } from '@/components/ui/badge'
 import { Dialog, DialogContent, DialogHeader, DialogTitle } from '@/components/ui/dialog'
-import type { QAEntry } from '@/lib/qa-bank/types'
+import type { BehavioralEntry } from '@/lib/behavioral-qa/types'
 
 type Props = {
-  entry: QAEntry | null
+  entry: BehavioralEntry | null
   onOpenChange: (open: boolean) => void
 }
 
-export function QAViewDialog({ entry, onOpenChange }: Props) {
+export function BehavioralViewDialog({ entry, onOpenChange }: Props) {
   return (
     <Dialog open={entry !== null} onOpenChange={onOpenChange}>
       <DialogContent>

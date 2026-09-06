@@ -4,9 +4,9 @@ import path from 'path'
 import { afterEach, beforeEach, describe, expect, it } from 'vitest'
 import { createEntry, deleteEntry, listEntries, updateEntry } from './service'
 import { writeAll } from './storage'
-import type { QAEntry, QAEntryInput } from './types'
+import type { BehavioralEntry, BehavioralEntryInput } from './types'
 
-const baseInput: QAEntryInput = {
+const baseInput: BehavioralEntryInput = {
   question: 'What is a hash map?',
   answer: 'A key-value data structure with average O(1) lookup.',
   tags: ['technical'],
@@ -18,7 +18,7 @@ describe('qa-bank service', () => {
 
   beforeEach(async () => {
     dir = await mkdtemp(path.join(tmpdir(), 'qa-bank-service-'))
-    filePath = path.join(dir, 'qa-bank.json')
+    filePath = path.join(dir, 'behavioral-qa.json')
   })
 
   afterEach(async () => {
@@ -33,7 +33,7 @@ describe('qa-bank service', () => {
   })
 
   it('lists entries newest first', async () => {
-    const seed: QAEntry[] = [
+    const seed: BehavioralEntry[] = [
       {
         id: 'old',
         question: 'Old question',

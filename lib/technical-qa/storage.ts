@@ -1,13 +1,13 @@
 import { mkdir, readFile, writeFile } from 'fs/promises'
 import path from 'path'
-import type { QAEntry } from './types'
+import type { TechnicalEntry } from './types'
 
-const DEFAULT_DATA_FILE = path.join(process.cwd(), 'data', 'qa-bank.json')
+const DEFAULT_DATA_FILE = path.join(process.cwd(), 'data', 'technical-qa.json')
 
-export async function readAll(filePath: string = DEFAULT_DATA_FILE): Promise<QAEntry[]> {
+export async function readAll(filePath: string = DEFAULT_DATA_FILE): Promise<TechnicalEntry[]> {
   try {
     const raw = await readFile(filePath, 'utf-8')
-    return JSON.parse(raw) as QAEntry[]
+    return JSON.parse(raw) as TechnicalEntry[]
   } catch (error) {
     if ((error as NodeJS.ErrnoException).code === 'ENOENT') {
       await writeAll([], filePath)
@@ -18,7 +18,7 @@ export async function readAll(filePath: string = DEFAULT_DATA_FILE): Promise<QAE
 }
 
 export async function writeAll(
-  entries: QAEntry[],
+  entries: TechnicalEntry[],
   filePath: string = DEFAULT_DATA_FILE,
 ): Promise<void> {
   await mkdir(path.dirname(filePath), { recursive: true })

@@ -4,19 +4,19 @@ import { Eye, Pencil, Trash2 } from 'lucide-react'
 import { useState } from 'react'
 import { Badge } from '@/components/ui/badge'
 import { Button } from '@/components/ui/button'
-import type { QAEntry } from '@/lib/qa-bank/types'
-import { QAViewDialog } from './qa-view-dialog'
+import type { BehavioralEntry } from '@/lib/behavioral-qa/types'
+import { BehavioralViewDialog } from './behavioral-view-dialog'
 
 const ANSWER_CLAMP_THRESHOLD = 240
 
 type Props = {
-  entries: QAEntry[]
-  onEdit: (entry: QAEntry) => void
-  onDelete: (entry: QAEntry) => void
+  entries: BehavioralEntry[]
+  onEdit: (entry: BehavioralEntry) => void
+  onDelete: (entry: BehavioralEntry) => void
 }
 
-export function QAEntryList({ entries, onEdit, onDelete }: Props) {
-  const [viewingEntry, setViewingEntry] = useState<QAEntry | null>(null)
+export function BehavioralEntryList({ entries, onEdit, onDelete }: Props) {
+  const [viewingEntry, setViewingEntry] = useState<BehavioralEntry | null>(null)
 
   if (entries.length === 0) {
     return <p className="text-sm text-muted-foreground">No questions yet.</p>
@@ -25,7 +25,7 @@ export function QAEntryList({ entries, onEdit, onDelete }: Props) {
   return (
     <div className="flex flex-col gap-3">
       {entries.map((entry) => (
-        <QAEntryRow
+        <BehavioralEntryRow
           key={entry.id}
           entry={entry}
           onView={setViewingEntry}
@@ -33,7 +33,7 @@ export function QAEntryList({ entries, onEdit, onDelete }: Props) {
           onDelete={onDelete}
         />
       ))}
-      <QAViewDialog
+      <BehavioralViewDialog
         entry={viewingEntry}
         onOpenChange={(open) => !open && setViewingEntry(null)}
       />
@@ -41,16 +41,16 @@ export function QAEntryList({ entries, onEdit, onDelete }: Props) {
   )
 }
 
-function QAEntryRow({
+function BehavioralEntryRow({
   entry,
   onView,
   onEdit,
   onDelete,
 }: {
-  entry: QAEntry
-  onView: (entry: QAEntry) => void
-  onEdit: (entry: QAEntry) => void
-  onDelete: (entry: QAEntry) => void
+  entry: BehavioralEntry
+  onView: (entry: BehavioralEntry) => void
+  onEdit: (entry: BehavioralEntry) => void
+  onDelete: (entry: BehavioralEntry) => void
 }) {
   const isLong = entry.answer.length > ANSWER_CLAMP_THRESHOLD
 

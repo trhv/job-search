@@ -11,17 +11,6 @@
     "updatedAt": "2026-08-10T09:00:00.000Z"
   },
   {
-    "id": "c2a2b2c0-0002-4b22-9b22-000000000002",
-    "question": "How would you design a rate limiter for a public API?",
-    "answer": "Token bucket per API key, stored in Redis with TTL-based refill. Discuss trade-offs vs. sliding window log (memory) and fixed window (burst at boundary). Mention distributed consistency if rate limiter runs on multiple nodes.",
-    "tags": [
-      "system-design",
-      "technical"
-    ],
-    "createdAt": "2026-08-12T09:00:00.000Z",
-    "updatedAt": "2026-08-12T09:00:00.000Z"
-  },
-  {
     "id": "c2a2b2c0-0003-4b22-9b22-000000000003",
     "question": "What maritime/CV experience do you have relevant to Orca AI?",
     "answer": "No direct maritime background, but strong backend experience with data pipelines processing high-volume sensor/telemetry streams — draw the parallel to AIS/radar data ingestion. Emphasize willingness to learn domain specifics.",

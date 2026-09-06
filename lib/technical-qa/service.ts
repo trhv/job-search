@@ -1,19 +1,19 @@
 import { randomUUID } from 'crypto'
 import { readAll, writeAll } from './storage'
-import type { QAEntry, QAEntryInput } from './types'
+import type { TechnicalEntry, TechnicalEntryInput } from './types'
 
-function sortEntries(entries: QAEntry[]): QAEntry[] {
+function sortEntries(entries: TechnicalEntry[]): TechnicalEntry[] {
   return [...entries].sort((a, b) => b.createdAt.localeCompare(a.createdAt))
 }
 
-export async function listEntries(filePath?: string): Promise<QAEntry[]> {
+export async function listEntries(filePath?: string): Promise<TechnicalEntry[]> {
   return sortEntries(await readAll(filePath))
 }
 
-export async function createEntry(input: QAEntryInput, filePath?: string): Promise<QAEntry> {
+export async function createEntry(input: TechnicalEntryInput, filePath?: string): Promise<TechnicalEntry> {
   const entries = await readAll(filePath)
   const now = new Date().toISOString()
-  const entry: QAEntry = {
+  const entry: TechnicalEntry = {
     ...input,
     id: randomUUID(),
     createdAt: now,
@@ -26,15 +26,15 @@ export async function createEntry(input: QAEntryInput, filePath?: string): Promi
 
 export async function updateEntry(
   id: string,
-  input: Partial<QAEntryInput>,
+  input: Partial<TechnicalEntryInput>,
   filePath?: string,
-): Promise<QAEntry | null> {
+): Promise<TechnicalEntry | null> {
   const entries = await readAll(filePath)
   const index = entries.findIndex((entry) => entry.id === id)
   if (index === -1) return null
 
   const existing = entries[index]
-  const updated: QAEntry = {
+  const updated: TechnicalEntry = {
     ...existing,
     ...input,
     updatedAt: new Date().toISOString(),

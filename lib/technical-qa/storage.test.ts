@@ -3,7 +3,7 @@ import { tmpdir } from 'os'
 import path from 'path'
 import { afterEach, beforeEach, describe, expect, it } from 'vitest'
 import { readAll, writeAll } from './storage'
-import type { QAEntry } from './types'
+import type { TechnicalEntry } from './types'
 
 describe('qa-bank storage', () => {
   let dir: string
@@ -11,7 +11,7 @@ describe('qa-bank storage', () => {
 
   beforeEach(async () => {
     dir = await mkdtemp(path.join(tmpdir(), 'qa-bank-test-'))
-    filePath = path.join(dir, 'qa-bank.json')
+    filePath = path.join(dir, 'technical-qa.json')
   })
 
   afterEach(async () => {
@@ -24,7 +24,7 @@ describe('qa-bank storage', () => {
   })
 
   it('round-trips entries through write and read', async () => {
-    const entry: QAEntry = {
+    const entry: TechnicalEntry = {
       id: '1',
       question: 'What is a hash map?',
       answer: 'A key-value data structure with average O(1) lookup.',
