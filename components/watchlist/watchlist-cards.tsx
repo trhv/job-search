@@ -1,0 +1,103 @@
+'use client'
+
+import { ExternalLink, Pencil, Trash2 } from 'lucide-react'
+import { Button } from '@/components/ui/button'
+import { cn } from '@/lib/utils'
+import type { Priority, WatchlistEntry } from '@/lib/watchlist/types'
+
+const PRIORITY_META: Record<Priority, { label: string; colorClass: string }> = {
+  high: { label: 'High', colorClass: 'text-brass' },
+  medium: { label: 'Medium', colorClass: 'text-primary' },
+  low: { label: 'Low', colorClass: 'text-phosphor' },
+}
+
+function PriorityPill({ priority }: { priority: Priority }) {
+  const { label, colorClass } = PRIORITY_META[priority]
+  return (
+    <span
+      className={cn(
+        'shrink-0 rounded-[2px] border border-current px-2 py-[3px] font-mono text-[0.65rem] uppercase tracking-[0.08em]',
+        colorClass,
+      )}
+    >
+      {label}
+    </span>
+  )
+}
+
+function LinkChip({ href, children }: { href: string; children: React.ReactNode }) {
+  return (
+    <a
+      href={href}
+      target="_blank"
+      rel="noopener noreferrer"
+      className="inline-flex items-center gap-1 rounded-[2px] border border-(--rule) bg-background px-[9px] py-1 font-mono text-[0.72rem] text-foreground transition-colors hover:border-(--rule-strong)"
+    >
+      {children}
+      <ExternalLink className="size-3" />
+    </a>
+  )
+}
+
+type Props = {
+  entries: WatchlistEntry[]
+  onEdit: (entry: WatchlistEntry) => void
+  onDelete: (entry: WatchlistEntry) => void
+}
+
+export function WatchlistCards({ entries, onEdit, onDelete }: Props) {
+  if (entries.length === 0) {
+    return (
+      <div className="flex flex-col items-center gap-1 rounded-2xl border border-dashed border-border py-16 text-center">
+        <p className="text-sm font-medium text-foreground">No companies yet</p>
+        <p className="text-sm text-muted-foreground">
+          Add a company you&apos;d like to check for openings later.
+        </p>
+      </div>
+    )
+  }
+
+  return (
+    <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
+      {entries.map((entry) => (
+        <div
+          key={entry.id}
+          className="nautical-card group relative rounded-[4px] border border-(--rule) bg-card px-[22px] pt-[22px] pb-5 text-foreground shadow-(--hw-shadow) transition-colors duration-150 hover:border-(--rule-strong)"
+        >
+          <div className="mb-2.5 flex items-center justify-between gap-2.5">
+            <h3 className="text-xl leading-none font-bold tracking-[0.01em] uppercase">
+              {entry.companyName}
+            </h3>
+            <PriorityPill priority={entry.priority} />
+          </div>
+
+          {(entry.websiteUrl || entry.careersUrl) && (
+            <div className="mb-3 flex flex-wrap gap-1.5">
+              {entry.websiteUrl && <LinkChip href={entry.websiteUrl}>Website</LinkChip>}
+              {entry.careersUrl && <LinkChip href={entry.careersUrl}>Careers</LinkChip>}
+            </div>
+          )}
+
+          {entry.whyInterested && (
+            <p className="mb-3 max-w-[48ch] border-l-[3px] border-brass py-0.5 pl-3.5 text-sm text-muted-foreground">
+              {entry.whyInterested}
+            </p>
+          )}
+
+          {entry.notes && (
+            <p className="max-w-[48ch] text-[0.93rem] text-muted-foreground">{entry.notes}</p>
+          )}
+
+          <div className="mt-3 flex justify-end gap-1 opacity-0 transition-opacity group-hover:opacity-100 focus-within:opacity-100">
+            <Button variant="ghost" size="icon-sm" onClick={() => onEdit(entry)} aria-label="Edit">
+              <Pencil className="size-3.5" />
+            </Button>
+            <Button variant="ghost" size="icon-sm" onClick={() => onDelete(entry)} aria-label="Delete">
+              <Trash2 className="size-3.5" />
+            </Button>
+          </div>
+        </div>
+      ))}
+    </div>
+  )
+}

@@ -1,0 +1,28 @@
+[
+  {
+    "companyName": "Orca AI",
+    "priority": "high",
+    "websiteUrl": "https://orca-ai.io",
+    "careersUrl": "https://orca-ai.io/careers",
+    "whyInterested": "Maritime AI, computer vision for shipping safety — exactly the domain I want to work in.",
+    "id": "547f28a9-e56d-4886-aae7-af2132c9731d",
+    "createdAt": "2026-09-03T18:24:34.648Z",
+    "updatedAt": "2026-09-03T18:24:34.648Z"
+  },
+  {
+    "companyName": "Shipwell Analytics",
+    "priority": "medium",
+    "websiteUrl": "https://example.com",
+    "notes": "Referral from a former colleague.",
+    "id": "b2247563-a13a-45b1-ad90-3769914bc276",
+    "createdAt": "2026-09-03T18:24:34.659Z",
+    "updatedAt": "2026-09-03T18:24:34.659Z"
+  },
+  {
+    "companyName": "Blue Horizon Logistics",
+    "priority": "low",
+    "id": "4c2bd7ef-4883-4c21-a76a-6751bd00a531",
+    "createdAt": "2026-09-03T18:24:34.667Z",
+    "updatedAt": "2026-09-03T18:24:34.667Z"
+  }
+]
