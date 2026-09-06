@@ -1,0 +1,183 @@
+[
+  {
+    "id": "b1e1a1b0-0001-4a11-8a11-000000000001",
+    "companyName": "Orca AI",
+    "roleTitle": "Backend Engineer",
+    "jobPostingUrl": "https://orca-ai.io/careers/backend-engineer",
+    "currentStage": "Screen",
+    "stageHistory": [
+      {
+        "stage": "Applied",
+        "enteredAt": "2026-08-20T09:00:00.000Z"
+      },
+      {
+        "stage": "Screen",
+        "enteredAt": "2026-08-25T09:00:00.000Z"
+      },
+      {
+        "stage": "Interview",
+        "enteredAt": "2026-09-02T09:00:00.000Z"
+      },
+      {
+        "stage": "Screen",
+        "enteredAt": "2026-09-06T06:18:30.060Z"
+      }
+    ],
+    "workMode": "hybrid",
+    "companySize": "startup",
+    "techStack": [
+      "python",
+      "aws",
+      "computer-vision"
+    ],
+    "referralSource": "referral",
+    "notes": "Maritime AI, computer vision focus. Panel round scheduled.",
+    "createdAt": "2026-08-20T09:00:00.000Z",
+    "updatedAt": "2026-09-06T06:18:30.060Z"
+  },
+  {
+    "id": "b1e1a1b0-0002-4a11-8a11-000000000002",
+    "companyName": "Stripe",
+    "roleTitle": "Software Engineer, Infrastructure",
+    "jobPostingUrl": "https://stripe.com/jobs/infrastructure-engineer",
+    "currentStage": "Applied",
+    "stageHistory": [
+      {
+        "stage": "Applied",
+        "enteredAt": "2026-09-01T14:30:00.000Z"
+      }
+    ],
+    "workMode": "remote",
+    "companySize": "large",
+    "techStack": [
+      "ruby",
+      "go",
+      "kubernetes"
+    ],
+    "referralSource": "job-board",
+    "createdAt": "2026-09-01T14:30:00.000Z",
+    "updatedAt": "2026-09-01T14:30:00.000Z"
+  },
+  {
+    "id": "b1e1a1b0-0003-4a11-8a11-000000000003",
+    "companyName": "Vercel",
+    "roleTitle": "Full Stack Engineer",
+    "currentStage": "Interview",
+    "stageHistory": [
+      {
+        "stage": "Applied",
+        "enteredAt": "2026-08-28T10:00:00.000Z"
+      },
+      {
+        "stage": "Screen",
+        "enteredAt": "2026-09-03T10:00:00.000Z"
+      },
+      {
+        "stage": "Interview",
+        "enteredAt": "2026-09-06T06:18:28.084Z"
+      }
+    ],
+    "workMode": "remote",
+    "companySize": "mid",
+    "techStack": [
+      "typescript",
+      "next.js"
+    ],
+    "referralSource": "linkedin",
+    "notes": "Recruiter call went well, waiting on tech screen scheduling.",
+    "createdAt": "2026-08-28T10:00:00.000Z",
+    "updatedAt": "2026-09-06T06:18:28.084Z"
+  },
+  {
+    "id": "b1e1a1b0-0004-4a11-8a11-000000000004",
+    "companyName": "Datadog",
+    "roleTitle": "Senior Backend Engineer",
+    "jobPostingUrl": "https://careers.datadoghq.com/senior-backend-engineer",
+    "currentStage": "Offer",
+    "stageHistory": [
+      {
+        "stage": "Applied",
+        "enteredAt": "2026-08-01T09:00:00.000Z"
+      },
+      {
+        "stage": "Screen",
+        "enteredAt": "2026-08-05T09:00:00.000Z"
+      },
+      {
+        "stage": "Interview",
+        "enteredAt": "2026-08-15T09:00:00.000Z"
+      },
+      {
+        "stage": "Offer",
+        "enteredAt": "2026-08-30T09:00:00.000Z"
+      }
+    ],
+    "workMode": "hybrid",
+    "companySize": "large",
+    "techStack": [
+      "go",
+      "postgres",
+      "aws"
+    ],
+    "referralSource": "recruiter-outreach",
+    "notes": "Offer received, negotiating comp. Deadline to respond: Sep 12.",
+    "createdAt": "2026-08-01T09:00:00.000Z",
+    "updatedAt": "2026-08-30T09:00:00.000Z"
+  },
+  {
+    "id": "b1e1a1b0-0005-4a11-8a11-000000000005",
+    "companyName": "SmallCo Robotics",
+    "roleTitle": "Backend Engineer",
+    "currentStage": "Rejected",
+    "stageHistory": [
+      {
+        "stage": "Applied",
+        "enteredAt": "2026-07-15T09:00:00.000Z"
+      },
+      {
+        "stage": "Screen",
+        "enteredAt": "2026-07-20T09:00:00.000Z"
+      },
+      {
+        "stage": "Rejected",
+        "enteredAt": "2026-07-28T09:00:00.000Z"
+      }
+    ],
+    "workMode": "onsite",
+    "companySize": "startup",
+    "techStack": [
+      "python",
+      "ros"
+    ],
+    "referralSource": "company-site",
+    "notes": "Passed on senior backend requirement.",
+    "createdAt": "2026-07-15T09:00:00.000Z",
+    "updatedAt": "2026-07-28T09:00:00.000Z"
+  },
+  {
+    "id": "b1e1a1b0-0006-4a11-8a11-000000000006",
+    "companyName": "Notion",
+    "roleTitle": "Backend Engineer",
+    "currentStage": "Ghosted",
+    "stageHistory": [
+      {
+        "stage": "Applied",
+        "enteredAt": "2026-07-01T09:00:00.000Z"
+      },
+      {
+        "stage": "Screen",
+        "enteredAt": "2026-07-10T09:00:00.000Z"
+      }
+    ],
+    "workMode": "remote",
+    "companySize": "mid",
+    "techStack": [
+      "typescript",
+      "postgres"
+    ],
+    "referralSource": "linkedin",
+    "notes": "No response after initial recruiter screen, 6+ weeks.",
+    "createdAt": "2026-07-01T09:00:00.000Z",
+    "updatedAt": "2026-07-10T09:00:00.000Z"
+  }
+]

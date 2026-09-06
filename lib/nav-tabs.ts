@@ -3,4 +3,7 @@ export type NavTab = {
   label: string
 }
 
-export const NAV_TABS: NavTab[] = [{ href: '/watchlist', label: 'Watchlist' }]
+export const NAV_TABS: NavTab[] = [
+  { href: '/tracker', label: 'Tracker' },
+  { href: '/watchlist', label: 'Watchlist' },
+]
