@@ -15,6 +15,16 @@ generation, and interview prep, built one feature at a time.
 
 - `TECH_DECISIONS.md` — locked-in stack decisions for the whole app
 
+## Getting started (fresh clone)
+
+1. `pnpm install` (needs pnpm — package.json pins `pnpm@11.25.0`; corepack
+   handles this automatically if enabled, else `npm i -g pnpm`)
+2. `pnpm dev`
+3. open http://localhost:3000
+
+No env vars, no DB setup — `data/*.json` files auto-create on first
+read/write.
+
 ## Commands
 
 - `pnpm dev` — run dev server (http://localhost:3000)
