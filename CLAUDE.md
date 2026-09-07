@@ -4,38 +4,69 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Status
 
-Pre-implementation. No code exists yet — only planning docs. There are
-no build/lint/test commands until the first feature is scaffolded.
+Implemented: Application Tracker, Interview Prep (+ company research),
+QA Bank (behavioral + technical), Company Watchlist, Dashboard.
+Not yet built: Doc Generation, Job Discovery.
 
 ## Repo purpose
 
 Personal job-search app: application tracker, job discovery, resume/cover-letter
 generation, and interview prep, built one feature at a time.
 
-- `FEATURES.md` — full feature list, grouped by sub-project, with the
-  agreed build order and rationale
 - `TECH_DECISIONS.md` — locked-in stack decisions for the whole app
+
+## Commands
+
+- `pnpm dev` — run dev server (http://localhost:3000)
+- `pnpm build` / `pnpm start` — production build / run
+- `pnpm lint` — ESLint
+- `pnpm test` — run all tests (Vitest, single run, not watch)
+- `pnpm test <path>` — run one test file, e.g. `pnpm test lib/tracker/storage.test.ts`
+- `pnpm test -t "<name>"` — run tests matching a name
 
 ## Locked-in stack (see TECH_DECISIONS.md for full detail)
 
-- Next.js (TypeScript) — single app, frontend + API routes, local-only, no auth
-- Storage: flat JSON files, no schema validation library (plain TS types)
+- Next.js (App Router, TypeScript) — single app, frontend + API routes, local-only, no auth
+- Storage: flat JSON files under `data/`, no schema validation library (plain TS types, trust the data)
 - pnpm, Vitest
-- Tailwind CSS + shadcn/ui
+- Tailwind CSS + shadcn/ui, `@dnd-kit/core` for the tracker's drag-and-drop kanban board
 
 ## Build order
 
-Follow the order in `FEATURES.md`: Application Tracker → Interview Prep →
-Doc Generation → Job Discovery → Cross-cutting. Each sub-project gets its
+Remaining: Doc Generation → Job Discovery. Each sub-project gets its
 own design/spec before implementation (see superpowers:brainstorming
-workflow already used to produce the two docs above).
+workflow used for prior features).
 
-<!-- BEGIN:nextjs-agent-rules -->
+## Architecture
 
-# This is NOT the Next.js you know
+Each feature is a vertical slice under `lib/<feature>/`, with three layers:
 
-This version has breaking changes — APIs, conventions, and file structure may all differ from your training data. Read the relevant guide in `node_modules/next/dist/docs/` (resolved from this file's directory; in monorepos the `next` package may not be visible from the repo root) before writing any code. Heed deprecation notices.
+- `storage.ts` — reads/writes one JSON file in `data/`. Every function takes an
+  optional `filePath` override (defaults to the real data file), which is how
+  tests isolate themselves (write to a temp dir instead of mocking). A missing
+  file is initialized to `[]`; malformed JSON throws rather than silently
+  discarding data.
+- `service.ts` — business logic (sorting, timestamps, stage-history tracking,
+  ID generation via `randomUUID()`). Also takes an optional `filePath`, passed
+  straight through to storage.
+- `types.ts` — plain TS types for the entity plus an `Input` variant (omits
+  `id`/`createdAt`/`updatedAt`).
 
-This block is written and re-added by `next dev` — verify at `node_modules/next/dist/server/lib/generate-agent-files.js`. Removing it from a diff only re-creates the uncommitted change; committing it with your work keeps the tree clean.
+`app/api/<feature>/route.ts` (+ `[id]/route.ts`) are thin wrappers calling the
+service layer and returning `NextResponse.json(...)`. Pages under `app/<feature>/`
+and components under `components/<feature>/` consume those API routes.
 
-<!-- END:nextjs-agent-rules -->
+There is no database and no ORM — cross-feature references are plain string IDs
+(e.g. `InterviewRound.trackerEntryId` points at a `TrackerEntry.id`). Nothing
+enforces referential integrity; consumers that join across features (e.g.
+`lib/dashboard/service.ts`) do it themselves by reading multiple JSON files and
+building lookup maps in memory (see `getDashboardSummary`).
+
+Interview Prep is nested under the tracker entry it belongs to: routed at
+`app/interview-prep/[trackerEntryId]/`, not listed in top-level nav
+(`lib/nav-tabs.ts`) — it's reached from a tracker entry, not the nav bar.
+
+The Dashboard (`lib/dashboard/service.ts`) is purely a read-side aggregator: it
+imports the `service`/`storage` list functions of every other feature, computes
+stage counts, upcoming interviews (next 7 days), and a weekly digest (last 7
+days), and returns one `DashboardSummary`. It owns no data of its own.
