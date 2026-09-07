@@ -1,8 +1,9 @@
 'use client'
 
 import { useDraggable } from '@dnd-kit/core'
-import { ExternalLink, Pencil, Trash2 } from 'lucide-react'
-import { Button } from '@/components/ui/button'
+import { ExternalLink, MessageSquareText, Pencil, Trash2 } from 'lucide-react'
+import Link from 'next/link'
+import { Button, buttonVariants } from '@/components/ui/button'
 import { Badge } from '@/components/ui/badge'
 import type { TrackerEntry } from '@/lib/tracker/types'
 
@@ -55,6 +56,14 @@ export function TrackerCard({ entry, onEdit, onDelete }: Props) {
       )}
 
       <div className="mt-2 flex justify-end gap-1 opacity-0 transition-opacity group-hover:opacity-100 focus-within:opacity-100">
+        <Link
+          href={`/interview-prep/${entry.id}`}
+          aria-label="Interview prep"
+          onPointerDown={(e) => e.stopPropagation()}
+          className={buttonVariants({ variant: 'ghost', size: 'icon-sm' })}
+        >
+          <MessageSquareText className="size-3.5" />
+        </Link>
         <Button
           variant="ghost"
           size="icon-sm"
