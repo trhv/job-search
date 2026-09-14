@@ -106,4 +106,42 @@ describe('links service', () => {
     const result = await refetchEntry('missing-id', filePath)
     expect(result).toBeNull()
   })
+
+  it('does not lose data when two createEntry calls race (read happens after fetch resolves)', async () => {
+    let resolveFirst!: (value: Awaited<ReturnType<typeof fetchMetadata>>) => void
+    let resolveSecond!: (value: Awaited<ReturnType<typeof fetchMetadata>>) => void
+    vi.mocked(fetchMetadata)
+      .mockImplementationOnce(() => new Promise((resolve) => (resolveFirst = resolve)))
+      .mockImplementationOnce(() => new Promise((resolve) => (resolveSecond = resolve)))
+
+    const firstCall = createEntry({ url: 'https://first.com' }, filePath)
+    const secondCall = createEntry({ url: 'https://second.com' }, filePath)
+
+    // Second call's fetch resolves (and writes) before the first's, simulating
+    // two concurrent requests completing out of order.
+    resolveSecond({ title: 'Second' })
+    await secondCall
+    resolveFirst({ title: 'First' })
+    await firstCall
+
+    const entries = await listEntries(filePath)
+    expect(entries).toHaveLength(2)
+    expect(entries.map((e) => e.url).sort()).toEqual(['https://first.com', 'https://second.com'])
+  })
+
+  it('returns null from refetchEntry if the entry is deleted while metadata is being fetched', async () => {
+    vi.mocked(fetchMetadata).mockResolvedValueOnce(null)
+    const entry = await createEntry({ url: 'https://example.com' }, filePath)
+
+    vi.mocked(fetchMetadata).mockImplementationOnce(async () => {
+      // Simulate a concurrent delete completing while this fetch is in flight.
+      await deleteEntry(entry.id, filePath)
+      return { title: 'Should not persist' }
+    })
+
+    const result = await refetchEntry(entry.id, filePath)
+
+    expect(result).toBeNull()
+    expect(await listEntries(filePath)).toEqual([])
+  })
 })

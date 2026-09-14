@@ -9,9 +9,9 @@ export async function listEntries(filePath?: string): Promise<LinkEntry[]> {
 }
 
 export async function createEntry(input: LinkEntryInput, filePath?: string): Promise<LinkEntry> {
-  const entries = await readAll(filePath)
   const now = new Date().toISOString()
   const metadata = await fetchMetadata(input.url)
+  const entries = await readAll(filePath)
 
   const entry: LinkEntry = {
     id: randomUUID(),
@@ -40,11 +40,16 @@ export async function deleteEntry(id: string, filePath?: string): Promise<boolea
 }
 
 export async function refetchEntry(id: string, filePath?: string): Promise<LinkEntry | null> {
+  const existing = await readAll(filePath)
+  const found = existing.find((entry) => entry.id === id)
+  if (!found) return null
+
+  const metadata = await fetchMetadata(found.url)
+
   const entries = await readAll(filePath)
   const index = entries.findIndex((entry) => entry.id === id)
   if (index === -1) return null
 
-  const metadata = await fetchMetadata(entries[index].url)
   const updated: LinkEntry = {
     ...entries[index],
     title: metadata?.title,
