@@ -1,0 +1,109 @@
+import { mkdtemp, rm } from 'fs/promises'
+import { tmpdir } from 'os'
+import path from 'path'
+import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
+import { createEntry, deleteEntry, listEntries, refetchEntry } from './service'
+import { writeAll } from './storage'
+import type { LinkEntry } from './types'
+
+vi.mock('./metadata', () => ({
+  fetchMetadata: vi.fn(),
+}))
+import { fetchMetadata } from './metadata'
+
+describe('links service', () => {
+  let dir: string
+  let filePath: string
+
+  beforeEach(async () => {
+    dir = await mkdtemp(path.join(tmpdir(), 'links-service-'))
+    filePath = path.join(dir, 'links.json')
+    vi.mocked(fetchMetadata).mockReset()
+  })
+
+  afterEach(async () => {
+    await rm(dir, { recursive: true, force: true })
+  })
+
+  it('creates an entry with fetched metadata', async () => {
+    vi.mocked(fetchMetadata).mockResolvedValue({
+      title: 'Title',
+      description: 'Desc',
+      imageUrl: 'https://example.com/img.png',
+    })
+
+    const entry = await createEntry({ url: 'https://example.com' }, filePath)
+
+    expect(entry.id).toBeTruthy()
+    expect(entry.createdAt).toBe(entry.updatedAt)
+    expect(entry.title).toBe('Title')
+    expect(entry.fetchFailed).toBeFalsy()
+  })
+
+  it('creates an entry with fetchFailed=true when metadata fetch fails, and still saves it', async () => {
+    vi.mocked(fetchMetadata).mockResolvedValue(null)
+
+    const entry = await createEntry({ url: 'https://example.com' }, filePath)
+
+    expect(entry.url).toBe('https://example.com')
+    expect(entry.fetchFailed).toBe(true)
+    expect(entry.title).toBeUndefined()
+    expect(await listEntries(filePath)).toHaveLength(1)
+  })
+
+  it('lists entries newest first', async () => {
+    const seed: LinkEntry[] = [
+      {
+        id: 'old',
+        url: 'https://old.com',
+        createdAt: '2026-01-01T00:00:00.000Z',
+        updatedAt: '2026-01-01T00:00:00.000Z',
+      },
+      {
+        id: 'new',
+        url: 'https://new.com',
+        createdAt: '2026-01-02T00:00:00.000Z',
+        updatedAt: '2026-01-02T00:00:00.000Z',
+      },
+    ]
+    await writeAll(seed, filePath)
+
+    const entries = await listEntries(filePath)
+
+    expect(entries.map((e) => e.id)).toEqual(['new', 'old'])
+  })
+
+  it('deletes an entry', async () => {
+    vi.mocked(fetchMetadata).mockResolvedValue(null)
+    const entry = await createEntry({ url: 'https://example.com' }, filePath)
+
+    const deleted = await deleteEntry(entry.id, filePath)
+
+    expect(deleted).toBe(true)
+    expect(await listEntries(filePath)).toEqual([])
+  })
+
+  it('returns false when deleting an unknown id', async () => {
+    const deleted = await deleteEntry('missing-id', filePath)
+    expect(deleted).toBe(false)
+  })
+
+  it('refetches metadata for an existing entry, clearing fetchFailed on success', async () => {
+    vi.mocked(fetchMetadata).mockResolvedValueOnce(null)
+    const entry = await createEntry({ url: 'https://example.com' }, filePath)
+    expect(entry.fetchFailed).toBe(true)
+
+    vi.mocked(fetchMetadata).mockResolvedValueOnce({ title: 'Now Works' })
+    const updated = await refetchEntry(entry.id, filePath)
+
+    expect(updated?.fetchFailed).toBeFalsy()
+    expect(updated?.title).toBe('Now Works')
+    expect(updated?.id).toBe(entry.id)
+    expect(updated?.createdAt).toBe(entry.createdAt)
+  })
+
+  it('returns null when refetching an unknown id', async () => {
+    const result = await refetchEntry('missing-id', filePath)
+    expect(result).toBeNull()
+  })
+})
