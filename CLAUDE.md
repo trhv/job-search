@@ -5,8 +5,11 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 ## Status
 
 Implemented: Application Tracker, Interview Prep (+ company research),
-QA Bank (behavioral + technical), Company Watchlist, Dashboard.
+QA Bank (behavioral + technical), Company Watchlist, Links, Dashboard.
 Not yet built: Doc Generation, Job Discovery.
+
+Design specs for past features live in `docs/superpowers/specs/`. `README.md`
+is the untouched create-next-app boilerplate — ignore it.
 
 ## Repo purpose
 
@@ -23,7 +26,8 @@ generation, and interview prep, built one feature at a time.
 3. open http://localhost:3000
 
 No env vars, no DB setup — `data/*.json` files auto-create on first
-read/write.
+read/write. Note the data files are tracked in git, so running the app locally
+produces diffs in `data/` — don't stage those unless intended.
 
 ## Commands
 
@@ -64,7 +68,22 @@ Each feature is a vertical slice under `lib/<feature>/`, with three layers:
 
 `app/api/<feature>/route.ts` (+ `[id]/route.ts`) are thin wrappers calling the
 service layer and returning `NextResponse.json(...)`. Pages under `app/<feature>/`
-and components under `components/<feature>/` consume those API routes.
+and components under `components/<feature>/` consume those API routes. Route
+tests (`app/api/**/route.test.ts`) are the exception to the no-mocking rule:
+they `vi.mock` the feature's service module and test only request
+parsing/status codes. `@/` resolves to the repo root (tsconfig + vitest).
+
+Adding a top-level feature: new slice in `lib/`, API routes, page, components,
+and an entry in `NAV_TABS` (`lib/nav-tabs.ts`).
+
+Feature-specific quirks:
+- Links (`lib/links/metadata.ts`) fetch the target URL server-side on create
+  and on `POST /api/links/[id]/refetch`, scraping OpenGraph tags with cheerio
+  (5s timeout, returns `null` on any failure → `fetchFailed`).
+- Company research is keyed by `companyName`, not a UUID
+  (`/api/company-research/[companyName]`, upsert semantics).
+- Technical QA image uploads (`/api/technical-qa/upload`) write to
+  `public/uploads/technical-qa/` and return a public URL.
 
 There is no database and no ORM — cross-feature references are plain string IDs
 (e.g. `InterviewRound.trackerEntryId` points at a `TrackerEntry.id`). Nothing
