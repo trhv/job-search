@@ -92,6 +92,10 @@ manually. Cross-cutting features pull data from all others.
 
 - [x] Tips with title, content, optional category
 
+## Themes
+
+- [ ] Light and dark themes with a toggle
+
 ## Ideas / backlog
 
 <!-- Add new feature ideas here before they get a spec. -->
