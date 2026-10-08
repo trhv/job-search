@@ -4,9 +4,8 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Status
 
-Implemented: Application Tracker, Interview Prep (+ company research),
-QA Bank (behavioral + technical), Company Watchlist, Links, Tips, Dashboard.
-Not yet built: Doc Generation, Job Discovery.
+Feature list, per-feature status, and build order live in `FEATURES.md` — the
+single source of truth. Update it when a feature or sub-feature lands.
 
 Design specs for past features live in `docs/superpowers/specs/`. `README.md`
 is the untouched create-next-app boilerplate — ignore it.
@@ -16,6 +15,7 @@ is the untouched create-next-app boilerplate — ignore it.
 Personal job-search app: application tracker, job discovery, resume/cover-letter
 generation, and interview prep, built one feature at a time.
 
+- `FEATURES.md` — feature list, status, and build order
 - `TECH_DECISIONS.md` — locked-in stack decisions for the whole app
 
 ## Getting started (fresh clone)
@@ -47,7 +47,7 @@ produces diffs in `data/` — don't stage those unless intended.
 
 ## Build order
 
-Remaining: Doc Generation → Job Discovery. Each sub-project gets its
+See `FEATURES.md` for what's next. Each sub-project gets its
 own design/spec before implementation (see superpowers:brainstorming
 workflow used for prior features).
 
