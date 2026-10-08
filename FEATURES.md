@@ -67,6 +67,7 @@ manually. Cross-cutting features pull data from all others.
 ## 6. Company Watchlist — `lib/watchlist/`
 
 - [x] Pre-application list: priority tier, website/careers URLs, why-interested, notes
+- [x] Company logo on each card — scraped server-side from `websiteUrl` on create/update (apple-touch-icon → largest icon → og:image → `/favicon.ico`), stored as `logoUrl`; initials fallback; `POST /api/watchlist/logos` backfills entries missing one
 - [ ] Promote → tracker pipeline on apply
 
 ## 7. Dashboard — `lib/dashboard/`

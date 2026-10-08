@@ -1,5 +1,6 @@
 'use client'
 
+import { useState } from 'react'
 import { ExternalLink, Pencil, Trash2 } from 'lucide-react'
 import { Button } from '@/components/ui/button'
 import { cn } from '@/lib/utils'
@@ -39,6 +40,39 @@ function LinkChip({ href, children }: { href: string; children: React.ReactNode 
   )
 }
 
+function initials(companyName: string): string {
+  const words = companyName.trim().split(/[\s.-]+/).filter(Boolean)
+  const letters = words.length > 1 ? words[0][0] + words[1][0] : companyName.trim().slice(0, 2)
+  return letters.toUpperCase()
+}
+
+function CompanyLogo({ companyName, logoUrl }: { companyName: string; logoUrl?: string }) {
+  const [failed, setFailed] = useState(false)
+  const boxClass =
+    'flex size-10 shrink-0 items-center justify-center overflow-hidden rounded-[4px] border border-(--rule)'
+
+  if (!logoUrl || failed) {
+    return (
+      <div className={cn(boxClass, 'bg-background font-mono text-xs font-bold text-muted-foreground')}>
+        {initials(companyName)}
+      </div>
+    )
+  }
+
+  return (
+    <div className={cn(boxClass, 'bg-white p-1')}>
+      {/* eslint-disable-next-line @next/next/no-img-element -- arbitrary third-party hosts */}
+      <img
+        src={logoUrl}
+        alt=""
+        className="size-full object-contain"
+        referrerPolicy="no-referrer"
+        onError={() => setFailed(true)}
+      />
+    </div>
+  )
+}
+
 type Props = {
   entries: WatchlistEntry[]
   onEdit: (entry: WatchlistEntry) => void
@@ -65,9 +99,12 @@ export function WatchlistCards({ entries, onEdit, onDelete }: Props) {
           className="nautical-card group relative rounded-[4px] border border-(--rule) bg-card px-[22px] pt-[22px] pb-5 text-foreground shadow-(--hw-shadow) transition-colors duration-150 hover:border-(--rule-strong)"
         >
           <div className="mb-2.5 flex items-center justify-between gap-2.5">
-            <h3 className="text-xl leading-none font-bold tracking-[0.01em] uppercase">
-              {entry.companyName}
-            </h3>
+            <div className="flex min-w-0 items-center gap-3">
+              <CompanyLogo key={entry.logoUrl} companyName={entry.companyName} logoUrl={entry.logoUrl} />
+              <h3 className="truncate text-xl leading-none font-bold tracking-[0.01em] uppercase">
+                {entry.companyName}
+              </h3>
+            </div>
             <PriorityPill priority={entry.priority} />
           </div>
 

@@ -81,6 +81,10 @@ Feature-specific quirks:
   and on `POST /api/links/[id]/refetch`, scraping OpenGraph tags with cheerio
   (5s timeout, returns `null` on any failure → `fetchFailed`). A user-set title
   is preserved via `titleIsCustom`.
+- Watchlist logos (`lib/watchlist/logo.ts`) are scraped from `websiteUrl` on
+  create, and on update only if the website changed or no logo exists yet
+  (15s timeout, reads only `<head>`). `logoUrl` is server-owned — client values
+  are dropped. `POST /api/watchlist/logos` backfills missing ones.
 - Company research is keyed by `companyName`, not a UUID
   (`/api/company-research/[companyName]`, upsert semantics).
 - Technical QA image uploads (`/api/technical-qa/upload`) write to

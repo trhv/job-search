@@ -5,6 +5,7 @@ export type WatchlistEntry = {
   companyName: string
   websiteUrl?: string
   careersUrl?: string
+  logoUrl?: string
   priority: Priority
   whyInterested?: string
   notes?: string
@@ -12,4 +13,5 @@ export type WatchlistEntry = {
   updatedAt: string
 }
 
-export type WatchlistEntryInput = Omit<WatchlistEntry, 'id' | 'createdAt' | 'updatedAt'>
+// logoUrl is scraped server-side from websiteUrl, never supplied by the client.
+export type WatchlistEntryInput = Omit<WatchlistEntry, 'id' | 'logoUrl' | 'createdAt' | 'updatedAt'>

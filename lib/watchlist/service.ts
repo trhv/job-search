@@ -1,8 +1,23 @@
 import { randomUUID } from 'crypto'
+import { fetchLogo } from './logo'
 import { readAll, writeAll } from './storage'
 import type { Priority, WatchlistEntry, WatchlistEntryInput } from './types'
 
 const PRIORITY_ORDER: Record<Priority, number> = { high: 0, medium: 1, low: 2 }
+
+const LOGO_FETCH_CONCURRENCY = 5
+
+async function logoFor(websiteUrl: string | undefined): Promise<string | undefined> {
+  if (!websiteUrl?.trim()) return undefined
+  return (await fetchLogo(websiteUrl.trim())) ?? undefined
+}
+
+// logoUrl is server-owned; drop it if a client sends one back (e.g. the edit form echoing the entry).
+function withoutLogo<T extends object>(input: T): Omit<T, 'logoUrl'> {
+  const rest = { ...input } as T & { logoUrl?: unknown }
+  delete rest.logoUrl
+  return rest
+}
 
 function sortEntries(entries: WatchlistEntry[]): WatchlistEntry[] {
   return [...entries].sort((a, b) => {
@@ -20,9 +35,16 @@ export async function createEntry(
   input: WatchlistEntryInput,
   filePath?: string,
 ): Promise<WatchlistEntry> {
+  const logoUrl = await logoFor(input.websiteUrl)
   const entries = await readAll(filePath)
   const now = new Date().toISOString()
-  const entry: WatchlistEntry = { ...input, id: randomUUID(), createdAt: now, updatedAt: now }
+  const entry: WatchlistEntry = {
+    ...withoutLogo(input),
+    logoUrl,
+    id: randomUUID(),
+    createdAt: now,
+    updatedAt: now,
+  }
   entries.push(entry)
   await writeAll(entries, filePath)
   return entry
@@ -33,18 +55,61 @@ export async function updateEntry(
   input: Partial<WatchlistEntryInput>,
   filePath?: string,
 ): Promise<WatchlistEntry | null> {
+  const fields = withoutLogo(input)
+  const existing = (await readAll(filePath)).find((entry) => entry.id === id)
+  if (!existing) return null
+
+  // Re-scrape only when the website changed, or when there's still no logo to show.
+  const websiteUrl = fields.websiteUrl ?? existing.websiteUrl
+  const websiteChanged = (websiteUrl ?? '') !== (existing.websiteUrl ?? '')
+  const logoUrl =
+    websiteChanged || !existing.logoUrl ? await logoFor(websiteUrl) : existing.logoUrl
+
+  // Re-read after the (slow) fetch so writes made meanwhile aren't overwritten.
   const entries = await readAll(filePath)
   const index = entries.findIndex((entry) => entry.id === id)
   if (index === -1) return null
 
   const updated: WatchlistEntry = {
     ...entries[index],
-    ...input,
+    ...fields,
+    logoUrl,
     updatedAt: new Date().toISOString(),
   }
   entries[index] = updated
   await writeAll(entries, filePath)
   return updated
+}
+
+/** Scrapes logos for entries that have a website but no logo yet. Returns how many were filled. */
+export async function fillMissingLogos(filePath?: string): Promise<number> {
+  const missing = (await readAll(filePath)).filter(
+    (entry) => !entry.logoUrl && entry.websiteUrl?.trim(),
+  )
+
+  const found = new Map<string, string>()
+  for (let i = 0; i < missing.length; i += LOGO_FETCH_CONCURRENCY) {
+    const batch = missing.slice(i, i + LOGO_FETCH_CONCURRENCY)
+    const logos = await Promise.all(batch.map((entry) => logoFor(entry.websiteUrl)))
+    batch.forEach((entry, j) => {
+      const logoUrl = logos[j]
+      if (logoUrl) found.set(entry.id, logoUrl)
+    })
+  }
+  if (found.size === 0) return 0
+
+  // Re-read so edits made during the scrape survive; only touch entries still missing a logo.
+  const entries = await readAll(filePath)
+  let filled = 0
+  for (const entry of entries) {
+    const logoUrl = found.get(entry.id)
+    if (logoUrl && !entry.logoUrl) {
+      entry.logoUrl = logoUrl
+      filled++
+    }
+  }
+  await writeAll(entries, filePath)
+  return filled
 }
 
 export async function deleteEntry(id: string, filePath?: string): Promise<boolean> {
