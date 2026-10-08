@@ -1,0 +1,90 @@
+# Features
+
+Feature list and status for the job-search app. Originally brainstormed
+2026-09-03; status reflects the code as of 2026-10-08.
+
+Legend: `[x]` done · `[ ]` not started · `[~]` partial
+
+## Build order
+
+1. [x] Application Tracker (core)
+2. [x] Interview Prep
+3. [x] QA Bank
+4. [ ] Doc Generation ← next
+5. [ ] Job Discovery
+6. [x] Company Watchlist
+7. [x] Cross-cutting (Dashboard)
+
+Added outside the original plan: Links, Tips.
+
+Rationale: Tracker is the foundation — other features attach data to
+tracker entries. Doc Generation needs job description context, which lives
+in tracker entries. Job Discovery is most complex (scraping, external APIs,
+brittle integrations) and least urgent since applications are submitted
+manually. Cross-cutting features pull data from all others.
+
+## 1. Application Tracker — `lib/tracker/`
+
+- [x] Pipeline stages: Applied → Screen → Interview → Offer → Rejected/Ghosted, timestamped per stage (`stageHistory`)
+- [x] Drag-and-drop kanban board
+- [x] Tags: work mode, company size, tech stack, referral source
+- [ ] Auto-ghost flag: no update after N days
+- [ ] Contact log: recruiter/HM name, email, LinkedIn, last contact date
+- [ ] Reminders: follow-up due, thank-you note due
+- [ ] Comp tracking: offer side-by-side compare
+- [ ] Funnel analytics: conversion rate/stage, time-in-stage, response rate by channel
+- [ ] Email import: auto-create entry from "thank you for applying" emails
+
+## 2. Interview Prep — `lib/interview-prep/`, `lib/company-research/`
+
+- [x] Rounds per tracker entry: type, date, interviewer name, notes
+- [x] Post-interview retro
+- [~] Company research snapshot — free-text notes only (no structured funding/news/culture fields)
+- [ ] Link QA entries to specific rounds
+
+## 3. QA Bank — `lib/behavioral-qa/`, `lib/technical-qa/`
+
+- [x] Behavioral + technical questions, tagged
+- [x] Technical entries: diagram image upload, detail page
+- [ ] Confidence/difficulty rating per question, surface weak ones
+
+## 4. Doc Generation
+
+- [ ] Resume variant per job, ATS-style keyword match score
+- [ ] Cover letter draft from job description + base resume
+- [ ] Version history per company
+- [ ] One-click PDF export
+
+## 5. Job Discovery
+
+- [ ] Aggregated feed: LinkedIn, Greenhouse, Lever, AngelList, etc.
+- [ ] Dedupe same posting across boards
+- [ ] Match score vs profile/skills
+- [ ] Alerts on new posting from watchlist companies
+- [ ] Salary estimate enrichment
+- [ ] Auto-poll boards on schedule
+
+## 6. Company Watchlist — `lib/watchlist/`
+
+- [x] Pre-application list: priority tier, website/careers URLs, why-interested, notes
+- [ ] Promote → tracker pipeline on apply
+
+## 7. Dashboard — `lib/dashboard/`
+
+- [x] Stage counts, active pipeline count
+- [x] Upcoming interviews (next 7 days)
+- [x] Weekly digest (last 7 days: stage changes, new rounds, new QA entries)
+- [x] Local-first, no auth
+
+## Links — `lib/links/`
+
+- [x] Saved URLs with OpenGraph preview (title, description, image), refetch
+- [x] Custom title editing
+
+## Tips — `lib/tips/`
+
+- [x] Tips with title, content, optional category
+
+## Ideas / backlog
+
+<!-- Add new feature ideas here before they get a spec. -->
