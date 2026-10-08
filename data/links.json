@@ -28,5 +28,101 @@
     "fetchFailed": false,
     "createdAt": "2026-09-29T06:44:19.650Z",
     "updatedAt": "2026-09-29T06:44:19.650Z"
+  },
+  {
+    "id": "d507ca13-c951-4264-ab48-88e215207cc9",
+    "url": "https://www.linkedin.com/sales/ssi",
+    "title": "Sales Navigator",
+    "fetchFailed": false,
+    "createdAt": "2026-10-08T05:01:06.622Z",
+    "updatedAt": "2026-10-08T05:01:06.622Z"
+  },
+  {
+    "id": "838bc453-f15f-4905-a6c0-441dbf4b4a25",
+    "url": "https://business.linkedin.com/talent-solutions/blog/linkedin-best-practices/2016/7-linkedin-profile-summaries-that-we-love-and-how-to-boost-your-own",
+    "title": "14 LinkedIn Profile Summary Examples (and 14 Best Practices)",
+    "description": "Write a LinkedIn Profile summary that will get you noticed by noting these 14 examples and 14 best practices.",
+    "imageUrl": "https://media.licdn.com/dms/image/v2/D4D08AQGrQmiaU82snA/croft-frontend-shrinkToFit1024/croft-frontend-shrinkToFit1024/0/1646754956817?e=2147483647&v=beta&t=3YzxgIqBBv3zHh8W07_ySbhF4NFwcoJjR-hsvvCoOXg",
+    "fetchFailed": false,
+    "createdAt": "2026-10-08T05:01:07.394Z",
+    "updatedAt": "2026-10-08T05:01:07.394Z"
+  },
+  {
+    "id": "dc1d4150-caed-4497-9729-433cf3efc5e2",
+    "url": "https://www.linkedin.com/in/idan-avitan/",
+    "fetchFailed": true,
+    "createdAt": "2026-10-08T05:01:09.338Z",
+    "updatedAt": "2026-10-08T05:01:09.338Z"
+  },
+  {
+    "id": "52847f5a-f7d8-4e0e-b855-02b30da889c8",
+    "url": "https://www.snappr.co/photo-analyzer/",
+    "title": "LinkedIn AI Photo Analyzer — Rate Your Profile Picture | Snappr",
+    "description": "Free AI photo analyzer that rates your LinkedIn profile picture in seconds. Get an instant score plus tips to improve your headshot. No sign-up required.",
+    "imageUrl": "//asset.snappr.co/image/analyzerog.png",
+    "fetchFailed": false,
+    "createdAt": "2026-10-08T05:01:09.643Z",
+    "updatedAt": "2026-10-08T05:01:09.643Z"
+  },
+  {
+    "id": "5790db9c-cb56-4c20-becd-603517525162",
+    "url": "https://leetcode.com/",
+    "fetchFailed": true,
+    "createdAt": "2026-10-08T05:01:10.735Z",
+    "updatedAt": "2026-10-08T05:01:10.735Z"
+  },
+  {
+    "id": "d6c6d874-d939-4401-a00b-f084338b3049",
+    "url": "https://marketing.hackerrank.com/",
+    "title": "HackerRank - Online Coding Tests and Technical Interviews",
+    "description": "HackerRank is the market-leading coding test and interview solution for hiring developers. Start hiring at the pace of innovation!",
+    "imageUrl": "https://cdn.prod.website-files.com/66b6d7fd4d3e9cef94717176/68b0acfb1851d844f61645d1_hero.jpg",
+    "fetchFailed": false,
+    "createdAt": "2026-10-08T05:01:11.016Z",
+    "updatedAt": "2026-10-08T05:01:11.016Z"
+  },
+  {
+    "id": "d7eb17b5-cda6-44a0-8bf3-00ca6155acce",
+    "url": "https://www.codility.com/",
+    "title": "Codility: Online Coding Tests & Technical Interviews",
+    "description": "The #1 online coding test & interview platform for enterprises. Assess technical talent with valid skill-based assessments and interviews.",
+    "imageUrl": "https://www.codility.com/wp-content/uploads/2026/05/social-media-preview.jpg",
+    "fetchFailed": false,
+    "createdAt": "2026-10-08T05:01:13.251Z",
+    "updatedAt": "2026-10-08T05:01:13.251Z"
+  },
+  {
+    "id": "4be07647-7473-4a20-b1fc-5af1def14ad1",
+    "url": "https://www.geeksforgeeks.org/",
+    "title": "GeeksforGeeks",
+    "description": "Your All-in-One Learning Portal. It contains well written, well thought and well explained computer science and programming articles, quizzes and practice/competitive programming/company interview Questions.",
+    "imageUrl": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/gfg_200x200-min.png",
+    "fetchFailed": false,
+    "createdAt": "2026-10-08T05:01:13.712Z",
+    "updatedAt": "2026-10-08T05:01:13.712Z"
+  },
+  {
+    "id": "60ab09c1-4330-44d6-be50-d4ca9f7e3cfc",
+    "url": "https://www.interviewbit.com/",
+    "title": "InterviewBit: Coding Interview Questions",
+    "description": "Learn and Practice on almost all coding interview questions asked historically and get referred to the best tech companies",
+    "imageUrl": "http://ibassets.s3.amazonaws.com/static-assets/ib-logo-square.png",
+    "fetchFailed": false,
+    "createdAt": "2026-10-08T05:01:14.449Z",
+    "updatedAt": "2026-10-08T05:01:14.449Z"
+  },
+  {
+    "id": "12677885-eb77-4137-89cc-19ef1ebf1d44",
+    "url": "https://www.glassdoor.com/index.htm",
+    "fetchFailed": true,
+    "createdAt": "2026-10-08T05:01:16.494Z",
+    "updatedAt": "2026-10-08T05:01:16.494Z"
+  },
+  {
+    "id": "a8d394cc-99cb-4d92-88dc-ab607b30f3d2",
+    "url": "http://www.theworker.co.il/",
+    "fetchFailed": true,
+    "createdAt": "2026-10-08T05:01:17.158Z",
+    "updatedAt": "2026-10-08T05:01:17.158Z"
   }
 ]
