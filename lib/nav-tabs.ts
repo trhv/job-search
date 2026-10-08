@@ -10,4 +10,5 @@ export const NAV_TABS: NavTab[] = [
   { href: '/links', label: 'Links' },
   { href: '/behavioral-qa', label: 'Behavioral' },
   { href: '/technical-qa', label: 'Technical' },
+  { href: '/tips', label: 'Tips' },
 ]

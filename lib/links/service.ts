@@ -10,13 +10,15 @@ export async function listEntries(filePath?: string): Promise<LinkEntry[]> {
 
 export async function createEntry(input: LinkEntryInput, filePath?: string): Promise<LinkEntry> {
   const now = new Date().toISOString()
+  const customTitle = input.title?.trim() || undefined
   const metadata = await fetchMetadata(input.url)
   const entries = await readAll(filePath)
 
   const entry: LinkEntry = {
     id: randomUUID(),
     url: input.url,
-    title: metadata?.title,
+    title: customTitle ?? metadata?.title,
+    titleIsCustom: customTitle ? true : undefined,
     description: metadata?.description,
     imageUrl: metadata?.imageUrl,
     fetchFailed: metadata === null,
@@ -52,10 +54,30 @@ export async function refetchEntry(id: string, filePath?: string): Promise<LinkE
 
   const updated: LinkEntry = {
     ...entries[index],
-    title: metadata?.title,
+    title: found.titleIsCustom ? found.title : metadata?.title,
     description: metadata?.description,
     imageUrl: metadata?.imageUrl,
     fetchFailed: metadata === null,
+    updatedAt: new Date().toISOString(),
+  }
+  entries[index] = updated
+  await writeAll(entries, filePath)
+  return updated
+}
+
+export async function updateEntry(
+  id: string,
+  { title }: { title: string },
+  filePath?: string,
+): Promise<LinkEntry | null> {
+  const entries = await readAll(filePath)
+  const index = entries.findIndex((entry) => entry.id === id)
+  if (index === -1) return null
+
+  const updated: LinkEntry = {
+    ...entries[index],
+    title: title.trim(),
+    titleIsCustom: true,
     updatedAt: new Date().toISOString(),
   }
   entries[index] = updated

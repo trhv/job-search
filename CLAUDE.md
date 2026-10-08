@@ -5,7 +5,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 ## Status
 
 Implemented: Application Tracker, Interview Prep (+ company research),
-QA Bank (behavioral + technical), Company Watchlist, Links, Dashboard.
+QA Bank (behavioral + technical), Company Watchlist, Links, Tips, Dashboard.
 Not yet built: Doc Generation, Job Discovery.
 
 Design specs for past features live in `docs/superpowers/specs/`. `README.md`
@@ -79,11 +79,13 @@ and an entry in `NAV_TABS` (`lib/nav-tabs.ts`).
 Feature-specific quirks:
 - Links (`lib/links/metadata.ts`) fetch the target URL server-side on create
   and on `POST /api/links/[id]/refetch`, scraping OpenGraph tags with cheerio
-  (5s timeout, returns `null` on any failure → `fetchFailed`).
+  (5s timeout, returns `null` on any failure → `fetchFailed`). A user-set title
+  is preserved via `titleIsCustom`.
 - Company research is keyed by `companyName`, not a UUID
   (`/api/company-research/[companyName]`, upsert semantics).
 - Technical QA image uploads (`/api/technical-qa/upload`) write to
-  `public/uploads/technical-qa/` and return a public URL.
+  `public/uploads/technical-qa/` and return a public URL; entries have a
+  detail page at `app/technical-qa/[id]/`.
 
 There is no database and no ORM — cross-feature references are plain string IDs
 (e.g. `InterviewRound.trackerEntryId` points at a `TrackerEntry.id`). Nothing

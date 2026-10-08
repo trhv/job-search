@@ -2,7 +2,7 @@ import { mkdtemp, rm } from 'fs/promises'
 import { tmpdir } from 'os'
 import path from 'path'
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
-import { createEntry, deleteEntry, listEntries, refetchEntry } from './service'
+import { createEntry, deleteEntry, listEntries, refetchEntry, updateEntry } from './service'
 import { writeAll } from './storage'
 import type { LinkEntry } from './types'
 
@@ -49,6 +49,30 @@ describe('links service', () => {
     expect(entry.fetchFailed).toBe(true)
     expect(entry.title).toBeUndefined()
     expect(await listEntries(filePath)).toHaveLength(1)
+  })
+
+  it('creates an entry with a custom title, keeping fetched description/imageUrl', async () => {
+    vi.mocked(fetchMetadata).mockResolvedValue({
+      title: 'Scraped Title',
+      description: 'Desc',
+      imageUrl: 'https://example.com/img.png',
+    })
+
+    const entry = await createEntry({ url: 'https://example.com', title: '  My Title  ' }, filePath)
+
+    expect(entry.title).toBe('My Title')
+    expect(entry.titleIsCustom).toBe(true)
+    expect(entry.description).toBe('Desc')
+    expect(entry.imageUrl).toBe('https://example.com/img.png')
+  })
+
+  it('falls back to fetched title when no custom title is given', async () => {
+    vi.mocked(fetchMetadata).mockResolvedValue({ title: 'Scraped Title' })
+
+    const entry = await createEntry({ url: 'https://example.com' }, filePath)
+
+    expect(entry.title).toBe('Scraped Title')
+    expect(entry.titleIsCustom).toBeUndefined()
   })
 
   it('lists entries newest first', async () => {
@@ -104,6 +128,37 @@ describe('links service', () => {
 
   it('returns null when refetching an unknown id', async () => {
     const result = await refetchEntry('missing-id', filePath)
+    expect(result).toBeNull()
+  })
+
+  it('does not overwrite a custom title on refetch, but still refreshes description/imageUrl', async () => {
+    vi.mocked(fetchMetadata).mockResolvedValueOnce({ title: 'Scraped' })
+    const entry = await createEntry({ url: 'https://example.com', title: 'My Title' }, filePath)
+
+    vi.mocked(fetchMetadata).mockResolvedValueOnce({
+      title: 'New Scraped Title',
+      description: 'New Desc',
+    })
+    const updated = await refetchEntry(entry.id, filePath)
+
+    expect(updated?.title).toBe('My Title')
+    expect(updated?.titleIsCustom).toBe(true)
+    expect(updated?.description).toBe('New Desc')
+  })
+
+  it('updates an entry title, marking it as custom', async () => {
+    vi.mocked(fetchMetadata).mockResolvedValue({ title: 'Scraped' })
+    const entry = await createEntry({ url: 'https://example.com' }, filePath)
+
+    const updated = await updateEntry(entry.id, { title: '  Renamed  ' }, filePath)
+
+    expect(updated?.title).toBe('Renamed')
+    expect(updated?.titleIsCustom).toBe(true)
+    expect(updated?.id).toBe(entry.id)
+  })
+
+  it('returns null when updating an unknown id', async () => {
+    const result = await updateEntry('missing-id', { title: 'New' }, filePath)
     expect(result).toBeNull()
   })
 

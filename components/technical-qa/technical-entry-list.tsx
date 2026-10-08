@@ -1,11 +1,10 @@
 'use client'
 
 import { Eye, ImageIcon, Pencil, Trash2 } from 'lucide-react'
-import { useState } from 'react'
+import Link from 'next/link'
 import { Badge } from '@/components/ui/badge'
 import { Button } from '@/components/ui/button'
 import type { TechnicalEntry } from '@/lib/technical-qa/types'
-import { TechnicalViewDialog } from './technical-view-dialog'
 
 const ANSWER_CLAMP_THRESHOLD = 240
 
@@ -16,8 +15,6 @@ type Props = {
 }
 
 export function TechnicalEntryList({ entries, onEdit, onDelete }: Props) {
-  const [viewingEntry, setViewingEntry] = useState<TechnicalEntry | null>(null)
-
   if (entries.length === 0) {
     return <p className="text-sm text-muted-foreground">No questions yet.</p>
   }
@@ -25,30 +22,18 @@ export function TechnicalEntryList({ entries, onEdit, onDelete }: Props) {
   return (
     <div className="flex flex-col gap-3">
       {entries.map((entry) => (
-        <TechnicalEntryRow
-          key={entry.id}
-          entry={entry}
-          onView={setViewingEntry}
-          onEdit={onEdit}
-          onDelete={onDelete}
-        />
+        <TechnicalEntryRow key={entry.id} entry={entry} onEdit={onEdit} onDelete={onDelete} />
       ))}
-      <TechnicalViewDialog
-        entry={viewingEntry}
-        onOpenChange={(open) => !open && setViewingEntry(null)}
-      />
     </div>
   )
 }
 
 function TechnicalEntryRow({
   entry,
-  onView,
   onEdit,
   onDelete,
 }: {
   entry: TechnicalEntry
-  onView: (entry: TechnicalEntry) => void
   onEdit: (entry: TechnicalEntry) => void
   onDelete: (entry: TechnicalEntry) => void
 }) {
@@ -59,7 +44,13 @@ function TechnicalEntryRow({
       <div className="flex items-start justify-between gap-4">
         <p className="font-medium">{entry.question}</p>
         <div className="flex shrink-0 gap-1">
-          <Button variant="ghost" size="icon-sm" onClick={() => onView(entry)} aria-label="View">
+          <Button
+            variant="ghost"
+            size="icon-sm"
+            aria-label="View"
+            nativeButton={false}
+            render={<Link href={`/technical-qa/${entry.id}`} />}
+          >
             <Eye className="size-4" />
           </Button>
           <Button variant="ghost" size="icon-sm" onClick={() => onEdit(entry)} aria-label="Edit">
@@ -83,23 +74,21 @@ function TechnicalEntryRow({
         {entry.answer}
       </p>
       {isLong && (
-        <button
-          type="button"
-          onClick={() => onView(entry)}
+        <Link
+          href={`/technical-qa/${entry.id}`}
           className="self-start text-xs font-medium text-primary hover:underline"
         >
           View full answer
-        </button>
+        </Link>
       )}
       {entry.diagramUrl && (
-        <button
-          type="button"
-          onClick={() => onView(entry)}
+        <Link
+          href={`/technical-qa/${entry.id}`}
           className="flex items-center gap-1.5 self-start text-xs font-medium text-primary hover:underline"
         >
           <ImageIcon className="size-3.5" />
           View diagram
-        </button>
+        </Link>
       )}
       {entry.tags.length > 0 && (
         <div className="flex flex-wrap gap-1.5">

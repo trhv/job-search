@@ -11,6 +11,7 @@ type Props = {
 
 export function LinkForm({ onSubmit }: Props) {
   const [url, setUrl] = useState('')
+  const [title, setTitle] = useState('')
   const [submitting, setSubmitting] = useState(false)
 
   async function handleSubmit(e: React.FormEvent) {
@@ -18,8 +19,9 @@ export function LinkForm({ onSubmit }: Props) {
     if (!url.trim()) return
     setSubmitting(true)
     try {
-      await onSubmit({ url: url.trim() })
+      await onSubmit({ url: url.trim(), title: title.trim() || undefined })
       setUrl('')
+      setTitle('')
     } finally {
       setSubmitting(false)
     }
@@ -34,6 +36,12 @@ export function LinkForm({ onSubmit }: Props) {
         value={url}
         onChange={(e) => setUrl(e.target.value)}
         className="max-w-md"
+      />
+      <Input
+        placeholder="Title (optional)"
+        value={title}
+        onChange={(e) => setTitle(e.target.value)}
+        className="max-w-xs"
       />
       <Button type="submit" disabled={submitting}>
         {submitting ? 'Saving…' : 'Save link'}
