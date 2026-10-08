@@ -7,7 +7,8 @@
     "whyInterested": "Maritime AI, computer vision for shipping safety — exactly the domain I want to work in.",
     "id": "547f28a9-e56d-4886-aae7-af2132c9731d",
     "createdAt": "2026-09-03T18:24:34.648Z",
-    "updatedAt": "2026-09-03T18:24:34.648Z"
+    "updatedAt": "2026-09-03T18:24:34.648Z",
+    "logoUrl": "https://www.orca-ai.io/wp-content/uploads/2023/09/cropped-orca-fav-new-180x180.png"
   },
   {
     "companyName": "Shipwell Analytics",
@@ -16,7 +17,8 @@
     "notes": "Referral from a former colleague.",
     "id": "b2247563-a13a-45b1-ad90-3769914bc276",
     "createdAt": "2026-09-03T18:24:34.659Z",
-    "updatedAt": "2026-09-03T18:24:34.659Z"
+    "updatedAt": "2026-09-03T18:24:34.659Z",
+    "logoUrl": "https://example.com/favicon.ico"
   },
   {
     "companyName": "Blue Horizon Logistics",
@@ -24,5 +26,268 @@
     "id": "4c2bd7ef-4883-4c21-a76a-6751bd00a531",
     "createdAt": "2026-09-03T18:24:34.667Z",
     "updatedAt": "2026-09-03T18:24:34.667Z"
+  },
+  {
+    "companyName": "Aporia",
+    "priority": "medium",
+    "websiteUrl": "https://www.aporia.com/",
+    "careersUrl": "https://www.aporia.com/",
+    "notes": "City: Tel Aviv · WFH: yes · Startup: yes",
+    "id": "35621713-f95b-4b8e-b3d5-b1da48944853",
+    "createdAt": "2026-10-08T05:30:50.895Z",
+    "updatedAt": "2026-10-08T05:30:50.895Z"
+  },
+  {
+    "companyName": "Akamai",
+    "priority": "medium",
+    "websiteUrl": "https://www.akamai.com/",
+    "careersUrl": "https://akamaicareers.inflightcloud.com/search?searchable=%5B%7B%22id%22:%22216000106849%22,%22text%22:%22Israel%22,%22portal%22:%228200106849%22,%22filterId%22:%22LOCATION%22%7D%5D&section=aka_ext",
+    "notes": "City: Tel Aviv · WFH: yes · Startup: no",
+    "id": "203cd373-dd0a-41b0-901f-c9c4b57856e9",
+    "createdAt": "2026-10-08T05:30:50.895Z",
+    "updatedAt": "2026-10-08T05:30:50.895Z",
+    "logoUrl": "https://www.akamai.com/site/favicon/apple-touch-icon-180x180.png"
+  },
+  {
+    "companyName": "Weka",
+    "priority": "medium",
+    "websiteUrl": "https://www.weka.io/",
+    "careersUrl": "https://www.weka.io/company/careers/",
+    "notes": "City: Tel Aviv · WFH: yes · Startup: no",
+    "id": "db5db88f-c469-47bf-bfd3-63271d8abbd0",
+    "createdAt": "2026-10-08T05:30:50.895Z",
+    "updatedAt": "2026-10-08T05:30:50.895Z",
+    "logoUrl": "https://weka-dot-io.vercel.app/favicon-192x192.webp"
+  },
+  {
+    "companyName": "Varonis",
+    "priority": "medium",
+    "websiteUrl": "https://www.varonis.com/careers",
+    "careersUrl": "https://careers.varonis.com/",
+    "notes": "City: Herzelia · WFH: yes · Startup: no",
+    "id": "6798dfec-ba9c-4ff6-b57f-8bd8e7798a0c",
+    "createdAt": "2026-10-08T05:30:50.895Z",
+    "updatedAt": "2026-10-08T05:30:50.895Z",
+    "logoUrl": "https://www.varonis.com/hubfs/Varonis_favicon.ico"
+  },
+  {
+    "companyName": "LSports",
+    "priority": "medium",
+    "websiteUrl": "https://www.lsports.eu/careers/",
+    "careersUrl": "https://www.lsports.eu/careers/",
+    "notes": "City: Ramat Gan · WFH: yes · Startup: no",
+    "id": "32fcd5a3-568f-4df5-b563-c819dec6ec30",
+    "createdAt": "2026-10-08T05:30:50.895Z",
+    "updatedAt": "2026-10-08T05:30:50.895Z",
+    "logoUrl": "https://www.lsports.eu/wp-content/uploads/2022/11/cropped-android-chrome-512x512-1-180x180.webp"
+  },
+  {
+    "companyName": "Wiz",
+    "priority": "medium",
+    "websiteUrl": "https://www.wiz.io/careers#open-position",
+    "careersUrl": "https://www.wiz.io/careers#open-position",
+    "notes": "City: Tel Aviv · WFH: yes · Startup: no",
+    "id": "b01cb830-6934-4dc7-b215-3f3eae9e9184",
+    "createdAt": "2026-10-08T05:30:50.895Z",
+    "updatedAt": "2026-10-08T05:30:50.895Z",
+    "logoUrl": "https://www.wiz.io/favicon.png"
+  },
+  {
+    "companyName": "Tremor International",
+    "priority": "medium",
+    "websiteUrl": "https://www.tremorinternational.com/careers/",
+    "careersUrl": "https://www.tremorinternational.com/careers/",
+    "notes": "City: Tel Aviv · WFH: yes · Startup: no",
+    "id": "d96f2895-0302-49a5-825d-c9e4f127c03a",
+    "createdAt": "2026-10-08T05:30:50.895Z",
+    "updatedAt": "2026-10-08T05:30:50.895Z",
+    "logoUrl": "https://www.tremorinternational.com/favicon.ico"
+  },
+  {
+    "companyName": "XM Cyber",
+    "priority": "medium",
+    "websiteUrl": "https://www.xmcyber.com/job-listing/",
+    "careersUrl": "https://www.xmcyber.com/job-listing/",
+    "notes": "City: Tel Aviv · WFH: yes · Startup: no",
+    "id": "f2d9683b-63d5-4e5d-a4e8-07f915bd8f3b",
+    "createdAt": "2026-10-08T05:30:50.895Z",
+    "updatedAt": "2026-10-08T05:30:50.895Z",
+    "logoUrl": "https://xmcyber.com/wp-content/uploads/2026/02/cropped-cropped-Frame-222-180x180.png"
+  },
+  {
+    "companyName": "Dynamic Yield",
+    "priority": "medium",
+    "websiteUrl": "https://www.dynamicyield.com/careers/",
+    "careersUrl": "https://www.dynamicyield.com/careers/",
+    "notes": "City: Tel Aviv · WFH: yes · Startup: no",
+    "id": "c8a945bb-7f7b-486f-9ae6-519e87dd38c0",
+    "createdAt": "2026-10-08T05:30:50.895Z",
+    "updatedAt": "2026-10-08T05:30:50.895Z",
+    "logoUrl": "https://cdn.phenompeople.com/CareerConnectResources/MASRUS/en_us/desktop/assets/images/favicon.ico?v=1664289611571"
+  },
+  {
+    "companyName": "taboola",
+    "priority": "medium",
+    "websiteUrl": "https://www.taboola.com/careers/jobs#team=&location=18982",
+    "careersUrl": "https://www.taboola.com/careers/jobs#team=&location=18982",
+    "notes": "City: Tel Aviv · WFH: yes · Startup: no",
+    "id": "1f4e4a78-b9cb-498c-861e-b4f3a05bb373",
+    "createdAt": "2026-10-08T05:30:50.895Z",
+    "updatedAt": "2026-10-08T05:30:50.895Z",
+    "logoUrl": "https://www.taboola.com//wp-content/uploads/2020/04/favicon.png"
+  },
+  {
+    "companyName": "AppsFlyer",
+    "priority": "medium",
+    "websiteUrl": "https://careers.appsflyer.com/",
+    "careersUrl": "https://careers.appsflyer.com/",
+    "notes": "City: Herzelia / Haifa · WFH: yes · Startup: no",
+    "id": "3229cf18-7f46-4342-b166-0394bd1741f6",
+    "createdAt": "2026-10-08T05:30:50.895Z",
+    "updatedAt": "2026-10-08T05:30:50.895Z",
+    "logoUrl": "https://careers.appsflyer.com/wp-content/uploads/2021/05/favicon.svg"
+  },
+  {
+    "companyName": "Tenable",
+    "priority": "medium",
+    "websiteUrl": "https://careers.tenable.com/search/jobs/in/country/israel",
+    "careersUrl": "https://careers.tenable.com/search/jobs/in/country/israel",
+    "notes": "City: Tel Aviv · WFH: yes · Startup: no",
+    "id": "3070a8d2-5988-4199-8051-27970885ef5a",
+    "createdAt": "2026-10-08T05:30:50.895Z",
+    "updatedAt": "2026-10-08T05:30:50.895Z",
+    "logoUrl": "https://www.tenable.com/themes/custom/tenable/images-new/favicons/apple-touch-icon-180x180.png"
+  },
+  {
+    "companyName": "Placer.ai",
+    "priority": "medium",
+    "websiteUrl": "https://www.placer.ai/company/we-are-hiring",
+    "careersUrl": "https://www.placer.ai/company/we-are-hiring",
+    "notes": "City: Tel Aviv · WFH: yes · Startup: no",
+    "id": "810e0b13-b5f3-45a8-a9c4-e88efcdabe69",
+    "createdAt": "2026-10-08T05:30:50.896Z",
+    "updatedAt": "2026-10-08T05:30:50.896Z",
+    "logoUrl": "https://cdn.prod.website-files.com/62d4feaf5d3ddb3f0f9c5515/62d50072cb5c4044fdaa789a_placer-webclip.png"
+  },
+  {
+    "companyName": "MOONACTIVE",
+    "priority": "medium",
+    "websiteUrl": "https://www.moonactive.com/careers/?loc=tel-aviv,----israel&dept=r-d",
+    "careersUrl": "https://www.moonactive.com/careers/?loc=tel-aviv,----israel&dept=r-d",
+    "notes": "City: Tel Aviv · WFH: yes · Startup: no",
+    "id": "c94ffa7f-9385-4ec7-ae61-57150060ae0e",
+    "createdAt": "2026-10-08T05:30:50.896Z",
+    "updatedAt": "2026-10-08T05:30:50.896Z",
+    "logoUrl": "https://www.moonactive.com/wp-content/uploads/2024/08/cropped-MA-Icon3-180x180.png"
+  },
+  {
+    "companyName": "Wix",
+    "priority": "medium",
+    "websiteUrl": "https://careers.wix.com/",
+    "careersUrl": "https://careers.wix.com/",
+    "notes": "City: Tel Aviv · WFH: yes · Startup: no",
+    "id": "17efd9c9-011a-426d-a6c3-65d7731e7a4d",
+    "createdAt": "2026-10-08T05:30:50.896Z",
+    "updatedAt": "2026-10-08T05:30:50.896Z",
+    "logoUrl": "https://www.wix.com/favicon.ico"
+  },
+  {
+    "companyName": "monday.com",
+    "priority": "medium",
+    "websiteUrl": "https://monday.com/careers",
+    "careersUrl": "https://monday.com/careers",
+    "notes": "City: Tel Aviv · WFH: yes · Startup: no",
+    "id": "4ff76ccd-f852-4d7b-91b6-9ac01303c4f6",
+    "createdAt": "2026-10-08T05:30:50.896Z",
+    "updatedAt": "2026-10-08T05:30:50.896Z",
+    "logoUrl": "https://monday.com/static/img/favicons/favicon-monday5-180.png"
+  },
+  {
+    "companyName": "altshare",
+    "priority": "medium",
+    "websiteUrl": "https://altshare.com/careers",
+    "careersUrl": "https://altshare.com/careers",
+    "notes": "City: Tel Aviv · WFH: yes · Startup: no",
+    "id": "25a2ec0a-fb1b-4cde-b704-a385e4966a60",
+    "createdAt": "2026-10-08T05:30:50.896Z",
+    "updatedAt": "2026-10-08T05:30:50.896Z",
+    "logoUrl": "https://cdn.prod.website-files.com/63becabe75285e623ae6ca04/63becabe75285e27e1e6cb0d_logo4%20(1).png"
+  },
+  {
+    "companyName": "deepinstinct",
+    "priority": "medium",
+    "websiteUrl": "https://www.deepinstinct.com/careers",
+    "careersUrl": "https://www.deepinstinct.com/careers",
+    "notes": "City: Tel Aviv · WFH: yes · Startup: no",
+    "id": "987318f6-ed90-442c-ad12-5fc2fff065ec",
+    "createdAt": "2026-10-08T05:30:50.896Z",
+    "updatedAt": "2026-10-08T05:30:50.896Z",
+    "logoUrl": "https://www.deepinstinct.com/favicon/apple-touch-icon.png"
+  },
+  {
+    "companyName": "CrowdStrike",
+    "priority": "medium",
+    "websiteUrl": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers?locationCountry=084562884af243748dad7c84c304d89a",
+    "careersUrl": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers?locationCountry=084562884af243748dad7c84c304d89a",
+    "notes": "City: Tel Aviv · WFH: yes · Startup: no",
+    "id": "b6c7ab87-bbbf-4670-858a-5ff06a9a8489",
+    "createdAt": "2026-10-08T05:30:50.896Z",
+    "updatedAt": "2026-10-08T05:30:50.896Z",
+    "logoUrl": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/assets/logo"
+  },
+  {
+    "companyName": "SciPlay",
+    "priority": "medium",
+    "websiteUrl": "https://www.sciplay.com/careers/",
+    "careersUrl": "https://www.sciplay.com/careers/",
+    "notes": "City: Tel Aviv · WFH: yes · Startup: no",
+    "id": "7ffbd154-780b-4a1d-9d1d-5046ec2e0ec2",
+    "createdAt": "2026-10-08T05:30:50.896Z",
+    "updatedAt": "2026-10-08T05:30:50.896Z",
+    "logoUrl": "https://www.sciplay.com/favicon.ico"
+  },
+  {
+    "companyName": "CytoReason",
+    "priority": "medium",
+    "websiteUrl": "https://www.cytoreason.com/career/",
+    "careersUrl": "https://www.cytoreason.com/career/",
+    "notes": "City: Tel Aviv · WFH: yes · Startup: no",
+    "id": "c6448e61-744a-4c7e-bc09-4309d9881e47",
+    "createdAt": "2026-10-08T05:30:50.896Z",
+    "updatedAt": "2026-10-08T05:30:50.896Z",
+    "logoUrl": "https://www.cytoreason.com/favicon.ico"
+  },
+  {
+    "companyName": "WalkMe",
+    "priority": "medium",
+    "websiteUrl": "https://www.walkme.com/careers/careers_list/?region=emea&department=development",
+    "careersUrl": "https://www.walkme.com/careers/careers_list/?region=emea&department=development",
+    "notes": "City: Tel Aviv · WFH: yes · Startup: no",
+    "id": "70c632e6-70be-4766-bce3-73772af67451",
+    "createdAt": "2026-10-08T05:30:50.896Z",
+    "updatedAt": "2026-10-08T05:30:50.896Z",
+    "logoUrl": "https://www.walkme.com/wp-content/images/apple-touch-icon.png"
+  },
+  {
+    "companyName": "Gloat.com",
+    "priority": "medium",
+    "websiteUrl": "https://gloat.com/careers/",
+    "careersUrl": "https://gloat.com/careers/",
+    "notes": "City: Ramat Gan · WFH: yes · Startup: no",
+    "id": "3227c41f-7228-4581-b118-9702a1e88da8",
+    "createdAt": "2026-10-08T05:30:50.896Z",
+    "updatedAt": "2026-10-08T05:30:50.896Z",
+    "logoUrl": "https://b4525229.assetcdn.net/4525229/wp-content/uploads/2023/03/gloat-favicon-1.png?lossy=1&strip=1&webp=1"
+  },
+  {
+    "companyName": "Kissterra",
+    "priority": "medium",
+    "websiteUrl": "https://kissterra.com/join-us",
+    "careersUrl": "https://kissterra.com/join-us",
+    "notes": "City: Tel Aviv · WFH: yes · Startup: no",
+    "id": "11726bd9-45f1-4366-b76e-c3ad39362b1a",
+    "createdAt": "2026-10-08T05:30:50.896Z",
+    "updatedAt": "2026-10-08T05:30:50.896Z",
+    "logoUrl": "https://kissterra.com/favicon.ico"
   }
 ]
