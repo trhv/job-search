@@ -80,6 +80,12 @@ manually. Cross-cutting features pull data from all others.
 
 - [x] Saved URLs with OpenGraph preview (title, description, image), refetch
 - [x] Custom title editing
+- [ ] Tags + filter by tag
+  - `LinkEntry.tags?: string[]` (optional, no migration); normalized on save: trim, lowercase, dedupe, drop empty
+  - `POST /api/links` accepts `tags`; `PATCH /api/links/[id]` accepts `title` and/or `tags` (at least one; `tags` must be a string array, else 400)
+  - Create form: "Tags (comma-separated)" input; cards show tag chips (click to filter) and an inline tag-edit button
+  - Filter chip bar above cards built from all tags in use, plus "Clear"; client-side, multi-select matches ANY selected tag (OR); empty state "No links match these tags"
+  - Tests: service normalization, title kept on tags-only update, route validation, pure `filterByTags` helper
 
 ## Tips — `lib/tips/`
 

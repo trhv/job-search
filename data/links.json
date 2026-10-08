@@ -124,5 +124,41 @@
     "fetchFailed": true,
     "createdAt": "2026-10-08T05:01:17.158Z",
     "updatedAt": "2026-10-08T05:01:17.158Z"
+  },
+  {
+    "id": "76554346-ab5f-421a-b502-e286c3e0601b",
+    "url": "https://github.com/arialdomartini/Back-End-Developer-Interview-Questions",
+    "fetchFailed": true,
+    "createdAt": "2026-10-08T05:18:07.407Z",
+    "updatedAt": "2026-10-08T05:18:41.267Z",
+    "title": "Back-End Developer Interview Questions",
+    "titleIsCustom": true
+  },
+  {
+    "id": "b05562e5-312e-4a8f-a688-24a653b10ea0",
+    "url": "https://www.toptal.com/full-stack/interview-questions",
+    "fetchFailed": true,
+    "createdAt": "2026-10-08T05:18:12.423Z",
+    "updatedAt": "2026-10-08T05:18:41.305Z",
+    "title": "Toptal: Full-Stack Interview Questions",
+    "titleIsCustom": true
+  },
+  {
+    "id": "3ebb6a53-c57a-4138-a9b4-b7233f8c6e53",
+    "url": "https://github.com/donnemartin/system-design-primer",
+    "fetchFailed": true,
+    "createdAt": "2026-10-08T05:18:16.959Z",
+    "updatedAt": "2026-10-08T05:18:41.311Z",
+    "title": "System Design Primer",
+    "titleIsCustom": true
+  },
+  {
+    "id": "d63330ad-58c7-4efc-bbb2-6110b0546f42",
+    "url": "https://30secondsofinterviews.org/",
+    "title": "30 seconds of interviews",
+    "imageUrl": "https://github.com/fejes713/30-seconds-of-interviews/raw/master/logo.jpg",
+    "fetchFailed": false,
+    "createdAt": "2026-10-08T05:18:21.978Z",
+    "updatedAt": "2026-10-08T05:18:21.978Z"
   }
 ]
