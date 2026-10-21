@@ -4,29 +4,9 @@ import { useState } from 'react'
 import { ExternalLink, Pencil, Trash2 } from 'lucide-react'
 import { Button } from '@/components/ui/button'
 import { cn } from '@/lib/utils'
-import type { Priority, WatchlistEntry } from '@/lib/watchlist/types'
+import type { WatchlistEntry } from '@/lib/watchlist/types'
 
-const PRIORITY_META: Record<Priority, { label: string; colorClass: string }> = {
-  high: { label: 'High', colorClass: 'text-brass' },
-  medium: { label: 'Medium', colorClass: 'text-primary' },
-  low: { label: 'Low', colorClass: 'text-phosphor' },
-}
-
-function PriorityPill({ priority }: { priority: Priority }) {
-  const { label, colorClass } = PRIORITY_META[priority]
-  return (
-    <span
-      className={cn(
-        'shrink-0 rounded-[2px] border border-current px-2 py-[3px] font-mono text-[0.65rem] uppercase tracking-[0.08em]',
-        colorClass,
-      )}
-    >
-      {label}
-    </span>
-  )
-}
-
-function LinkChip({ href, children }: { href: string; children: React.ReactNode }) {
+export function LinkChip({ href, children }: { href: string; children: React.ReactNode }) {
   return (
     <a
       href={href}
@@ -46,7 +26,7 @@ function initials(companyName: string): string {
   return letters.toUpperCase()
 }
 
-function CompanyLogo({ companyName, logoUrl }: { companyName: string; logoUrl?: string }) {
+export function CompanyLogo({ companyName, logoUrl }: { companyName: string; logoUrl?: string }) {
   const [failed, setFailed] = useState(false)
   const boxClass =
     'flex size-10 shrink-0 items-center justify-center overflow-hidden rounded-[4px] border border-(--rule)'
@@ -105,7 +85,6 @@ export function WatchlistCards({ entries, onEdit, onDelete }: Props) {
                 {entry.companyName}
               </h3>
             </div>
-            <PriorityPill priority={entry.priority} />
           </div>
 
           {(entry.websiteUrl || entry.careersUrl) && (

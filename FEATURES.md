@@ -66,7 +66,8 @@ manually. Cross-cutting features pull data from all others.
 
 ## 6. Company Watchlist — `lib/watchlist/`
 
-- [x] Pre-application list: priority tier, website/careers URLs, why-interested, notes
+- [x] Pre-application list: website/careers URLs, why-interested, notes
+- [x] Manual ordering — stored array order is the display order; new entries go to the bottom. Cards/Rows layout toggle (remembered in `localStorage`); drag-and-drop reorder in Rows view only (`@dnd-kit/sortable`), saved via `PUT /api/watchlist/order` (rejects id sets that don't match exactly). Replaced the old priority tier, which was removed
 - [x] Company logo on each card — scraped server-side from `websiteUrl` on create/update (apple-touch-icon → largest icon → og:image → `/favicon.ico`), stored as `logoUrl`; initials fallback; `POST /api/watchlist/logos` backfills entries missing one
 - [ ] Promote → tracker pipeline on apply
 

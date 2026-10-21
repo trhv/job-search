@@ -39,9 +39,6 @@
   --color-popover: var(--popover);
   --color-card-foreground: var(--card-foreground);
   --color-card: var(--card);
-  --color-priority-high: var(--priority-high);
-  --color-priority-medium: var(--priority-medium);
-  --color-priority-low: var(--priority-low);
   --color-brass: var(--brass);
   --color-phosphor: var(--phosphor);
   --radius-sm: calc(var(--radius) * 0.6);
@@ -79,9 +76,6 @@
   --chart-5: oklch(0.269 0 0);
   --brass: #cf9f42;
   --phosphor: #3aab8f;
-  --priority-high: var(--brass);
-  --priority-medium: var(--primary);
-  --priority-low: var(--phosphor);
   --radius: 0.625rem;
   --sidebar: oklch(0.985 0 0);
   --sidebar-foreground: oklch(0.145 0 0);
@@ -119,9 +113,6 @@
   --chart-5: oklch(0.269 0 0);
   --brass: #d6a54a;
   --phosphor: #45b89e;
-  --priority-high: var(--brass);
-  --priority-medium: var(--primary);
-  --priority-low: var(--phosphor);
   --sidebar: oklch(0.205 0 0);
   --sidebar-foreground: oklch(0.985 0 0);
   --sidebar-primary: oklch(0.488 0.243 264.376);

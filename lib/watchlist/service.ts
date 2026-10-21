@@ -1,9 +1,7 @@
 import { randomUUID } from 'crypto'
 import { fetchLogo } from './logo'
 import { readAll, writeAll } from './storage'
-import type { Priority, WatchlistEntry, WatchlistEntryInput } from './types'
-
-const PRIORITY_ORDER: Record<Priority, number> = { high: 0, medium: 1, low: 2 }
+import type { WatchlistEntry, WatchlistEntryInput } from './types'
 
 const LOGO_FETCH_CONCURRENCY = 5
 
@@ -19,16 +17,9 @@ function withoutLogo<T extends object>(input: T): Omit<T, 'logoUrl'> {
   return rest
 }
 
-function sortEntries(entries: WatchlistEntry[]): WatchlistEntry[] {
-  return [...entries].sort((a, b) => {
-    const priorityDiff = PRIORITY_ORDER[a.priority] - PRIORITY_ORDER[b.priority]
-    if (priorityDiff !== 0) return priorityDiff
-    return b.createdAt.localeCompare(a.createdAt)
-  })
-}
-
+// The stored array order is the user's chosen display order.
 export async function listEntries(filePath?: string): Promise<WatchlistEntry[]> {
-  return sortEntries(await readAll(filePath))
+  return readAll(filePath)
 }
 
 export async function createEntry(
@@ -110,6 +101,25 @@ export async function fillMissingLogos(filePath?: string): Promise<number> {
   }
   await writeAll(entries, filePath)
   return filled
+}
+
+/**
+ * Rewrites the list in the given order. `ids` must be exactly the stored ids (no missing,
+ * extra, or duplicate ids) — otherwise nothing is written and null is returned, so a stale
+ * client can't silently drop entries.
+ */
+export async function reorderEntries(
+  ids: string[],
+  filePath?: string,
+): Promise<WatchlistEntry[] | null> {
+  const entries = await readAll(filePath)
+  const byId = new Map(entries.map((entry) => [entry.id, entry]))
+  if (ids.length !== entries.length || new Set(ids).size !== ids.length) return null
+  if (!ids.every((id) => byId.has(id))) return null
+
+  const reordered = ids.map((id) => byId.get(id)!)
+  await writeAll(reordered, filePath)
+  return reordered
 }
 
 export async function deleteEntry(id: string, filePath?: string): Promise<boolean> {

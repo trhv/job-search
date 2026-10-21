@@ -12,20 +12,12 @@ import {
 import { Input } from '@/components/ui/input'
 import { Label } from '@/components/ui/label'
 import { Textarea } from '@/components/ui/textarea'
-import {
-  Select,
-  SelectContent,
-  SelectItem,
-  SelectTrigger,
-  SelectValue,
-} from '@/components/ui/select'
-import type { Priority, WatchlistEntry, WatchlistEntryInput } from '@/lib/watchlist/types'
+import type { WatchlistEntry, WatchlistEntryInput } from '@/lib/watchlist/types'
 
 const EMPTY_FORM: WatchlistEntryInput = {
   companyName: '',
   websiteUrl: '',
   careersUrl: '',
-  priority: 'medium',
   whyInterested: '',
   notes: '',
 }
@@ -91,22 +83,6 @@ export function WatchlistFormDialog({ open, onOpenChange, entry, onSubmit }: Pro
               value={form.careersUrl}
               onChange={(e) => setForm({ ...form, careersUrl: e.target.value })}
             />
-          </div>
-          <div className="flex flex-col gap-1.5">
-            <Label htmlFor="priority">Priority</Label>
-            <Select
-              value={form.priority}
-              onValueChange={(value) => setForm({ ...form, priority: value as Priority })}
-            >
-              <SelectTrigger id="priority" className="w-full">
-                <SelectValue />
-              </SelectTrigger>
-              <SelectContent>
-                <SelectItem value="high">High</SelectItem>
-                <SelectItem value="medium">Medium</SelectItem>
-                <SelectItem value="low">Low</SelectItem>
-              </SelectContent>
-            </Select>
           </div>
           <div className="flex flex-col gap-1.5">
             <Label htmlFor="whyInterested">Why interested</Label>

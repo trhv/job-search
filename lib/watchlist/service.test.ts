@@ -2,7 +2,14 @@ import { mkdtemp, rm } from 'fs/promises'
 import { tmpdir } from 'os'
 import path from 'path'
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
-import { createEntry, deleteEntry, fillMissingLogos, listEntries, updateEntry } from './service'
+import {
+  createEntry,
+  deleteEntry,
+  fillMissingLogos,
+  listEntries,
+  reorderEntries,
+  updateEntry,
+} from './service'
 import { readAll, writeAll } from './storage'
 
 vi.mock('./logo', () => ({
@@ -13,8 +20,15 @@ import type { WatchlistEntry, WatchlistEntryInput } from './types'
 
 const baseInput: WatchlistEntryInput = {
   companyName: 'Acme',
-  priority: 'medium',
 }
+
+const seedEntry = (overrides: Partial<WatchlistEntry>): WatchlistEntry => ({
+  id: 'e1',
+  companyName: 'Acme',
+  createdAt: '2026-01-01T00:00:00.000Z',
+  updatedAt: '2026-01-01T00:00:00.000Z',
+  ...overrides,
+})
 
 describe('watchlist service', () => {
   let dir: string
@@ -37,35 +51,43 @@ describe('watchlist service', () => {
     expect(entry.companyName).toBe('Acme')
   })
 
-  it('lists entries sorted by priority (high, medium, low), newest first within a tier', async () => {
-    const seed: WatchlistEntry[] = [
-      {
-        id: 'low',
-        companyName: 'Low Co',
-        priority: 'low',
-        createdAt: '2026-01-01T00:00:00.000Z',
-        updatedAt: '2026-01-01T00:00:00.000Z',
-      },
-      {
-        id: 'high-old',
-        companyName: 'High Old',
-        priority: 'high',
-        createdAt: '2026-01-01T00:00:00.000Z',
-        updatedAt: '2026-01-01T00:00:00.000Z',
-      },
-      {
-        id: 'high-new',
-        companyName: 'High New',
-        priority: 'high',
-        createdAt: '2026-01-02T00:00:00.000Z',
-        updatedAt: '2026-01-02T00:00:00.000Z',
-      },
-    ]
-    await writeAll(seed, filePath)
+  it('lists entries in stored order', async () => {
+    await writeAll([seedEntry({ id: 'b' }), seedEntry({ id: 'a' }), seedEntry({ id: 'c' })], filePath)
 
     const entries = await listEntries(filePath)
 
-    expect(entries.map((e) => e.id)).toEqual(['high-new', 'high-old', 'low'])
+    expect(entries.map((e) => e.id)).toEqual(['b', 'a', 'c'])
+  })
+
+  it('appends new entries to the bottom', async () => {
+    await writeAll([seedEntry({ id: 'first' })], filePath)
+
+    const entry = await createEntry(baseInput, filePath)
+
+    expect((await listEntries(filePath)).map((e) => e.id)).toEqual(['first', entry.id])
+  })
+
+  describe('reorderEntries', () => {
+    beforeEach(async () => {
+      await writeAll([seedEntry({ id: 'a' }), seedEntry({ id: 'b' }), seedEntry({ id: 'c' })], filePath)
+    })
+
+    it('rewrites the list in the given order', async () => {
+      const result = await reorderEntries(['c', 'a', 'b'], filePath)
+
+      expect(result?.map((e) => e.id)).toEqual(['c', 'a', 'b'])
+      expect((await readAll(filePath)).map((e) => e.id)).toEqual(['c', 'a', 'b'])
+    })
+
+    it.each([
+      ['a missing id', ['c', 'a']],
+      ['an unknown id', ['c', 'a', 'x']],
+      ['an extra id', ['c', 'a', 'b', 'x']],
+      ['a duplicate id', ['c', 'a', 'a']],
+    ])('rejects %s and leaves the file alone', async (_label, ids) => {
+      expect(await reorderEntries(ids, filePath)).toBeNull()
+      expect((await readAll(filePath)).map((e) => e.id)).toEqual(['a', 'b', 'c'])
+    })
   })
 
   it('updates an entry and bumps updatedAt', async () => {
@@ -95,15 +117,6 @@ describe('watchlist service', () => {
   })
 
   describe('logos', () => {
-    const seedEntry = (overrides: Partial<WatchlistEntry>): WatchlistEntry => ({
-      id: 'e1',
-      companyName: 'Acme',
-      priority: 'medium',
-      createdAt: '2026-01-01T00:00:00.000Z',
-      updatedAt: '2026-01-01T00:00:00.000Z',
-      ...overrides,
-    })
-
     it('fetches a logo on create when a website is given', async () => {
       vi.mocked(fetchLogo).mockResolvedValue('https://acme.com/touch.png')
 
