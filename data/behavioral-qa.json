@@ -20,5 +20,1775 @@
     ],
     "createdAt": "2026-08-20T09:00:00.000Z",
     "updatedAt": "2026-08-20T09:00:00.000Z"
+  },
+  {
+    "question": "Tell me about yourself.",
+    "answer": "Open with why you fit the role now, not your life story. Before answering, ask the interviewer about their priorities (and follow up once or twice) so you can match your achievements to their real needs.",
+    "tags": [
+      "imported"
+    ],
+    "id": "841dee55-7d58-4ee9-892d-0a04d6d4eff2",
+    "createdAt": "2026-10-21T15:10:39.790Z",
+    "updatedAt": "2026-10-21T15:10:39.790Z"
+  },
+  {
+    "question": "What are your greatest strengths?",
+    "answer": "Be neither arrogant nor humble. Prepare a memorized list of strengths with recent achievement examples, then pick those matching the needs you uncovered; employers prize track record, honesty, fit, communication and drive.",
+    "tags": [
+      "imported"
+    ],
+    "id": "ae84ce7c-23fb-4d18-8516-db2ab9664f2c",
+    "createdAt": "2026-10-21T15:10:39.791Z",
+    "updatedAt": "2026-10-21T15:10:39.791Z"
+  },
+  {
+    "question": "What are your greatest weaknesses?",
+    "answer": "Don't confess a real flaw, and avoid the overused strength-disguised-as-weakness. Say that, given what you've learned about the job, nothing stands in the way of excellence, then recap your qualifications; alternatively talk about what you like most versus least, with the least being non-essential.",
+    "tags": [
+      "imported"
+    ],
+    "id": "1eaf547b-2417-47df-8137-b8e6f991b355",
+    "createdAt": "2026-10-21T15:10:39.792Z",
+    "updatedAt": "2026-10-21T15:10:39.792Z"
+  },
+  {
+    "question": "Tell me about something you did - or failed to do - that you now feel a little ashamed of.",
+    "answer": "Never confess a regret, but don't stonewall. Say you can't think of anything, then add a people-management habit you practice that helps you avoid regrets.",
+    "tags": [
+      "imported"
+    ],
+    "id": "db3da984-7e6b-4168-a52e-306de2119dba",
+    "createdAt": "2026-10-21T15:10:39.793Z",
+    "updatedAt": "2026-10-21T15:10:39.793Z"
+  },
+  {
+    "question": "Why are you leaving (or did you leave) this position?",
+    "answer": "Never badmouth anyone or use negative words. If employed, say honestly what you hope to find; if fired, don't lie, deflect from yourself if possible, and describe it calmly from the company's viewpoint. Good reasons are money, opportunity, responsibility or growth.",
+    "tags": [
+      "imported"
+    ],
+    "id": "2b55e695-14c2-4055-9013-674d4bea6881",
+    "createdAt": "2026-10-21T15:10:39.794Z",
+    "updatedAt": "2026-10-21T15:10:39.794Z"
+  },
+  {
+    "question": "The \"Silent Treatment\"",
+    "answer": "If the interviewer stays silent after your answer, don't ramble to fill the gap. Wait a while, then politely ask whether there's anything else you can clarify.",
+    "tags": [
+      "imported"
+    ],
+    "id": "25b24b41-0d85-4dd4-bf1f-0704f04fcf32",
+    "createdAt": "2026-10-21T15:10:39.795Z",
+    "updatedAt": "2026-10-21T15:10:39.795Z"
+  },
+  {
+    "question": "Why should I hire you?",
+    "answer": "Treat it as the most important question. Walk through each requirement of the position as you understand it and tie each to a specific accomplishment of yours.",
+    "tags": [
+      "imported"
+    ],
+    "id": "c6badf9d-0161-45ea-815b-de65323a35eb",
+    "createdAt": "2026-10-21T15:10:39.796Z",
+    "updatedAt": "2026-10-21T15:10:39.796Z"
+  },
+  {
+    "question": "Aren't you overqualified for this position?",
+    "answer": "Treat it as an objection to reframe, not defeat. Stress the benefits of your experience (faster contribution, no training cost), that you want the work more than title or pay, and above all that you're committing long term.",
+    "tags": [
+      "imported"
+    ],
+    "id": "7c6c82de-2d34-4c25-9eff-28d0ace582ed",
+    "createdAt": "2026-10-21T15:10:39.797Z",
+    "updatedAt": "2026-10-21T15:10:39.797Z"
+  },
+  {
+    "question": "Where do you see yourself five years from now?",
+    "answer": "Not too specific, not too vague. Reassure that you want a long-term commitment, that this role is what you want and do well, and that excellent performance will open future opportunities.",
+    "tags": [
+      "imported"
+    ],
+    "id": "f6e39e0f-25f8-4b99-8893-e35d419d6ec2",
+    "createdAt": "2026-10-21T15:10:39.798Z",
+    "updatedAt": "2026-10-21T15:10:39.798Z"
+  },
+  {
+    "question": "Describe your ideal company, location and job.",
+    "answer": "Describe what this company actually offers, with believable, sincere reasons. This is especially important if coming from a more glamorous employer, to calm any inferiority worry.",
+    "tags": [
+      "imported"
+    ],
+    "id": "e7b64ef0-a247-4d57-b4f7-aebcd303480d",
+    "createdAt": "2026-10-21T15:10:39.799Z",
+    "updatedAt": "2026-10-21T15:10:39.799Z"
+  },
+  {
+    "question": "Why do you want to work at our company?",
+    "answer": "This tests your homework. Use thorough research (annual reports, newsletters, contacts, trade press) to show specific knowledge and enthusiasm.",
+    "tags": [
+      "imported"
+    ],
+    "id": "d6a71c49-75b3-4194-a096-6d1d23c86a1b",
+    "createdAt": "2026-10-21T15:10:39.800Z",
+    "updatedAt": "2026-10-21T15:10:39.800Z"
+  },
+  {
+    "question": "What are your career options right now?",
+    "answer": "The interviewer is gauging desperation. Present yourself as a desired commodity: mention you're appreciated at your current firm but seeking more and exploring a couple of other opportunities, keeping it light and general.",
+    "tags": [
+      "imported"
+    ],
+    "id": "56a64475-b4ba-48d2-a3a8-bc6ed3b6e017",
+    "createdAt": "2026-10-21T15:10:39.801Z",
+    "updatedAt": "2026-10-21T15:10:39.801Z"
+  },
+  {
+    "question": "Why have you been out of work so long?",
+    "answer": "Emphasize that the length came from your own choices: you were being selective about finding the right match, and the industry climate slowed things down too.",
+    "tags": [
+      "imported"
+    ],
+    "id": "f36b152f-ec7f-4a13-b77f-cec95bc75d0b",
+    "createdAt": "2026-10-21T15:10:39.802Z",
+    "updatedAt": "2026-10-21T15:10:39.802Z"
+  },
+  {
+    "question": "Tell me honestly about the strong points and weak points of your boss (company, management team, etc.).",
+    "answer": "Never be negative; mention only good points however much you're invited to criticize. This is a loyalty test.",
+    "tags": [
+      "imported"
+    ],
+    "id": "f1d85932-8eb2-418d-8e4b-e443490b2ded",
+    "createdAt": "2026-10-21T15:10:39.803Z",
+    "updatedAt": "2026-10-21T15:10:39.803Z"
+  },
+  {
+    "question": "What good books have you read lately?",
+    "answer": "Don't fake it. Read a few recent, influential, quality books in your field and management beforehand, plus perhaps a current bestselling novel by a respected author.",
+    "tags": [
+      "imported"
+    ],
+    "id": "3eb54480-8c04-406c-9502-2b52e24666b4",
+    "createdAt": "2026-10-21T15:10:39.804Z",
+    "updatedAt": "2026-10-21T15:10:39.804Z"
+  },
+  {
+    "question": "Tell me about a situation when your work was criticized.",
+    "answer": "Mention your consistently positive feedback, say you welcome suggestions, then give a minor learning experience from early in your career and how it helped. For recent roles pick something trivial and non-essential, or describe a skill you're working to broaden.",
+    "tags": [
+      "imported"
+    ],
+    "id": "dc366564-9af7-435d-94bf-13cd669eb8e4",
+    "createdAt": "2026-10-21T15:10:39.805Z",
+    "updatedAt": "2026-10-21T15:10:39.805Z"
+  },
+  {
+    "question": "What are your outside interests?",
+    "answer": "Be well-rounded but not seem distracted from work. Gauge the company culture, and use your interests to counter stereotypes (e.g., age); remember they hire you for what you do for them.",
+    "tags": [
+      "imported"
+    ],
+    "id": "4ec9b816-4ed7-4c03-8e80-3d3f6966072d",
+    "createdAt": "2026-10-21T15:10:39.806Z",
+    "updatedAt": "2026-10-21T15:10:39.806Z"
+  },
+  {
+    "question": "The \"Fatal Flaw\" question",
+    "answer": "Be open about the shortcoming, don't apologize, and note that lacking it made you work harder and still achieve strong results. Best of all, prevent it by uncovering needs and matching your strengths early.",
+    "tags": [
+      "imported"
+    ],
+    "id": "0956caaf-1701-4ec9-a773-5533ebb2b963",
+    "createdAt": "2026-10-21T15:10:39.807Z",
+    "updatedAt": "2026-10-21T15:10:39.807Z"
+  },
+  {
+    "question": "How do you feel about reporting to a younger person (minority, woman, etc)?",
+    "answer": "Avoid patronizing remarks and be sincere. Say you admire merit-based hiring and promotion, and that the person's age, gender or race makes no difference since they earned the position.",
+    "tags": [
+      "imported"
+    ],
+    "id": "ca36d03a-95d3-4f6b-b2a8-d60783beacfa",
+    "createdAt": "2026-10-21T15:10:39.808Z",
+    "updatedAt": "2026-10-21T15:10:39.808Z"
+  },
+  {
+    "question": "On confidential matters...",
+    "answer": "Never reveal truly confidential information about a current or former employer, but decline diplomatically while citing your achievements in general terms. Integrity is worth more than the information, and it may be a test.",
+    "tags": [
+      "imported"
+    ],
+    "id": "bd9127d7-a042-49d3-a3f1-393f7a51a08e",
+    "createdAt": "2026-10-21T15:10:39.809Z",
+    "updatedAt": "2026-10-21T15:10:39.809Z"
+  },
+  {
+    "question": "Would you lie for the company?",
+    "answer": "It pits loyalty against integrity. Give a positive statement covering both (you'd never do anything to hurt the company), and if pushed to choose, choose personal integrity.",
+    "tags": [
+      "imported"
+    ],
+    "id": "0b4221a9-f97a-4137-bf89-2821838580b9",
+    "createdAt": "2026-10-21T15:10:39.810Z",
+    "updatedAt": "2026-10-21T15:10:39.810Z"
+  },
+  {
+    "question": "Looking back, what would you do differently in your life?",
+    "answer": "Don't offer regrets or disappointments. Present yourself as happy and fulfilled and say you wouldn't change anything.",
+    "tags": [
+      "imported"
+    ],
+    "id": "6fe717d4-be90-4ad3-8cd7-2e03d0aa8760",
+    "createdAt": "2026-10-21T15:10:39.811Z",
+    "updatedAt": "2026-10-21T15:10:39.811Z"
+  },
+  {
+    "question": "Could you have done better in your last job?",
+    "answer": "Don't confess problems. Say that in hindsight you can always improve but nothing major comes to mind; if needed, cite a disappointment caused by outside conditions you couldn't control.",
+    "tags": [
+      "imported"
+    ],
+    "id": "746bb81a-043a-4d38-9591-d0785d6dac9a",
+    "createdAt": "2026-10-21T15:10:39.812Z",
+    "updatedAt": "2026-10-21T15:10:39.812Z"
+  },
+  {
+    "question": "Can you work under pressure?",
+    "answer": "Say absolutely and back it up with a vivid example of a goal achieved under severe pressure.",
+    "tags": [
+      "imported"
+    ],
+    "id": "b2e13339-7159-461f-ae7a-9c9874c69dbc",
+    "createdAt": "2026-10-21T15:10:39.813Z",
+    "updatedAt": "2026-10-21T15:10:39.813Z"
+  },
+  {
+    "question": "What makes you angry?",
+    "answer": "Avoid sounding like a hothead or a wimp; tailor the answer to your personality and the company's style. A reserved type can say poor performance after clear communication and follow-up irritates them; a tougher type can name traits like laziness, negativity or dishonesty.",
+    "tags": [
+      "imported"
+    ],
+    "id": "1f51bf3a-18ab-430d-a8f2-c08621ee6424",
+    "createdAt": "2026-10-21T15:10:39.814Z",
+    "updatedAt": "2026-10-21T15:10:39.814Z"
+  },
+  {
+    "question": "Why aren't you earning more money at this stage of your career?",
+    "answer": "Say money matters and is part of why you're looking, but doing work you like at a company you respect matters even more. Then describe your ideal role, matched to this opportunity.",
+    "tags": [
+      "imported"
+    ],
+    "id": "d4babdd2-cce9-4ad3-aa42-b1dad7d60916",
+    "createdAt": "2026-10-21T15:10:39.815Z",
+    "updatedAt": "2026-10-21T15:10:39.815Z"
+  },
+  {
+    "question": "Who has inspired you in your life and why?",
+    "answer": "Have a few heroes ready (industry leaders, historical figures, mentors) and explain how their example helped your achievements, emphasizing qualities valuable in the target job.",
+    "tags": [
+      "imported"
+    ],
+    "id": "fca8de3c-9629-43c8-ab6d-0d787b2ba25b",
+    "createdAt": "2026-10-21T15:10:39.816Z",
+    "updatedAt": "2026-10-21T15:10:39.816Z"
+  },
+  {
+    "question": "What was the toughest decision you ever had to make?",
+    "answer": "Prepare a good example showing why it was hard, how you reached the decision, how you carried it out courageously or effectively, and the good result.",
+    "tags": [
+      "imported"
+    ],
+    "id": "0f428534-5b84-4f07-92a2-d6941e1fccca",
+    "createdAt": "2026-10-21T15:10:39.817Z",
+    "updatedAt": "2026-10-21T15:10:39.817Z"
+  },
+  {
+    "question": "Tell me about the most boring job you've ever had.",
+    "answer": "Don't describe a boring job vividly. Say you've never been bored because you find challenges in any role and tackle them energetically.",
+    "tags": [
+      "imported"
+    ],
+    "id": "7120b1cb-34e3-4c22-bae2-1cdbd0a28bf6",
+    "createdAt": "2026-10-21T15:10:39.818Z",
+    "updatedAt": "2026-10-21T15:10:39.818Z"
+  },
+  {
+    "question": "Have you been absent from work more than a few days in any previous position?",
+    "answer": "If there's no problem, stress your excellent attendance and why it matters for a leader. If there was one, minimize it as exceptional and resolved, then give the same attendance message.",
+    "tags": [
+      "imported"
+    ],
+    "id": "cfb7c50e-a1a5-48e0-b744-c4ace5b07295",
+    "createdAt": "2026-10-21T15:10:39.819Z",
+    "updatedAt": "2026-10-21T15:10:39.819Z"
+  },
+  {
+    "question": "What changes would you make if you came on board?",
+    "answer": "Don't propose changes before knowing the operation. Say you'd study everything first and talk with key people, then revisit the concerns the interviewer has mentioned and tie your experience to them.",
+    "tags": [
+      "imported"
+    ],
+    "id": "10bdf034-498f-4d65-9675-9422dd93cda9",
+    "createdAt": "2026-10-21T15:10:39.820Z",
+    "updatedAt": "2026-10-21T15:10:39.820Z"
+  },
+  {
+    "question": "I'm concerned that you don't have as much experience as we'd like in...",
+    "answer": "Identify your weak spots beforehand. Agree the qualification matters, explain your strength there may exceed what your resume shows, and shift focus to the combination of strengths you offer that matches their needs.",
+    "tags": [
+      "imported"
+    ],
+    "id": "1b10a23a-d734-4064-8dfa-9c8c03d6b7b2",
+    "createdAt": "2026-10-21T15:10:39.821Z",
+    "updatedAt": "2026-10-21T15:10:39.821Z"
+  },
+  {
+    "question": "How do you feel about working nights and weekends?",
+    "answer": "Don't flatly refuse. If you're a workaholic, say so; otherwise ask what's normal for their best people and note that top performers may also have families, then explain you're highly productive and may do some work from home.",
+    "tags": [
+      "imported"
+    ],
+    "id": "611a952a-639a-4aed-a967-29bebb133d5b",
+    "createdAt": "2026-10-21T15:10:39.822Z",
+    "updatedAt": "2026-10-21T15:10:39.822Z"
+  },
+  {
+    "question": "Are you willing to relocate or travel?",
+    "answer": "Find out the actual relocation/travel requirements first. Either say no problem and decide after getting the offer, or voice a reservation while staying open for the right opportunity, depending on how eager you are.",
+    "tags": [
+      "imported"
+    ],
+    "id": "e2e8acf7-a191-4579-84f4-aaaee7559c1b",
+    "createdAt": "2026-10-21T15:10:39.823Z",
+    "updatedAt": "2026-10-21T15:10:39.823Z"
+  },
+  {
+    "question": "Do you have the stomach to fire people? Have you had experience firing many people?",
+    "answer": "Don't boast about firing many; it may hint at poor hiring or a harsh temperament. Describe your sensible approach of hiring well and training well, so firing is a last resort that you handle decisively when needed.",
+    "tags": [
+      "imported"
+    ],
+    "id": "2a8fd2cd-3529-4846-875a-93b3b6bea1ad",
+    "createdAt": "2026-10-21T15:10:39.824Z",
+    "updatedAt": "2026-10-21T15:10:39.824Z"
+  },
+  {
+    "question": "Why have you had so many jobs?",
+    "answer": "Minimize job-hopper image on your resume (drop short stints, use years only). In person, describe your moves as a growth pattern, attribute some to outside circumstances, note moves were mostly early career, and cite your longer stays.",
+    "tags": [
+      "imported"
+    ],
+    "id": "c24e0440-54f7-4f7f-986b-b00b9c3b31ea",
+    "createdAt": "2026-10-21T15:10:39.825Z",
+    "updatedAt": "2026-10-21T15:10:39.825Z"
+  },
+  {
+    "question": "What do you see as the proper role/mission of... a good (job title you're seeking); a good manager; an executive in serving the community; a leading company in our industry; etc.",
+    "answer": "Prepare ahead: for each category identify three to six key qualities for success, tuned to the hiring company's culture and the interviewer's priorities, and memorize them.",
+    "tags": [
+      "imported"
+    ],
+    "id": "40bcf4f7-3ee3-4f32-a916-58c767c6257f",
+    "createdAt": "2026-10-21T15:10:39.826Z",
+    "updatedAt": "2026-10-21T15:10:39.826Z"
+  },
+  {
+    "question": "What would you say to your boss if he's crazy about an idea, but you think it stinks?",
+    "answer": "Choose integrity over loyalty. Highlight the positives, state reservations objectively and constructively, aim to strengthen the idea, and give full support if he decides to proceed anyway.",
+    "tags": [
+      "imported"
+    ],
+    "id": "ac9e4a5a-faec-4387-93d1-8f1a5e5ece9d",
+    "createdAt": "2026-10-21T15:10:39.827Z",
+    "updatedAt": "2026-10-21T15:10:39.827Z"
+  },
+  {
+    "question": "How could you have improved your career progress?",
+    "answer": "Don't rewrite your history. Say you're happy with your progress and take responsibility for it; at most, outside factors you couldn't foresee might have changed timing, but no regrets.",
+    "tags": [
+      "imported"
+    ],
+    "id": "94271403-bed7-4169-930b-38be2c01f227",
+    "createdAt": "2026-10-21T15:10:39.828Z",
+    "updatedAt": "2026-10-21T15:10:39.828Z"
+  },
+  {
+    "question": "What would you do if a fellow executive on your own corporate level wasn't pulling his/her weight...and this was hurting your department?",
+    "answer": "Gauge the firm's political style and apply sound human-relations principles: go directly to the person and seek a constructive solution. If that fails, keep trying persistently, widening to others including your boss, to show the benefits of cooperation.",
+    "tags": [
+      "imported"
+    ],
+    "id": "09124d70-f6fe-4a71-bfd2-c9bcc3b14bbf",
+    "createdAt": "2026-10-21T15:10:39.829Z",
+    "updatedAt": "2026-10-21T15:10:39.829Z"
+  },
+  {
+    "question": "You've been with your firm a long time. Won't it be hard switching to a new company?",
+    "answer": "Show you've grown and adapted through varied responsibilities and new situations at your current firm, thrive on new challenges, and point out similarities between the old and new roles.",
+    "tags": [
+      "imported"
+    ],
+    "id": "19760341-fd05-41dd-8a63-e3da3c859a4e",
+    "createdAt": "2026-10-21T15:10:39.830Z",
+    "updatedAt": "2026-10-21T15:10:39.830Z"
+  },
+  {
+    "question": "May I contact your present employer for a reference?",
+    "answer": "If your search is confidential, say so, ask that discussion stay private for now, and promise they can contact the employer once you both agree the time is right, noting your pride in your record.",
+    "tags": [
+      "imported"
+    ],
+    "id": "fd1677f7-df1d-4015-b24b-f32b66c3357c",
+    "createdAt": "2026-10-21T15:10:39.831Z",
+    "updatedAt": "2026-10-21T15:10:39.831Z"
+  },
+  {
+    "question": "Give me an example of your creativity (analytical skill...managing ability, etc.)",
+    "answer": "Being unprepared is the worst mistake. Keep a memorized list of top achievements and frame the relevant one as an example of the quality asked about.",
+    "tags": [
+      "imported"
+    ],
+    "id": "39981a9d-30f3-461a-98e1-bdab7abbd1ea",
+    "createdAt": "2026-10-21T15:10:39.832Z",
+    "updatedAt": "2026-10-21T15:10:39.832Z"
+  },
+  {
+    "question": "Where could you use some improvement?",
+    "answer": "Another weakness probe; keep it positive. Name a cutting-edge, non-essential area of your field that you're excited to explore in the coming months.",
+    "tags": [
+      "imported"
+    ],
+    "id": "a9bb7c2d-3095-4054-a268-bd3151a65dbe",
+    "createdAt": "2026-10-21T15:10:39.833Z",
+    "updatedAt": "2026-10-21T15:10:39.833Z"
+  },
+  {
+    "question": "What do you worry about?",
+    "answer": "Neither admit to worrying nor claim you never do. Redefine worry as goal-oriented tenacity: you keep working on anything blocking your goals until solved.",
+    "tags": [
+      "imported"
+    ],
+    "id": "d06d58f9-640d-4383-bb96-8097714a66c8",
+    "createdAt": "2026-10-21T15:10:39.834Z",
+    "updatedAt": "2026-10-21T15:10:39.834Z"
+  },
+  {
+    "question": "How many hours a week do you normally work?",
+    "answer": "Avoid a specific number. If a workaholic and the company would like it, say so; otherwise say you've always worked hard and long hours, and that you enjoy problem-solving so work is often on your mind.",
+    "tags": [
+      "imported"
+    ],
+    "id": "4df1b82d-541b-4459-bb10-ada916cb6934",
+    "createdAt": "2026-10-21T15:10:39.835Z",
+    "updatedAt": "2026-10-21T15:10:39.835Z"
+  },
+  {
+    "question": "What's the most difficult part of being a (job title)?",
+    "answer": "Recast difficult as challenging, pick something everyone in the field finds challenging but where you excel, and describe your process and the specific results you achieve.",
+    "tags": [
+      "imported"
+    ],
+    "id": "7db4d334-7217-4ee8-a77a-1b78918447e2",
+    "createdAt": "2026-10-21T15:10:39.836Z",
+    "updatedAt": "2026-10-21T15:10:39.836Z"
+  },
+  {
+    "question": "The \"Hypothetical Problem\"",
+    "answer": "Don't try to solve it on the spot with partial facts. Describe your methodical process: analyze, consult people, generate options, choose, and monitor results.",
+    "tags": [
+      "imported"
+    ],
+    "id": "ef71cdb2-7d52-4fc8-98a3-eef2dafc78f6",
+    "createdAt": "2026-10-21T15:10:39.837Z",
+    "updatedAt": "2026-10-21T15:10:39.837Z"
+  },
+  {
+    "question": "What was the toughest challenge you've ever faced?",
+    "answer": "Have a recent example ready that shows either a quality key to this job or an always-valued one like leadership, initiative, persistence or courage.",
+    "tags": [
+      "imported"
+    ],
+    "id": "cdd9bf50-4972-4852-95fb-8506132f81d3",
+    "createdAt": "2026-10-21T15:10:39.838Z",
+    "updatedAt": "2026-10-21T15:10:39.838Z"
+  },
+  {
+    "question": "Have you considered starting your own business?",
+    "answer": "Gauge the company culture. Be honest but not too enthusiastic or too dismissive: in a formal large firm downplay it, in an entrepreneurial one say you get the best of both worlds; either way present the desire as past, not future.",
+    "tags": [
+      "imported"
+    ],
+    "id": "933c3c7b-08de-4135-a268-3e6cdc921f74",
+    "createdAt": "2026-10-21T15:10:39.839Z",
+    "updatedAt": "2026-10-21T15:10:39.839Z"
+  },
+  {
+    "question": "What are your goals?",
+    "answer": "Have specific goals for career, personal development, family, health and community, with milestones, timeframes and steps taken, delivered concisely and within about two minutes.",
+    "tags": [
+      "imported"
+    ],
+    "id": "1e815b36-7d75-4ab5-b3ea-5710371b1aa9",
+    "createdAt": "2026-10-21T15:10:39.840Z",
+    "updatedAt": "2026-10-21T15:10:39.840Z"
+  },
+  {
+    "question": "What do you look for when you hire people?",
+    "answer": "Be prepared and frame your answer around three things: can they do the work, will they do the work (motivation), and will they fit the team.",
+    "tags": [
+      "imported"
+    ],
+    "id": "c44daa6a-5ccc-4679-917b-35bd0e5fe211",
+    "createdAt": "2026-10-21T15:10:39.841Z",
+    "updatedAt": "2026-10-21T15:10:39.841Z"
+  },
+  {
+    "question": "Sell me this stapler...(this pencil...this clock...or some other object on interviewer's desk).",
+    "answer": "Apply the core sales rule: find out what the person wants first. Ask questions about why they'd want it, present features matched to their answers, then close by asking what price is reasonable; if they resist, ask which desk item they'd actually want and repeat.",
+    "tags": [
+      "imported"
+    ],
+    "id": "55c96d45-571b-44a8-8d7c-2d76f2760611",
+    "createdAt": "2026-10-21T15:10:39.842Z",
+    "updatedAt": "2026-10-21T15:10:39.842Z"
+  },
+  {
+    "question": "\"The Salary Question\" - How much money do you want?",
+    "answer": "Don't raise salary first, postpone it until they want you, get them to name the range before you do, know the market (people usually seek a 20-25% bump), and never lie about current pay though you may include the value of benefits.",
+    "tags": [
+      "imported"
+    ],
+    "id": "03af7791-d22c-4411-934e-f1f18bf40ef6",
+    "createdAt": "2026-10-21T15:10:39.843Z",
+    "updatedAt": "2026-10-21T15:10:39.843Z"
+  },
+  {
+    "question": "The Illegal Question",
+    "answer": "You can assert your right not to answer, answer if it helps you, or best, address the underlying concern diplomatically without answering directly (e.g., reassure about age or commitment). Ultimately, strong performance defuses such fears.",
+    "tags": [
+      "imported"
+    ],
+    "id": "cb08413d-2b9e-4d36-89b6-c0b0f11a4ea9",
+    "createdAt": "2026-10-21T15:10:39.844Z",
+    "updatedAt": "2026-10-21T15:10:39.844Z"
+  },
+  {
+    "question": "The \"Secret\" Illegal Question",
+    "answer": "Unspoken biases (disability, age, minority status, etc.) can't be addressed directly. Instead, proactively and without defensiveness stress strengths and accomplishments that counterbalance any likely unspoken doubt.",
+    "tags": [
+      "imported"
+    ],
+    "id": "2bd4a4f4-34d3-4c9d-8b55-456afec49eea",
+    "createdAt": "2026-10-21T15:10:39.845Z",
+    "updatedAt": "2026-10-21T15:10:39.845Z"
+  },
+  {
+    "question": "What was the toughest part of your last job?",
+    "answer": "Say nothing in your prior role was overly difficult. If pressed, talk about the aspects you enjoyed most that matter to the new job and those you enjoyed least being unimportant to it.",
+    "tags": [
+      "imported"
+    ],
+    "id": "f245becd-42df-48ca-a5d6-3f360d4f606f",
+    "createdAt": "2026-10-21T15:10:39.846Z",
+    "updatedAt": "2026-10-21T15:10:39.846Z"
+  },
+  {
+    "question": "How do you define success...and how do you measure up to your own definition?",
+    "answer": "Offer a well-accepted definition of success as progress toward worthy goals, then show how your career achievements meet it, summarizing your goals and results.",
+    "tags": [
+      "imported"
+    ],
+    "id": "c055c0ae-d0cf-471c-bc3f-78bc4413bac1",
+    "createdAt": "2026-10-21T15:10:39.847Z",
+    "updatedAt": "2026-10-21T15:10:39.847Z"
+  },
+  {
+    "question": "\"The Opinion Question\" - What do you think about...Abortion...The President...The Death Penalty...(or any other controversial subject)?",
+    "answer": "Don't give opinions that could clash with the interviewer's. Deflect by asking a question back such as why they ask, or state a harmless generality everyone agrees on.",
+    "tags": [
+      "imported"
+    ],
+    "id": "9b1fc929-79b1-4121-9406-b2984e375da2",
+    "createdAt": "2026-10-21T15:10:39.848Z",
+    "updatedAt": "2026-10-21T15:10:39.848Z"
+  },
+  {
+    "question": "If you won $10 million lottery, would you still work?",
+    "answer": "Avoid sounding lazy or insincere. Say that purposeful work is essential to a happy life, you'd stay involved in your career in some form, and reliable hard work builds more fortunes than lotteries.",
+    "tags": [
+      "imported"
+    ],
+    "id": "8160f53d-fb8b-4539-8916-9ca9362803fa",
+    "createdAt": "2026-10-21T15:10:39.849Z",
+    "updatedAt": "2026-10-21T15:10:39.849Z"
+  },
+  {
+    "question": "Looking back on your last position, have you done your best work?",
+    "answer": "Cover both paths: say you always do your best and that your best work is happening right now, then recap the factors and strengths driving your current peak.",
+    "tags": [
+      "imported"
+    ],
+    "id": "9c6c8bfc-36ee-4203-a7bd-c2e949358ce3",
+    "createdAt": "2026-10-21T15:10:39.850Z",
+    "updatedAt": "2026-10-21T15:10:39.850Z"
+  },
+  {
+    "question": "Why should I hire you from the outside when I could promote someone from within?",
+    "answer": "Acknowledge that promoting from within is a good policy, then show the strongest-candidate case by recapping qualifications unique to you that match the department's biggest needs.",
+    "tags": [
+      "imported"
+    ],
+    "id": "700d2b30-f51c-4d07-9660-c1cbdb613bc7",
+    "createdAt": "2026-10-21T15:10:39.851Z",
+    "updatedAt": "2026-10-21T15:10:39.851Z"
+  },
+  {
+    "question": "Tell me something negative you've heard about our company...",
+    "answer": "Don't relay gossip or unflattering news. Simply follow the never-be-negative rule.",
+    "tags": [
+      "imported"
+    ],
+    "id": "758fb0e9-dd23-4926-8d42-bcdd3c317017",
+    "createdAt": "2026-10-21T15:10:39.852Z",
+    "updatedAt": "2026-10-21T15:10:39.852Z"
+  },
+  {
+    "question": "On a scale of one to ten, rate me as an interviewer.",
+    "answer": "Don't give a number and don't criticize. Sincerely compliment the interviewer's style as you've observed it (e.g., thorough and tough-minded, or methodical and analytical).",
+    "tags": [
+      "imported"
+    ],
+    "id": "fde84b9e-fc05-4e23-a704-8f2771099054",
+    "createdAt": "2026-10-21T15:10:39.853Z",
+    "updatedAt": "2026-10-21T15:10:39.853Z"
+  },
+  {
+    "question": "How do you handle unexpected situations at work?",
+    "answer": "I stay calm and assess the situation carefully. I focus on finding practical solutions, prioritize tasks, and adapt quickly to ensure minimal disruption to work.",
+    "tags": [
+      "imported"
+    ],
+    "id": "4cbfe02e-ebfa-4e1d-8c59-8807931edc0f",
+    "createdAt": "2026-10-21T15:10:39.854Z",
+    "updatedAt": "2026-10-21T15:10:39.854Z"
+  },
+  {
+    "question": "What does professionalism mean to you?",
+    "answer": "Professionalism means being responsible, respectful, and consistent in delivering quality work while maintaining a positive attitude and strong work ethics.",
+    "tags": [
+      "imported"
+    ],
+    "id": "8d08702b-a58e-49f1-b5c4-12ce85960415",
+    "createdAt": "2026-10-21T15:10:39.855Z",
+    "updatedAt": "2026-10-21T15:10:39.855Z"
+  },
+  {
+    "question": "How do you ensure clear communication at work?",
+    "answer": "I make sure to listen actively, speak clearly, and confirm understanding. I also use proper channels and keep everyone informed to avoid confusion.",
+    "tags": [
+      "imported"
+    ],
+    "id": "9ad50a53-5104-444e-bbe6-8d346abd3bcb",
+    "createdAt": "2026-10-21T15:10:39.856Z",
+    "updatedAt": "2026-10-21T15:10:39.856Z"
+  },
+  {
+    "question": "What would you do if you didn't understand a task?",
+    "answer": "I would ask for clarification to ensure I fully understand the expectations. This helps me complete the task accurately and efficiently.",
+    "tags": [
+      "imported"
+    ],
+    "id": "441fd595-a02f-4b86-a6e8-56a047a341fa",
+    "createdAt": "2026-10-21T15:10:39.857Z",
+    "updatedAt": "2026-10-21T15:10:39.857Z"
+  },
+  {
+    "question": "How do you handle repetitive mistakes?",
+    "answer": "I analyze the root cause, take corrective action, and implement strategies to prevent the mistake from happening again.",
+    "tags": [
+      "imported"
+    ],
+    "id": "97c5237f-fdbe-4657-a184-aaabd5ff8793",
+    "createdAt": "2026-10-21T15:10:39.858Z",
+    "updatedAt": "2026-10-21T15:10:39.858Z"
+  },
+  {
+    "question": "תשובה לראיון: שימוש בבינה מלאכותית בעבודה היומיומית",
+    "answer": "גרסה בעברית טהורה. בראיון היי-טק ישראלי טבעי לערבב מונחים באנגלית, אז הגרסה הזו לתרגול ויזואלי או הצגה לא-טכנית. זמן דיבור משוער: 2:30–3:00 דקות.\n\n1. עיקרון פעולה\nהגעתי למסקנה שהקשר הוא היכולת הסניורית האמיתית כשעובדים עם בינה מלאכותית. ההנחיות זה החלק הקל. בניית זיכרון פרויקט, כלים מותאמים אישית, ולולאות משוב שגורמות למודל באמת להבין את בסיס הקוד שלך — שם הרווחים מצטברים.\n\n2. תהליך העבודה היומיומי\nבאופן קונקרטי, תהליך העבודה שלי נראה ככה. במשימה חדשה, אני מתחיל בסבב מחקר של קלאוד על הקוד הרלוונטי. אם יש הקשר תחומי שאין לי, אני מארגן פגישות עם האנשים שיש להם, מקליט אותה, ומחזיר את התמליל לקלאוד כהקשר. משם: תכנון, מימוש, סבב ריוויו ראשון של קלאוד, ואז ריוויו אנושי.\n\nשני דברים שאני עושה שרוב המהנדסים לא. ראשית, יש לי כלי לקוד ריוויו שאני מעדכן עם כל הערה משמעותית שחברי הצוות משאירים על בקשות מיזוג — ככה קלאוד תופס את אותם סוגי בעיות במשימה הבאה. שנית, כשהמשימה נסגרת אני מריץ כלי לסיכום מפגש שמסכם את העבודה ומוסיף לזיכרון המתמשך של הפרויקט. עם הזמן, ההבנה של המודל את בסיס הקוד מצטברת.\n\n3. דוגמה קונקרטית: בניית הכלי לסיכום מפגש\nאתן דוגמה קונקרטית. כמה חודשים אחרי שהתחלתי בהאניקומב, עבדתי על מספר שירותים — פלקון, איץ'-סי-נסט, פוליסי-לייף-סייקל ועוד — והייתי נתקל באותם חיכוך שוב ושוב. הייתי פותח קלאוד על משימה חדשה ומוצא את עצמי מסביר מחדש את אותם דברים. כן, סיכמנו על הדפוס הזה שבוע שעבר. לא, הצוות הזה אחראי על השירות הזה. כל מפגש היה מתחיל מאפס.\n\nהחלטתי שההשקעה הנכונה היא לתקן את אובדן ההקשר במקום פשוט לחיות איתו, כי העלות תלך ותצטבר על כל משימה עתידית.\n\nבניתי כלי שנקרא רפ-סשן. בסוף כל מפגש, הוא מסכם את העבודה וכותב מסמכות לתיקיית זיכרון ספציפית לפרויקט. כמה החלטות עיצוב שחשובות.\n\nראשית, זיהוי הפרויקט אוטומטי — הכלי ממפה את תיקיית העבודה לנתיב הזיכרון, ואם המפגש הזכיר מאגרי קוד אחרים, הוא כותב רשומות בין-מאגריות גם אליהם.\n\nשנית, וזה החלק שהיה הכי חשוב לעשות נכון: מה לשמור מול מה לדלג. הכלי תופס החלטות, אילוצים, חוקים עסקיים עם הנמקה, מלכודות טרמינולוגיה, והעדפות שתיקנתי אותו עליהן. הוא במפורש מדלג על מה שלא ראוי לשמירה: עבודה בתהליך, נקודתיים שכבר חיים בקומיטים, תיקונים וכל דבר שאפשר פשוט להריץ עליו גיט לוג או גרפ ולמצוא. אם זה ניתן לחילוץ — זה לא צריך להיות בזיכרון. רעש בזיכרון הופך את ההקשר לגרוע יותר, לא טוב יותר — אז הכללים של מה לדלג זה המקום שבו הערך האמיתי מסתתר.\n\nשלישית, יש שלב של אישור אנושי: הכלי מציג רשומות לפני שהוא כותב, ומסמן כל דבר לא ודאי כדי שאני אוכל לפסול.\n\nהתוצאה הייתה כפולה. אישית, הפסקתי למצוא את עצמי מסביר מחדש דברים. והההוכחה שזה באמת עובד מעבר לתחושה האישית: ראש הצוות שלי ראה אותי משתמש בזה, ביקש שאדגים את זה לצוות, ועוד שני מהנדסים בצוות משתמשים בזה היום.\n\n4. איפה אני לא משתמש בבינה מלאכותית\nלסיום — יש לי כללים ברורים לגבי מה אני לא נוגע בו עם בינה מלאכותית. מיגרציות סכמה בסביבת הפרודקשן ומיגרציות נתונים — אני בעל ההחזרה לאחור, וקלאוד לא מבין את מבנה הנתונים שלי. העלות של טעות עדינה כאן היא שיבוש שקשה לתפוס אחרי.\n\nנתיבים רגישים מבחינת אבטחה — אימות, טיפול בסודות, בידוד דיירים. אנחנו פלטפורמת ביטוח רב-דיירית; אלה נכתבים ידנית ונבדקים ידנית.\n\nוהכלל החשוב: אני לא שם קוד שנוצר בבינה מלאכותית מול קוד ריוויאור אנושי לפני שאני בעצמי קראתי והבנתי כל שורה. בינה מלאכותית לא אמורה להוריד את רף הריוויו — אם כבר, היקף הקוד שנוצר אומר שהרף חייב לעלות.",
+    "tags": [
+      "imported"
+    ],
+    "id": "6a370f50-7a2c-4514-9eae-1f6e573a14e6",
+    "createdAt": "2026-10-21T15:10:39.859Z",
+    "updatedAt": "2026-10-21T15:10:39.859Z"
+  },
+  {
+    "question": "מה לגבי פי-איי-איי או נתוני לקוחות שעולים בפגישות שאתה מקליט? איך זה לא דולף לזיכרון? — אתה בחברת ביטוח",
+    "answer": "תהיה מוכן עם תשובה אמיתית: מה אתה מקליט, מה לא, ומה היית עושה אחרת אם זה היה במחקר רגולטורי.",
+    "tags": [
+      "imported"
+    ],
+    "id": "31bd68cd-74f0-4716-8b10-acfe7cf11101",
+    "createdAt": "2026-10-21T15:10:39.860Z",
+    "updatedAt": "2026-10-21T15:10:39.860Z"
+  },
+  {
+    "question": "איך אתה באמת מוודא שאתה מבין כל שורה לפני שאתה שולח פול?",
+    "answer": "תשובה אמיתית: מריץ לוקאלית, כותב טסטים אם חסרים, עובר על אדג' קייסים ידנית. אותו סטנדרט כמו קוד שכתבתי בעצמי.",
+    "tags": [
+      "imported"
+    ],
+    "id": "88340a09-1ccb-41bb-b461-00a33f2a1ecf",
+    "createdAt": "2026-10-21T15:10:39.861Z",
+    "updatedAt": "2026-10-21T15:10:39.861Z"
+  },
+  {
+    "question": "מה קורה כשרשומות בזיכרון סותרות אחת את השנייה לאורך זמן — נניח החלטה שנהפכה?",
+    "answer": "תשובה כנה: עדיין לא פתרתי לגמרי. בכוונה שמרתי על שלב הוטו האנושי בדיוק בשביל המקרים האלה. שוקל טי-טי-אל או פרון תקופתי.",
+    "tags": [
+      "imported"
+    ],
+    "id": "81387f1c-8d3b-440b-b6a5-2415c88e1701",
+    "createdAt": "2026-10-21T15:10:39.862Z",
+    "updatedAt": "2026-10-21T15:10:39.862Z"
+  },
+  {
+    "question": "תראה לי רשומה אמיתית מהזיכרון של משימה אחרונה.",
+    "answer": "תהיה מוכן עם דוגמה קונקרטית. אם אתה לא יכול לפתוח אחת בראיון, תזכור אחת מהזיכרון.",
+    "tags": [
+      "imported"
+    ],
+    "id": "266f3e1f-7f76-4005-8d2b-011c99a77e11",
+    "createdAt": "2026-10-21T15:10:39.863Z",
+    "updatedAt": "2026-10-21T15:10:39.863Z"
+  },
+  {
+    "question": "כמה תכופות אתה רואה את הכלי מציע משהו שאתה פוסל? מה התדירות?",
+    "answer": "אם אתה לא יודע, תגיד שאתה לא יודע. אל תמציא.",
+    "tags": [
+      "imported"
+    ],
+    "id": "09531e76-ef1c-477e-b9ab-5d41ac4bf4de",
+    "createdAt": "2026-10-21T15:10:39.864Z",
+    "updatedAt": "2026-10-21T15:10:39.864Z"
+  },
+  {
+    "question": "ספר על challenge שעמדת בפניו והתגברת עליו (ראיון HR ראשון)",
+    "answer": "גרסה לתרגול: עברית עם מונחים באנגלית בשורות נפרדות. זמן יעד: 90-120 שניות בדיבור רגיל. הסיפור: Workflow Orchestration Engine באופטימוב, 2019. הערה: זו גרסה דחוסה לראיון HR. בראיון טכני יש גרסה מורחבת עם פרטי ארכיטקטורה. אל תערבב.\n\nהפתיחה — מסגור (10 שניות): אספר על פרויקט שהיה challenge אמיתי מבחינה ארכיטקטונית — לא רק טכני אלא גם של trade-offs שצריך להגן עליהם. זה היה ב-2019 באופטימוב.\n\nSituation — המצב (20-25 שניות): הצטרפתי לאופטימוב כ-Senior Backend Engineer ושובצתי לבעלות על ה-Workflow Orchestration Engine של החברה. המנוע הריץ בערך 500 לקוחות, עם 1,200 workflows מוגדרים, על ארבע מכונות Agent בלבד. הבעיה הייתה noisy neighbors — action כבד של לקוח אחד יכול היה להקפיא workflows של עשרות לקוחות אחרים על אותו Agent. בששת החודשים שלפני שהצטרפתי, היו בערך 25 incidents כאלה — אחד בשבוע — וטיפול בכל אחד לקח עד שעה. Ops היו מקבלים page קודם, ורק אחר כך מושכים אותנו לסלאק. ובמקביל, צוות ה-Data היה תקוע חודשים בניסיון לאינטגרציה עם Airflow כי הארכיטקטורה לא תמכה ב-async external workflows.\n\nTask — המשימה (15 שניות): זה היה פרויקט הכניסה שלי. הארכיטקט הראשי הביא לי את ה-failure pattern. ה-non-negotiables היו קשוחים: zero downtime ו-backward compatibility על ארבעה מימדים — ה-PM API שצרכנים אחרים תלויים בו, כל ה-workflows שכבר רצים בייצור, ה-Coordi UI של צוותי ה-Ops ופורמט ההודעות ב-RabbitMQ. טווח הזמן: שישה חודשים מ-design ל-GA.\n\nAction — מה עשיתי (25-30 שניות): שקלתי שתי אלטרנטיבות לפני שבחרתי. הראשונה — rewrite מלא ל-Kafka עם Event Sourcing. נפסלה כי זמן הפיתוח היה מוערך בשנים, לא חודשים. השנייה — אימוץ פתרון מהשוק כמו Temporal או Airflow כ-engine עצמו. זה שבר backward compatibility על כל ארבעת הרבדים. אז בחרתי Sidecar Pattern — בניתי שני שירותים חדשים: Starter שמפעיל workflows חיצוניים async ו-Listener שמקבל HTTP callback ומחזיר תוצאה ל-PM. ה-PM In-House נשאר במקום עם כל החולשות שלו, אבל קיבל יכולות חדשות בלי שבר. הייתי sole IC על הכתיבה. עבדתי עם צוות ה-Data על צד ה-Airflow ועם DevOps על תשתית ה-GCP. ה-rollout היה משעמם בכוונה — feature flags כפולים, shadow mode ו-rollback פשוט של הורדת flag.\n\nResult — התוצאה (15 שניות): ה-rollout עבר עם zero downtime בייצור. בשנה שאחרי עלו על המסלול 40-60 workflows חיצוניים חדשים שלא היו אפשריים קודם. צוות ה-Data, שהיה תקוע חודשים, שוחרר. מעבר לבעיה המיידית, הפרויקט הפך את ה-Workflow Engine מ-service ל-platform שצוותים אחרים יכלו להרחיב.\n\nWhat I learned + 2026 reflection (15-20 שניות): מה שלמדתי — הצפת trade-offs בעצמי ב-design review היא חלק מהעבודה של סניור. הצפתי את ה-dual maintenance debt של Sidecar בעצמי כשאף אחד לא ביקש, כי אני מעדיף את השיחה הקשה ב-design time ולא ב-incident time בעוד שנה. ובכנות — אם הייתי בונה את זה היום ב-2026, לא הייתי בוחר Sidecar. אני עובד יום-יום עם Temporal באניקומב והוא פותר אותו set של בעיות באופן native. Sidecar היה הבחירה הנכונה לאילוצים של 2019. זו תשובה של 2019, לא של 2026.\n\nתזמון יעד: 90-120 שניות. אם זה עולה על 150 שניות — קצר את חלק ה-Action, זה החלק שהכי קל לנפח עם פרטים טכניים. תכלית: לקרוא בקול רם, לתזמך את עצמך, ולכוון לטון מדובר וביטחון של בעלים, לא של דוח.\n\nדברים שאסור להגיד: \"אבל הכול עבד בסוף\" — שמע ילדותי. סניור מציג גם את הקושי האמיתי challenge זה היה. | \"אני sole IC\" ... אל תסתיר את הבעלות. אתה היית צוות שלם עבד על זה — על הכתיבה, וזה חלק מהסיפור. | \"אני proud לדבר על זה\" — לא צריך להגיד את זה. תן לסיפור לדבר. | זה ראיון HR או MassTransit על Sidecar Pattern לא להיכנס לפרטים טכניים עמוקים על — שמור את העומק לראיון הטכני. | \"הייתי צריך יותר זמן\" / \"התקציב היה לחוץ\" — קלישאה ולא רלוונטי.",
+    "tags": [
+      "imported"
+    ],
+    "id": "72660c18-cb9a-4fd0-adce-f25c44ac5a84",
+    "createdAt": "2026-10-21T15:10:39.865Z",
+    "updatedAt": "2026-10-21T15:10:39.865Z"
+  },
+  {
+    "question": "למה לא פשוט תיקנת את ה-noisy neighbor ישירות במקום לבנות שכבה חדשה?",
+    "answer": "כי noisy neighbor היה סימפטום, לא הבעיה. הבעיה האמיתית הייתה ש-PM In-House לא תמך ב-async external execution. אם רק הייתי מתקן isolation היינו פותרים את הסימפטום אבל לא משחררים את צוות ה-Data. זה היה trade-off מודע — לעבוד על השורש, לא על הסימפטום.",
+    "tags": [
+      "imported"
+    ],
+    "id": "090fd94d-66e3-4c5f-b4cf-f136b66fde7e",
+    "createdAt": "2026-10-21T15:10:39.866Z",
+    "updatedAt": "2026-10-21T15:10:39.866Z"
+  },
+  {
+    "question": "איך וידאת zero downtime בפועל?",
+    "answer": "ארבעה מנגנונים. אחד — feature flags כפולים, אחד לפי tenant ואחד לפי סוג workflow. שניים — shadow mode לפני חשיפה לכל tenant. שלוש — אמיתי: backward compatibility tests על כל ה-workflows הקיימים. ארבע — rollback path של הורדת flag בלי לגעת בקוד.",
+    "tags": [
+      "imported"
+    ],
+    "id": "111dfae7-6d66-4a3f-a111-6ad0479980e0",
+    "createdAt": "2026-10-21T15:10:39.867Z",
+    "updatedAt": "2026-10-21T15:10:39.867Z"
+  },
+  {
+    "question": "ה-dual maintenance debt שהזכרת — איך זה התפתח בפועל?",
+    "answer": "התפתח בדיוק כמו שצפיתי. ה-PM In-House נשאר בייצור, וכל פיצ'ר חדש דרש החלטה אם להוסיף ל-PM הישן או ל-Sidecar החדש. בדיעבד הייתי מצרף ל-design doc גם deprecation roadmap ל-PM, לא רק launch plan. זה gap שלי באז.",
+    "tags": [
+      "imported"
+    ],
+    "id": "98469218-d0a3-4ff4-bccb-ae4c91695a12",
+    "createdAt": "2026-10-21T15:10:39.868Z",
+    "updatedAt": "2026-10-21T15:10:39.868Z"
+  },
+  {
+    "question": "מה הכי קשה היה?",
+    "answer": "להגן על Sidecar מול קולגות שרצו rewrite ל-Kafka. זה היה design discussion לא פשוט — והייתי צריך להציג את ה-trade-off ביושר, כולל החסרונות של הבחירה שלי. בסוף ההיגיון של zero downtime ניצח, אבל זה היה design review אגרסיבי.",
+    "tags": [
+      "imported"
+    ],
+    "id": "6b3e2780-2381-499a-858c-0e900bf1eb87",
+    "createdAt": "2026-10-21T15:10:39.869Z",
+    "updatedAt": "2026-10-21T15:10:39.869Z"
+  },
+  {
+    "question": "אתה מספר סיפור משש שנים אחורה. מה עשית מאז?",
+    "answer": "שאלה הוגנת. מאז עברתי לתפקיד Team Lead לאופטימוב, וניהלתי צוות מבוזר ארבע שנים. ואז באניקומב, השנה האחרונה, חזרתי ל-IC ועובד יום-יום עם Temporal ועם event-driven microservices בייצור. הסיפור הזה הוא לא הכי טרי שיש לי — הוא הכי מובנה כדוגמה ל-trade-off ארכיטקטוני שצריך להגן עליו לטווח ארוך.",
+    "tags": [
+      "imported"
+    ],
+    "id": "4b2d074b-2d16-48be-ad49-1cb3993aab6e",
+    "createdAt": "2026-10-21T15:10:39.870Z",
+    "updatedAt": "2026-10-21T15:10:39.870Z"
+  },
+  {
+    "question": "HR ראשון: \"איפה אתה רואה את עצמך בעוד 5 שנים?\" — תשובה לראיון",
+    "answer": "גרסה לתרגול: עברית עם מונחים באנגלית בשורות נפרדות. זמן יעד: 60-75 שניות בדיבור רגיל.\n\nהפתיחה — מסגור (10 שניות): אענה ישר — לא במונחים של תארים אלא של סוג העבודה שאני רוצה לעשות, כי אצלי התואר תמיד נגזר מהעומק הטכני, לא הפוך.\n\nהליבה — שנה-שנתיים קדימה (15-20 שניות): ב-1-2 השנים הראשונות אני רוצה להגיע למצב שבו אני באמת own את הליבה של מערכת distributed מורכבת — לא רק לתרום לה אלא להיות הנקודה שאנשים פונים אליה לגבי architectural decisions שלה. זה אומר להבין את ה-domain לעומק, לא רק את הטכנולוגיה, ולבנות track record של החלטות ש-hold up לאורך זמן. המעבר שלי מ-Team Lead חזרה ל-hands-on היה מכוון בדיוק בשביל זה — אני רוצה לבנות שכבת עומק טכני שלא בניתי כשהייתי בתפקיד ניהולי.\n\nהליבה — 3-5 שנים קדימה (20-25 שניות): ב-5 שנים אני רואה את עצמי במקום של Staff-level depth על distributed systems ו-AI infrastructure. עדיין hands-on על המערכות המורכבות ביותר, אבל גם הנקודה הטבעית שצוותים אחרים פונים אליה כשיש החלטות ארכיטקטוניות חוצות-צוותים. זה לא תפקיד ניהולי — זה technical leadership מתוך IC: לחנוך מהנדסים, להוביל design discussions, לכתוב את ה-docs שמייצרים יישור קו בארגון. אני כבר עושה את זה בקטן היום — עם הכלים הפנימיים שבניתי בהאניקומב ועם mentoring שאני ממשיך לעשות — והכיוון הוא להרחיב את ההשפעה הזו בלי לוותר על הקוד.\n\nהקשר לתחום — לא לחברה ספציפית (10-15 שניות): הצומת שמושך אותי לטווח הזה היא בין distributed systems ל-AI. איך בונים תשתית רצינית שמשרתת agentic workflows — איך durable execution משתלב עם LLM orchestration — מה ה-patterns שיהיו ה-RabbitMQ או ה-Temporal של 2030. שם אני רוצה להעמיק.\n\nהסגירה — קישור לחברה (5-10 שניות): [שורה להתאמה נקודתית — ראה הוראות למטה] זה בדיוק הסוג של עבודה שאני רואה שאתם עושים כאן, וזו אחת הסיבות שאני מסתכל על התפקיד הזה ברצינות.\n\nהוראות התאמה נקודתית: לפני כל ראיון — להחליף את ה-placeholder בסגירה. הנוסח הכללי: \"החברה הזו עובדת על [X — element שמתחבר לכיוון שלך] וזה בדיוק הסוג של בעיות שאני רוצה לעבוד עליהן בעומק לאורך זמן.\" דוגמאות לפי סוג חברה: חברת AI infrastructure / dev tools: \"אתם בונים את התשתית שצוותי מהנדסים אחרים יסתמכו עליה — וזה בדיוק הסוג של עבודה שמייצרת השפעה לטווח ארוך.\" חברת מוצר AI במרכז: \"אתם בונים מוצר שבמרכזו agentic workflows על production-grade infrastructure, וזה בדיוק הצומת שאני רוצה להעמיק בה.\" חברת scale-up עם backend מורכב: \"אתם בנקודה שבה architectural decisions שמתקבלות עכשיו יקבעו את היכולת לסקייל של השנים הקרובות — וזה בדיוק השלב שמושך אותי.\"\n\nתזמון יעד: 60-75 שניות בדיבור רגיל. אם זה עולה על 90 — לקצר את חלק ה-3-5 שנים, זה החלק הכי קל לנפח. תכלית: לקרוא בקול רם, לתזמן את עצמך, ולכוון לטון מדובר ובטוח.\n\nדברים שאסור להגיד: \"אני רוצה להיות Team Lead\" — סותר את ה-narrative של היציאה מהאניקומב. \"אני רוצה להגיע ל-VP או CTO\" — שמע מנותק לסניור עם 14 שנים. גם לא רלוונטי לחלון של 5 שנים. \"אני לא יודע, בוא נראה איך זה יילך\" = red flag לסניור, חוסר כיוון. \"אני רוצה את התפקיד שלך\" — קלישאה רעה, גם אם זה נכון. \"אני רוצה ללמוד Temporal / Kafka בייצור לעומק\" — שמע ג'וניורי. אתה כבר עובד עם Temporal ו-Kafka.",
+    "tags": [
+      "imported"
+    ],
+    "id": "0e8ea8de-41fa-4734-94a3-1e3be92fe5b3",
+    "createdAt": "2026-10-21T15:10:39.871Z",
+    "updatedAt": "2026-10-21T15:10:39.871Z"
+  },
+  {
+    "question": "\"ב-5 שנים Team Lead אבל זה עתה עזבת תפקיד ניהולי. למה לא?\"",
+    "answer": "\"המעבר ל-IC היה מכוון כי רציתי לבנות שכבת עומק טכני שלא בניתי בתפקיד הניהולי. אני לא שולל חזרה לניהול בעתיד הרחוק יותר — אבל לא ב-horizon של 5 שנים. עכשיו הפוקוס שלי הוא בסביבות Staff-level depth על distributed systems.\"",
+    "tags": [
+      "imported"
+    ],
+    "id": "45cf307a-749a-4d88-b44d-f54a63e20fb6",
+    "createdAt": "2026-10-21T15:10:39.872Z",
+    "updatedAt": "2026-10-21T15:10:39.872Z"
+  },
+  {
+    "question": "\"Staff Engineer זה תואר רציני. אתה בטוח שאתה מוכן לסקופ הזה?\"",
+    "answer": "\"אני לא מתיימר שאני שם היום — אני מתיימר שזה הכיוון. יש לי 14 שנות ניסיון, אבל יש פערים שאני מודע אליהם — בעיקר cross-org influence ברמה של 50+ מהנדסים. זה בדיוק מה שאני רוצה לבנות בשנים הקרובות.\"",
+    "tags": [
+      "imported"
+    ],
+    "id": "648acafe-8cb1-48a5-8971-79004e65b77b",
+    "createdAt": "2026-10-21T15:10:39.873Z",
+    "updatedAt": "2026-10-21T15:10:39.873Z"
+  },
+  {
+    "question": "\"מה אם בעוד שנתיים תגלה שאתה מעדיף לחזור לניהול?\"",
+    "answer": "\"זה תרחיש לגיטימי, ולא אגיד שזה בלתי אפשרי. אבל ההחלטה לחזור ל-IC הייתה אחרי reflection של שנתיים — זה לא קרה תוך שנה. אם זה ישתנה...\"",
+    "tags": [
+      "imported"
+    ],
+    "id": "70b3a2b0-bf40-4d4c-b888-65cd50e51ead",
+    "createdAt": "2026-10-21T15:10:39.874Z",
+    "updatedAt": "2026-10-21T15:10:39.874Z"
+  },
+  {
+    "question": "\"למה לא לדבר על תפקיד ספציפי כמו Staff Engineer?\"",
+    "answer": "\"כי אצלי התואר נגזר מהעבודה. אם אגיע לעומק שאני מכוון אליו, התואר יבוא. אם אכוון לתואר ואקצר בעומק — לא הרווחתי כלום.\"",
+    "tags": [
+      "imported"
+    ],
+    "id": "2945943d-1de8-49f0-96f3-782c27ea9fc8",
+    "createdAt": "2026-10-21T15:10:39.875Z",
+    "updatedAt": "2026-10-21T15:10:39.875Z"
+  },
+  {
+    "question": "ראשון HR: \"למה כדאי לכם לקבל אותי?\"",
+    "answer": "גרסה לתרגול: עברית עם מונחים באנגלית בשורות נפרדות. זמן יעד: 60–75 שניות בדיבור רגיל.\nהערה: זו גרסה גנרית — בסעיף \"הקישור לחברה\" יש שורה אחת להתאים נקודתית לפי החברה שאליה אתה מראיין.\n\nהפתיחה — מסגור (10 שניות):\nאענה ישר — לא אמכור את עצמי, אסביר למה ה-fit עובד משני הצדדים. ההחלטה לגייס מישהו בדרגה הזו היא החלטה רצינית, וזה שווה תשובה רצינית.\n\nהליבה — הטענה המרכזית (10-15 שניות):\nמה שאני מביא זה שילוב של שלושה דברים שכל אחד לחוד אפשר למצוא, אבל יחד פחות.\nראשית, 14 שנות distributed systems בייצור. שנית, ניסיון hands-on וגם ניסיון כ-Team Lead — שניהלתי צוות מבוזר וחזרתי במכוון ל-IC. שלישית, שימוש מכויל ב-AI ברמה של context engineering, לא רק prompting.\n\nההוכחה — שלוש דוגמאות קצרות (25-30 שניות):\nעל העומק הטכני — באופטימוב הובלתי redesign של Workflow Orchestration Engine עם non-negotiable של zero downtime ו-backward compatibility. בחרתי על ארבעה ממדים Sidecar Pattern ויצא בלי שניה אחת של downtime בייצור.\nעל שילוב הניהולי וה-IC — חמש שנים כ-Team Lead — לימדו אותי לבנות תהליכים שמאיצים צוות: onboarding שקיצרתי ב-30 אחוז, mentoring של ג'וניורים. אבל היום, בתפקיד IC, אני יודע גם להתפתח טכנית וגם להמשיך להעלות אנשים סביבי. זה לא או-או.\nעל ה-AI — באניקומב בניתי כלי פנימי שעזר לנהל context ארוך-טווח עם Claude. שני מהנדסים נוספים בצוות אימצו אותו. וחשוב לא פחות — יש לי כללים ברורים לגבי איפה אני לא נוגע ב-AI: schema migrations, בייצור, security paths, ולעולם לא קוד שלא קראתי שורה שורה.\n\nהקישור לחברה — מה זה שווה לכם (10-15 שניות):\n[שורה להתאמה נקודתית — ראה הוראות למטה]\nזה אומר שאני יכול להיכנס לתוך מערכת מורכבת, להבין את ה-trade-offs שלה ב-day-one ולהיות productive מהר. לא אצטרך שמישהו ילמד אותי איך עובדים בצוות בוגר, איך מתנהלים incidents או איך משלבים AI בלי שזה ייפול על הצוות בייצור.\n\nהסיום (5 שניות):\nזה ה-fit כמו שאני רואה אותו. אם זה resonates עם מה שאתם מחפשים — נמשיך בשמחה.\n\nהוראות התאמה נקודתית:\nלפני כל ראיון — להחליף את ה-placeholder בקישור לחברה.\nהניסוח הכללי: \"מההיכרות שלי עם [X — מה החברה עושה בקווים כלליים], מה שאני שומע זה שאתם צריכים מהנדס שיכול [Y — היכולת הספציפית שמבקשת].\"\nדוגמאות לפי סוג חברה:\n- חברת מוצר AI במרכז: \"אתם בונים מוצר שבמרכזו agentic workflows על production-grade infrastructure כקסם — אתם צריכים מהנדס שיודע לבנות גם את התשתית וגם לא להתאהב ב-AI — אלא להבין מתי להשתמש ומתי לא.\"\n- חברת AI infrastructure / dev tools: \"אתם בונים את התשתית שאחרים יסתמכו עליה. אתם צריכים מישהו שכבר חי בעולם הזה מהצד של הצרכן וגם של הבונה.\"\n- חברת scale-up עם backend מורכב: \"אתם בנקודה שבה architectural decisions שמתקבלות עכשיו יקבעו את היכולת לסקיילס של השנים הקרובות. אתם צריכים מישהו שיודע לעשות את הקריאות האלה ולחיות עם התוצאות לטווח ארוך.\"\n\nדברים שאסור להגיד:\n- \"אני perfect fit לתפקיד\" — קלישאה. אף אחד לא perfect fit, והמראיין יודע את זה.\n- \"אני passionate לגבי AI / distributed systems / X\" — passionate זה מילה שאיבדה משמעות. תראה את התשוקה דרך הסיפורים, לא דרך תווית.\n- \"אני עובד קשה\" / \"אני מסור\" — שמע ג'וניורי. כל סניור עובד קשה. זה לא ייחוד.\n- \"אני זה שאתם מחפשים\" — יהיר. אתה לא יודע מי הם מחפשים. תן להם להחליט.\n- \"אני הכי טוב במה שאני עושה\" — אסור. אפילו אם זה נכון.\n- \"אני מוכן ללמוד הכל\" — שמע ג'וניורי. סניור לא לומד \"הכל\" — הוא בוחר במה להתעמק.\n\nתזמון יעד:\n60-75 שניות בדיבור רגיל. אם זה עולה על 90 — קצר את חלק ההוכחות, כל דוגמה שורה אחת בלבד. תכלית: לקרוא בקול רם, לתזמן את עצמך, ולכוון לטון בטוח ולא מתנשא.",
+    "tags": [
+      "imported"
+    ],
+    "id": "ea89cd24-72de-44db-b4fd-90f22d1a459a",
+    "createdAt": "2026-10-21T15:10:39.876Z",
+    "updatedAt": "2026-10-21T15:10:39.876Z"
+  },
+  {
+    "question": "אבל אנחנו רואים הרבה אנשים עם 14 שנים. מה באמת מיוחד אצלך?",
+    "answer": "השאלה הוגנת. הייחוד הוא שאני לא רק עם 14 שנים — אני עם 14 שנים שכוללות גם מעבר מ-IC לניהול וחזרה ל-IC במכוון. רוב הסניורים שאני מכיר או נשארו ב-IC כל הדרך — ואז חסר להם פרספקטיבת הניהול — או עברו לניהול ולא חזרו. אני מחזיק את שתי הפרספקטיבות באותו ראש.",
+    "tags": [
+      "imported"
+    ],
+    "id": "9e80776c-0bcd-4f58-a482-5f5c2fb2bed6",
+    "createdAt": "2026-10-21T15:10:39.877Z",
+    "updatedAt": "2026-10-21T15:10:39.877Z"
+  },
+  {
+    "question": "ההצהרה שלך על AI context engineering לא רק prompting — זה buzzword או שיש מאחורי זה משהו?",
+    "answer": "יש מאחורי זה כלי שבניתי שעובד היום בייצור. אני שמח להראות לכם אותו — או לפחות לתאר אותו ברמה טכנית. בקצרה: זה כלי שמסכם session עם Claude וכותב עובדות מתמשכות לזיכרון project-specific. שני מהנדסים נוספים מהצוות משתמשים בו.",
+    "tags": [
+      "imported"
+    ],
+    "id": "5b6aede7-2d6f-4c4f-9821-9393a3945558",
+    "createdAt": "2026-10-21T15:10:39.878Z",
+    "updatedAt": "2026-10-21T15:10:39.878Z"
+  },
+  {
+    "question": "מה הסיכון בלגייס אותך?",
+    "answer": "הסיכון הכי גדול הוא שאני בא מהאניקומב אחרי 11 חודשים, וזה לא מה שאני רגיל אליו — בדרך כלל אני נשאר חמש-שש שנים. אבל אני יכול להסביר את המעבר הזה בכנות, וזו אחת הסיבות שאני מסתכל מאוד בקפידה איפה אני נוחת הפעם.",
+    "tags": [
+      "imported"
+    ],
+    "id": "e4272e5a-d11d-4dd1-aac0-ea6cbb51518e",
+    "createdAt": "2026-10-21T15:10:39.879Z",
+    "updatedAt": "2026-10-21T15:10:39.879Z"
+  },
+  {
+    "question": "אם נציע לך הצעה — תיקח אותה?",
+    "answer": "אם זה ה-fit שדיברנו עליו — סביר מאוד. אבל אני עושה את ההחלטה הזו בקפידה, וזה אומר שאני אסתכל גם על הצד הטכני של התפקיד וגם על הצוות. בשורה התחתונה — אם זה מקום שאני יכול לראות את עצמי בו לחמש שנים קדימה, אני סגור.",
+    "tags": [
+      "imported"
+    ],
+    "id": "e1154715-e528-4107-9f9d-6ab3a65fc6aa",
+    "createdAt": "2026-10-21T15:10:39.880Z",
+    "updatedAt": "2026-10-21T15:10:39.880Z"
+  },
+  {
+    "question": "תשובה לראיון: שימוש ב-AI בעבודה היומיומית",
+    "answer": "תרגול בלבד. אל תשנן מילה במילה — תתאמן עד שהשפה נשמעת שלך. זמן דיבור משוער: 2:30–3:00 דקות.\n\n1. עיקרון פעולה\nהגעתי למסקנה ש-context זה ה-skill האמיתי. הסניורי האמיתי כשעובדים עם AI. prompts זה החלק הקל. הבנייה של project memory, custom skills ו-feedback loops שגורמים למודל להבין באמת את הקודבייס שלך — שם הרווחים מצטברים.\n\n2. ה-workflow היומיומי\nבאופן קונקרטי, ה-workflow שלי נראה ככה. בטיקט חדש, אני מתחיל ב-research pass שאין לי domain context על הקוד הרלוונטי. אם יש לי, אני מארגן פגישה עם Claude של context. משם: תכנון, מקליט אותה, ומחזיר את התמליל ל-Claude כ-context. האנשים שיש להם implementation, סבב review ראשון של Claude, ואז human review.\nשני דברים שאני עושה שרוב המהנדסים לא. ראשית, יש לי code-review skill שתופס Claude ככה — PRs-ב — מעדכן עם כל הערה משמעותית שחברי הצוות משאירים wrap-session skill. שנית, כשהטיקט נסגר אני מריץ שמסכם את העבודה ומוסיף persistent memory-ל של הפרויקט. עם הזמן, ההבנה של המודל את הקודבייס מצטברת.\n\n3. דוגמה קונקרטית: בניית ה-wrap-session skill\nאתן דוגמה אחרי שהתחלתי ב-Honeycomb, עבדתי על מספר services — falcon-api, hc-nestjs, policy-life-cycle ועוד — והייתי נתקל באותו friction. כמה חודשים על טיקט חדש ומוצא את עצמי מסביר מחדש את Claude שוב ושוב. הייתי פותח את אותם דברים. אותם סוגי בעיות בטיקט הבא. הזה pattern-ה שבוע שעבר. לא, הצוות הזה אחראי על השירות הזה. כל session היה מתחיל מאפס. כן, סיכמנו\nהחלטתי שההשקעה הנכונה היא לתקן את ה-context loss — במקום פשוט לחיות איתו, כי העלות תלך ותצטבר על כל טיקט עתידי.\nבניתי skill בשם wrap-session. בסוף כל session, הוא מסכם את העבודה וכותב durable facts ל-auto-memory directory — ספציפי לפרויקט. כמה החלטות עיצוב שחשובות.\nראשית, project detection — ה-skill הוא אוטומטי וממפה את ה-working directory לנתיב memory, ואם ה-session הזכיר repos אחרים, הוא כותב גם cross-repo entries אליהם.\nשנית, וזה החלק שהיה הכי חשוב לעשות נכון: מה לשמור מול מה לדלג. ה-skill עם constraints, business rules, החלטות, והעדפות terminology gotchas הנמקה, על ephemeral task state שתיקנתי. הוא במפורש מדלג על work in progress, על commits-ב שכבר נמצאים git-מ לגזור שאפשר מה כל ועל, fix recipes או grep log. רעש ב-memory הופך את ה-context לגרוע יותר, לא טוב יותר — אז הכללים של מה לדלג זה המקום שבו הערך האמיתי מסתתר.\nשלישית, human-in-the-loop: ה-skill מציע entries לפני שהוא כותב, ומסמן כל דבר לא ודאי כדי שאוכל לפסול.\nעיצבתי אותו קרוב לצורה הנוכחית מההתחלה. חשבתי מראש על failure modes של מערכות memory נאיביות — בעיקר בעיית הרעל שבה לשמור הכל הופך את ה-context ישנים מבטלים החלטות חדשות יותר. אז כללי entries שבה הסתירות, ובעיית veto-הדילוג וה v1-ה היו, לא נוספו אחר כך אחרי שמשהו נשבר.\nהתוצאה הייתה כפולה. אישית, הפסקתי למצוא את עצמי מסביר מחדש דברים — ה-skill תופס את זה לפני שזה הופך ל-friction. וההוכחה שזה באמת עובד מעבר לתחושה האישית: ה-TL שלי ראה אותי משתמש בזה, וביקש שאדגים את זה לצוות, ועוד שני מהנדסים בצוות משתמשים בזה היום.\n\n4. איפה אני לא משתמש ב-AI\nלסיום — יש לי כללים ברורים לגבי מה אני לא נוגע בו עם AI. Production schema migrations ו-data migrations — אני בעל ה-rollback, ו-Claude לא מבין את ה-data shape שלי. העלות של טעות עדינה כאן היא silent corruption שקשה לתפוס אחרי.\nSecurity-sensitive paths — auth, טיפול ב-secrets, tenant isolation; multi-tenant פלטפורמת ביטוח. אלה נכתבים ידנית ונבדקים ידנית.\nוהכלל הכי חשוב: אני לא שם קוד שאני לא מוכן להסביר כמו שאנשים לפני שאני code-reviewer מול AI בעצמי קראתי והבנתי כל שורה. אם כבר, היקף ה-review bar — לא אמור להוריד את ה-AI חייב לעלות. bar-ה שאומר הקוד",
+    "tags": [
+      "imported"
+    ],
+    "id": "c5bd2184-06a4-463b-8eb2-b3b372c2f821",
+    "createdAt": "2026-10-21T15:10:39.881Z",
+    "updatedAt": "2026-10-21T15:10:39.881Z"
+  },
+  {
+    "question": "מה לגבי PII או נתוני לקוחות שעולים בפגישות שאתה מקליט? איך זה לא דולף ל-memory?",
+    "answer": "אתה בחברת ביטוח — תהיה מוכן עם תשובה אמיתית: מה אתה מקליט, מה לא, ומה היית עושה אחרת אם זה היה במחקר רגולטורי.",
+    "tags": [
+      "imported"
+    ],
+    "id": "5adc1844-2f6c-49c5-b2b7-98d65224d56a",
+    "createdAt": "2026-10-21T15:10:39.882Z",
+    "updatedAt": "2026-10-21T15:10:39.882Z"
+  },
+  {
+    "question": "איך אתה באמת מוודא שאתה מבין כל שורה לפני שאתה שולח PR?",
+    "answer": "תשובה אמיתית: מריץ לוקאלית, כותב tests אם חסרים, עובר על edge cases ידנית. אותו סטנדרט כמו קוד שכתבתי בעצמי.",
+    "tags": [
+      "imported"
+    ],
+    "id": "fd13299d-4709-4d98-bbf3-1731375dccf0",
+    "createdAt": "2026-10-21T15:10:39.883Z",
+    "updatedAt": "2026-10-21T15:10:39.883Z"
+  },
+  {
+    "question": "מה קורה כש-memory entries סותרים אחד את השני לאורך זמן?",
+    "answer": "נניח החלטה שנהפכה — תשובה כנה: עדיין לא פתרתי לגמרי. בכוונה שמרתי על שלב ה-veto האנושי בדיוק בשביל המקרים האלה. שוקל TTL או prune תקופתי.",
+    "tags": [
+      "imported"
+    ],
+    "id": "004c2331-8893-4d22-9a8e-4b6626a42279",
+    "createdAt": "2026-10-21T15:10:39.884Z",
+    "updatedAt": "2026-10-21T15:10:39.884Z"
+  },
+  {
+    "question": "תראה לי entry אמיתי מ-memory של טיקט אחרון.",
+    "answer": "תהיה מוכן עם דוגמה קונקרטית. אם אתה לא יכול לפתוח אחת בראיון, תזכור אחת מהזיכרון.",
+    "tags": [
+      "imported"
+    ],
+    "id": "fd042c35-1c0d-4f19-89a5-93357037ee61",
+    "createdAt": "2026-10-21T15:10:39.885Z",
+    "updatedAt": "2026-10-21T15:10:39.885Z"
+  },
+  {
+    "question": "כמה תכופות אתה רואה את ה-skill מציע משהו שאתה פוסל? מה התדירות?",
+    "answer": "אם אתה לא יודע, תגיד שאתה לא יודע. אל תמציא.",
+    "tags": [
+      "imported"
+    ],
+    "id": "09e9cd4c-844a-47bd-b957-d5e22f055f32",
+    "createdAt": "2026-10-21T15:10:39.886Z",
+    "updatedAt": "2026-10-21T15:10:39.886Z"
+  },
+  {
+    "question": "איך היית מגדיר הצלחה בתפקיד הזה אחרי שנה — ומה ההבדל בין מהנדס שעמד ברף הזה לבין מהנדס שעבר אותו בבירור?\nHow would you define success in this role 12 months in — and what's the difference between someone who hit that bar versus someone who clearly exceeded it?",
+    "answer": "הסדר המומלץ ל-hiring manager (טכני, ממוקד בעבודה): שאלות 1, 2, 7, 10. (שאלה 1: אחרי שהוא תיאר את התפקיד)\nעיקרון כללי: אל תשאל את כל ה-10, תבחר 3-4 לכל שיחה. שאלות הסיום עושות שלושה דברים במקביל: מסמנות סניוריות, אוספות מודיעין על המקום, ומשאירות חותם אחרון. בראיון HR ראשון יש בערך 5-7 דקות לשאלות בסוף, ביותר ב-hiring manager.",
+    "tags": [
+      "imported"
+    ],
+    "id": "77e0284f-f206-4e1e-aa71-992cc4c476b6",
+    "createdAt": "2026-10-21T15:10:39.887Z",
+    "updatedAt": "2026-10-21T15:10:39.887Z"
+  },
+  {
+    "question": "מה הם שניים-שלושה אתגרים שמהנדס בתפקיד הזה ייתקל בהם בחצי השנה הראשונה — לא ה-onboarding הרגיל, אלא הדברים שאנשים בדרך כלל לא רואים מבחוץ?\nWhat are two or three challenges someone in this role will hit in their first six months — not the standard onboarding stuff, but the things people don't usually see from the outside?",
+    "answer": "הסדר המומלץ ל-hiring manager (טכני, ממוקד בעבודה): שאלות 1, 2, 7, 10. (שאלה 2: מסמן שאתה חושב על קשיים, לא רק על הזדמנויות)",
+    "tags": [
+      "imported"
+    ],
+    "id": "7eb8575b-caa8-40cf-9170-801912917edd",
+    "createdAt": "2026-10-21T15:10:39.888Z",
+    "updatedAt": "2026-10-21T15:10:39.888Z"
+  },
+  {
+    "question": "איך אתם מודדים הצלחה בתפקיד הזה — וכמה מההצלחה היא תרומה ישירה של המהנדס לעומת תוצרים של הצוות הרחב יותר?\nHow do you measure success in this role — and how much of it is attributed to the engineer's direct contribution versus broader team outcomes?",
+    "answer": "",
+    "tags": [
+      "imported"
+    ],
+    "id": "36ef7b01-9049-4395-b2df-e7a854eb1387",
+    "createdAt": "2026-10-21T15:10:39.889Z",
+    "updatedAt": "2026-10-21T15:10:39.889Z"
+  },
+  {
+    "question": "תוכל לתת דוגמה למהנדס שגדל אצלכם בשנה-שנתיים האחרונות — מאיפה הוא התחיל, לאן הוא הגיע, ומה החברה עשתה ספציפית כדי לאפשר את זה?\nCan you give me an example of an engineer who grew here over the last year or two — where they started, where they ended up, and what the company did specifically to enable that?",
+    "answer": "הסדר המומלץ ל-HR ראשון (קצר, ממוקד באנשים ובתרבות): שאלות 4, 5, 9. (שאלה 4: צמיחה של מהנדס — נותנת אינדיקציה אם המקום משקיע בסניורים או שורף אותם)",
+    "tags": [
+      "imported"
+    ],
+    "id": "35d3cd58-b1b5-4006-a43d-c97b8c341b4e",
+    "createdAt": "2026-10-21T15:10:39.890Z",
+    "updatedAt": "2026-10-21T15:10:39.890Z"
+  },
+  {
+    "question": "מה דברים שמהנדסים חדשים בדרך כלל מגלים בחודשים הראשונים — שהם לא ציפו לטוב, ושהם לא ציפו לרע?\nWhat do new engineers typically discover in their first few months — both pleasant surprises and things that caught them off guard?",
+    "answer": "הסדר המומלץ ל-HR ראשון (קצר, ממוקד באנשים ובתרבות): שאלות 4, 5, 9. (שאלה 5: הפתעות — שאלה רכה אבל מבחינה אם ה-HR יחזיר תשובה כנה או מסחרית)",
+    "tags": [
+      "imported"
+    ],
+    "id": "c8433f32-b83c-4e26-9790-90ba32fdf160",
+    "createdAt": "2026-10-21T15:10:39.891Z",
+    "updatedAt": "2026-10-21T15:10:39.891Z"
+  },
+  {
+    "question": "אם יכולת לשנות דבר אחד באופן שבו הצוות עובד היום — לא משהו שדורש תקציב או רה-ארגון, אלא משהו תפעולי — מה זה היה?\nIf you could change one thing about how the team operates today — not something that requires budget or a reorg, just something operational — what would it be?",
+    "answer": "",
+    "tags": [
+      "imported"
+    ],
+    "id": "9702e292-eec3-47a4-a794-390c186a18ed",
+    "createdAt": "2026-10-21T15:10:39.892Z",
+    "updatedAt": "2026-10-21T15:10:39.892Z"
+  },
+  {
+    "question": "איך נראה פידבק בצוות בפועל — לא מה שכתוב במדריך, אלא מה קורה כשמהנדס סניור לא מסכים עם החלטה ארכיטקטונית של מישהו אחר?\nWhat does feedback actually look like on the team in practice — not what's in the handbook, but what happens when a senior engineer disagrees with someone else's architectural decision?",
+    "answer": "הסדר המומלץ ל-hiring manager (טכני, ממוקד בעבודה): שאלות 1, 2, 7, 10. (שאלה 7: קריטי לסניור. אם התשובה רדודה, זה דגל אדום)",
+    "tags": [
+      "imported"
+    ],
+    "id": "0685a668-6772-4889-ab94-0113161c844e",
+    "createdAt": "2026-10-21T15:10:39.893Z",
+    "updatedAt": "2026-10-21T15:10:39.893Z"
+  },
+  {
+    "question": "תוכל לחשוב על החלטה לא טריוויאלית שהתקבלה בשנה האחרונה שבה הערכים של החברה באמת שינו את התוצאה — ולא רק שהוזכרו אותה בדיעבד?\nCan you think of a non-trivial decision made in the past year where the company's values actually changed the outcome — not just got cited after the fact?",
+    "answer": "",
+    "tags": [
+      "imported"
+    ],
+    "id": "0611afe9-6300-4117-b2bd-51992b90dc32",
+    "createdAt": "2026-10-21T15:10:39.894Z",
+    "updatedAt": "2026-10-21T15:10:39.894Z"
+  },
+  {
+    "question": "איך הצוות שאליו אני מצטרף נראה היום לעומת לפני שנה — בגודל, בסקופ, בסוג העבודה — ולאן אתה רואה אותו הולך בשנה הקרובה?\nHow does the team I'd be joining look today versus a year ago — in size, scope, and type of work — and where do you see it going in the next year?",
+    "answer": "הסדר המומלץ ל-HR ראשון (קצר, ממוקד באנשים ובתרבות): שאלות 4, 5, 9. (שאלה 9: התפתחות הצוות — חשוב אחרי האניקומב, לזיהוי סימני re-org)",
+    "tags": [
+      "imported"
+    ],
+    "id": "8ab45a45-dacf-47b8-ac9f-3db921573c98",
+    "createdAt": "2026-10-21T15:10:39.895Z",
+    "updatedAt": "2026-10-21T15:10:39.895Z"
+  },
+  {
+    "question": "יש משהו שהיית מצפה ממועמד סניור לשאול בשלב הזה ועדיין לא שאלתי — שיעזור לך להעריך אותי טוב יותר, או יעזור לי להעריך את ההזדמנות?\nIs there something you'd expect a senior candidate to ask at this stage that I haven't asked yet — something that would help you evaluate me better, or help me evaluate the opportunity?",
+    "answer": "הסדר המומלץ ל-hiring manager (טכני, ממוקד בעבודה): שאלות 1, 2, 7, 10. (שאלה 10: משהו שלא שאלתי — אחרון. מומלץ אותו לחשוב עליך אחרת)\nהנשק הכי חזק שלך — שאלה 10: תשמור אותה לסוף, רק שבאמת מעניינים אותך. היא הופכת את הדינמיקה ומראה ביטחון של מי שיודע מה הוא שווה. רוב המראיינים לא רגילים לשאלה הזו והם יזכרו אותך בגללה.\nאזהרה ספציפית לפרופיל: אתה בא אחרי 11 חודשים בהאניקומב. כל שאלה שתשאל — המראיין יקלוט אם היא מנסה לאמת שהמקום לא יחזור על הסיפור. זה לא רע, אבל שאלה 9 (איך הצוות התפתח) ושאלה 6 (מה היית משנה) שתיהן צריכות להישאל בטון של סקרנות, לא של חקירה.",
+    "tags": [
+      "imported"
+    ],
+    "id": "1c9d4b31-d5bc-4efa-bcbb-441a1b4fe328",
+    "createdAt": "2026-10-21T15:10:39.896Z",
+    "updatedAt": "2026-10-21T15:10:39.896Z"
+  },
+  {
+    "question": "ספר לי על פרויקט שעשית",
+    "answer": "Situation\nבאמצע 2019 הצטרפתי לאופטימוב כ-Senior Backend Engineer ושובצתי לצוות קטן של ארבעה — Team Lead, מפתח Junior, QA engineer, ואני כ-Senior IC שהיה בעלים של ה-Workflow Orchestration Engine של החברה. המנוע הריץ בערך 500 לקוחות, עם בערך 1,200 workflows מוגדרים, על ארבע מכונות Agent בלבד.\nהארכיטקטורה נסבה סביב Process Manager מרכזי שפותח In-House על גבי MassTransit — קראנו לו ה-PM והוא היה המוח של המערכת. הוא טען את ה-DAG של ה-workflow מ-DB שהוא חלק עם ה-Coordi UI, החליט איזה action להריץ הבא, פרסם את העבודה ל-Agents דרך RabbitMQ וצרך את ה-responses שלהם כדי לקדם את ה-workflow. ה-Coordi UI נתן ל-Ops שליטה דו-כיוונית — ניטור, התערבות ידנית, הרצה מחדש של חלקי workflow. ה-Quartz Scheduler — עם DB משלו — הפעיל workflows על פי cron triggers. כל hop בין שירותים — PM ↔ Agents, Coordi UI ↔ PM, Scheduler → PM — רץ דרך RabbitMQ.\nבששת החודשים שלפני שהצטרפתי, הצוות סבל מבערך 25 noisy-neighbor incidents — בערך אחד בשבוע. action כבד של לקוח אחד יכול היה להקפיא workflows של עשרות לקוחות אחרים על אותו Agent, וטיפול ב-incident טיפוסי לקח עד שעה. Ops קיבלו את ה-page קודם, ואחר כך משכו אותנו לסלאק. בנוסף, לארכיטקטורה לא הייתה תמיכה ב-async external workflows — מה שאומר שצוות ה-Data היה תקוע חודשים בניסיון לאינטגרציה עם Airflow.\n\nTask\nזה היה פרויקט הכניסה שלי. הארכיטקט הראשי כבר אסף את ה-failure pattern אלי עם הבעיה ועם כיוון מחשבה כללי — אבל הארכיטקטורה עצמה הייתה באחריותי לתכנן. והוא הגיע ה-non-negotiables היו קשוחים: zero downtime ו-backward compatibility מלאה על ארבעה מימדים — ה-PM API שצרכנים אחרים תלויים בו, כל ה-workflows שכבר רצים בייצור, ה-Coordi UI שצוותי ה-Ops עבדו איתו, ופורמט ההודעות ב-RabbitMQ. ה-Timeline היה שישה חודשים מ-design ל-GA.\n\nAction\nשקלתי שתי אלטרנטיבות עיקריות לפני שבחרתי. הראשונה — rewrite מלא, להחליף את ה-PM ב-Kafka עם Event Sourcing — נפסלה כי זמן הפיתוח היה מוערך בשנים, לא בחודשים. השנייה — אימוץ פתרון מהשוק, Temporal או Airflow כ-engine עצמו — שברה backward compatibility על כל ארבעת הרבדים שהתחייבנו אליהם.\nאז בחרתי Sidecar Pattern. עשיתי את ה-trade-off מפורש כבר ב-design time: אני שומר את ה-PM In-House בחיים — עם כל החולשות שלו — לטווח הנראה לעין, בתמורה ל-zero downtime ברגע ה-rollout. הצפתי את ה-trade-off הזה בעצמי ב-design review, למרות שאף אחד לא דרש, כי אני מעדיף את השיחה הקשה הזו ב-design time ולא ב-incident time בעוד שנה.\nבאופן קונקרטי, בניתי שני שירותים חדשים. Starter — שמפעיל workflows חיצוניים בצורה async. Listener — שמקבל HTTP callback ומחזיר את התוצאה ל-PM להמשך ה-workflow. כל action במערכת קיבל metadata שמבחין בין הרצה internal לבין external, וההרצה החיצונית עברה דרך Strategy Pattern — כל strategy יודעת אם היא רלוונטית ל-action, איך להפעיל אותו, ואיך לטפל ב-response. השקנו עם strategies ל-Airflow ול-Kubernetes Jobs. ה-plumbing פוצל לשתי חבילות: RabbitHelper כ-thin abstraction מעל MassTransit ו-ExternalServices לכל ה-strategies — נצרך גם על ידי ה-Starter וגם על ידי ה-Listener.\nבניתי POC end-to-end במהלך הרבעון הראשון — מעגל סגור מלא: action triggered, external job executed, response returned, workflow closed. הארכיטקט אישר, ומשם עברתי ל-implementation מלא. הייתי ה-sole IC על הכתיבה. ה-Team Lead שלי עשה Code Review לאורך כל הדרך. ה-QA engineer נכנס לקראת השלבים הסופיים — בדיקות regression על workflows קיימים, ואימות התנהגות לפני כל שלב rollout. ה-Junior לא היה מעורב בפרויקט הזה.\nשיתפתי פעולה עם צוות ה-Data — הם בנו את צד ה-Airflow, אני בניתי את צד ה-platform — ועם DevOps על תשתית ה-GCP. ה-Rollout היה משעמם בכוונה: Feature Flags כפולים — אחד לפי tenant ואחד לפי סוג workflow — ו-Shadow Mode לשירותים החדשים לפני שאיזשהו tenant אמיתי נחשף אליהם. Rollback היה פשוט להוריד את ה-flag. שום דבר דרמטי לא נשבר בייצור.\n\nResult\nבשנה שאחרי ה-rollout עלו על המסלול החדש בערך 40 עד 60 workflows חיצוניים חדשים שפשוט לא היו אפשריים קודם. צוות ה-Data — שהיה תקוע חודשים — שוחרר והריץ Airflow DAGs באופן native מול ה-platform. מעבר לבעיית ה-isolation המיידית, הפרויקט בעצם הפך את ה-Workflow Engine מ-service ל-platform שצוותים אחרים יכלו להרחיב.\n\nReflection\nמה הייתי עושה אחרת — הייתי מצרף ל-Design Doc גם Deprecation Roadmap ל-PM In-House. Sidecar קנה לנו zero downtime אבל בלי forcing function למיגרציה מה-PM. בסופו של דבר, ה-dual maintenance debt רק מצטבר. זה בדיוק סוג הדבר ש-Senior judgment אמור לחשוב עליו — לא רק ה-launch אלא איך המערכת נראית בעוד שלוש שנים.\nובכנות — אם הייתי בונה את זה היום ב-2026, לא הייתי בוחר Sidecar ב-Honeycomb. אני עובד יום-יום עם Temporal והוא פותר את אותו set של בעיות באופן native — durable execution, retries, observability — על workflows ארוכי-טווח. עם workflow engines בשלים והכלים של AI-assisted refactor העלות של breaking change נמוכה היום בהרבה ממה שהייתה ב-2019. Sidecar היה הבחירה הנכונה ל-constraint של אז — אבל זו תשובה של 2019, לא תשובה של 2026.",
+    "tags": [
+      "imported"
+    ],
+    "id": "11f194a8-3c7c-4112-a69f-33c0f6faa051",
+    "createdAt": "2026-10-21T15:10:39.897Z",
+    "updatedAt": "2026-10-21T15:10:39.897Z"
+  },
+  {
+    "question": "ראיון HR ראשון: \"מה החוזקות שלך?\"",
+    "answer": "גרסה לתרגול: עברית עם מונחים באנגלית בשורות נפרדות. זמן יעד: 60-90 שניות בדיבור רגיל.\n\nהפתיחה — מסגור (10-15 שניות)\nאענה ישר — לא אעבור על קלישאות כמו \"אני לומד מהר\" או \"אני אנליטי\". אקח שלוש חוזקות שיש לי עליהן ראיות קונקרטיות מהשנה-שנתיים האחרונות, ואצמיד לכל אחת דוגמה ספציפית.\n\nחוזקה 1 — שיפוט ארכיטקטוני לטווח ארוך (20-25 שניות)\nהדבר הראשון, וזה מה שהכי השתנה אצלי בין מהנדס בינוני לסניור: היכולת לתכנן ארכיטקטורה מתוך מחשבה איפה המערכת תהיה בעוד שלוש-חמש שנים, לא רק ברגע ה-launch.\nדוגמה קונקרטית — באופטימוב הובלתי redesign של ה-Workflow Orchestration Engine. הייתה לי בחירה בין rewrite מלא ל-Kafka לבין Sidecar Pattern שישמור את ה-In-House PM. בחרתי Sidecar כי ה-non-negotiable היה zero downtime על ארבעה ממדים של backward compatibility.\nאבל הדבר המעניין: הצפתי את ה-trade-off של dual maintenance debt בעצמי ב-design review. למרות שאף אחד לא שאל. אני מעדיף את השיחה הקשה הזו ב-design time ולא ב-incident time בעוד שנה.\nוגם היום, שש שנים אחרי, אני מסוגל להגיד — אם הייתי בונה את זה היום ב-2026 הייתי בוחר Temporal ולא Sidecar. זו תשובה של 2019, לא של 2026.\n\nחוזקה 2 — שימוש מכויל ב-AI ברמת סניור (20-25 שניות)\nהחוזקה השנייה — וזה מה שמבדיל סניור היום: הבנה ש-context engineering הוא היכולת האמיתית כשעובדים עם AI, לא ה-prompting.\nדוגמה קונקרטית: באנקומב בניתי כלי בשם recap-session שמסכם כל session עם Claude וכותב עובדות מתמשכות לזיכרון project-specific.\nזיהיתי שהחיכוך האמיתי שלי כל בוקר זה שאני מסביר מחדש את אותם דברים — אז במקום לחיות עם זה, בניתי כלי שיתפוס את ההחלטות, האילוצים, ומלכודות הטרמינולוגיה.\nההוכחה שזה עובד מעבר לתחושה האישית: ראש הצוות שלי ראה אותי משתמש בזה, ביקש שאדגים את זה לצוות, ועוד שני מהנדסים בצוות משתמשים בזה היום.\nואגב — יש לי כללים ברורים גם לגבי איפה אני לא נוגע ב-AI: schema migrations בייצור, security-sensitive paths. ואני אף פעם לא שולח קוד שנוצר ב-AI לקוד ריוויו לפני שקראתי כל שורה בעצמי. ה-AI לא מוריד את הרף — אם כבר, הוא מעלה אותו.\n\nחוזקה 3 — מינוף צוותי גם כ-IC (15-20 שניות)\nהחוזקה השלישית — וזה משהו שאני מודע אליו במכוון: עשיתי מעבר מ-Team Lead חזרה ל-hands-on Senior IC. אבל לא ויתרתי על המינוף הצוותי. אני ממשיך לחנוך מהנדסים, להעלות סטנדרטים, ולבנות כלים שהצוות מאמץ.\nגם באופטימוב, כשהובלתי צוות מבוזר בין ארץ, אוקראינה וסקוטלנד — קיצרתי ramp-up time לחדשים בערך ב-30 אחוז.\nאני מאמין שסניור טוב נמדד גם בקוד שהוא כותב וגם בעלייה של האנשים סביבו — וזה משהו שאני ממשיך לעשות גם בתפקיד IC.\n\nהסיום (5 שניות)\nאז — שיפוט ארכיטקטוני לטווח ארוך, שימוש מכויל ב-AI ומינוף צוותי. אלה השלושה שאני בא איתם.",
+    "tags": [
+      "imported"
+    ],
+    "id": "d729d706-7314-4ba6-9879-d1f88ad432c4",
+    "createdAt": "2026-10-21T15:10:39.898Z",
+    "updatedAt": "2026-10-21T15:10:39.898Z"
+  },
+  {
+    "question": "ספר לי על עצמך — שיחת HR ראשונה",
+    "answer": "היי, אני אריה, מהנדס Backend בכיר עם מעל ארבע-עשרה שנות ניסיון. היום אני עובד ב-Honeycomb Insurance, חברת ביטוח שבנתה תהליכי underwriting מבוססי AI. אני אחראי שם על שכבת ה-orchestration של התהליכים העסקיים: בניתי תשתית מבוססת Temporal שמריצה היום מעל עשרה תהליכים קריטיים בייצור, פירקתי חמישה מודולים מונוליטיים לשני microservices עצמאיים, וזה קיצר לנו את זמני ה-deploy בכארבעים אחוז.\n\nמשהו נוסף שאני שם עליו דגש זה האופן שבו AI נכנס לעבודה היומיומית של מהנדס בכיר — לא כ-autocomplete אלא כדרך לבנות context ארוך-טווח, תהליכי עבודה וכלים פנימיים לצוות. אחד הכלים שבניתי אומץ לעצמי על-ידי שני מהנדסים נוספים, ומאז שאני משתמש בכלים האלה ביומיום אני סוגר refactor-ים מורכבים בכשישים אחוז פחות זמן — בלי להוריד את הרף של ה-code review.\n\nלפני Honeycomb הייתי כשש שנים ב-Optimove. התחלתי שם כ-Senior Full Stack עם פוקוס ב-Backend וצמחתי ל-R&D Team Lead. הובלתי צוות מבוזר עם אנשים בארץ, אוקראינה וסקוטלנד, ובניתי שם מערכת מבוזרת לביצוע משימות מבוססת event-driven architecture עם RabbitMQ ו-GCP. לפני Optimove שלוש שנים ב-CodeValue, כמפתח בכיר על פרויקטים ללקוחות גדולים.\n\nמה שאני מחפש עכשיו זה תפקיד Senior Backend בחברת מוצר שעושה משהו רציני בצומת של מערכות מבוזרות ו-AI. את המעבר מתפקיד ניהול בחזרה לתפקיד hands-on עשיתי במכוון — לא ויתרתי על ההשפעה הצוותית, אני ממשיך ללוות מהנדסים ולעזור לקבוע סטנדרטים, אבל אני רוצה שמרכז הכובד שלי יהיה שוב בקוד עצמו, בארכיטקטורה, ובהחלטות הטכניות העמוקות.\n\nתזמון יעד: 60-90 שניות בדיבור רגיל. לקרוא בקול רם, לתזמן את עצמך, ולכוון לטון מדובר ולא קריינות.",
+    "tags": [
+      "imported"
+    ],
+    "id": "faf59715-a301-4797-a538-caa16e204acc",
+    "createdAt": "2026-10-21T15:10:39.899Z",
+    "updatedAt": "2026-10-21T15:10:39.899Z"
+  },
+  {
+    "question": "למה אתה רוצה לעזוב אחרי אחד-עשר חודשים",
+    "answer": "זו שאלה הוגנת ואני אענה ישר. המעבר ל-Honeycomb לפני אחד-עשר חודשים היה מהלך מכוון — חזרה ל-hands-on אחרי כמה שנים של ניהול, בסביבה שעובדת רצינית עם AI. את החלק הזה השגתי, ועבדתי על מערכות שיש בהן ערך אמיתי — תשתית Temporal, שירותים מבוססי אירועים, אינטגרציה עם תהליכי underwriting מבוססי AI.\nמה שקרה בחודשים האחרונים זה שילוב של שני דברים שגרמו לי להתחיל להסתכל קדימה. ראשית, אחרי reorganization בצוות לפני כמה חודשים, הסקופ שלי השתנה — וזה דבר טבעי שקורה בכל חברה, אבל גרם לי לעצור ולחשוב על איפה אני באמת רוצה להיות לטווח ארוך. שנית — ובאמת זה הדבר היותר עמוק — אחרי השנה הזו אני יותר ברור איפה אני רוצה לבנות עומק לטווח של 4-5 שנים קדימה. אני רוצה לעבוד על מערכות מבוזרות ותשתיות במוצרים שמדברים יותר ישירות למפתחים או לעולם ה-infrastructure. ביטוח כדומיין פשוט פחות מתחבר לליבה הטכנית שלי לטווח ארוך.\nאז אני מסתכל סביב בשקט, לא נחפז, ומחפש את ההזדמנות שתהיה התאמה אמיתית לטווח ארוך.\n\nהנחיות: זו שיחת HR ראשונה. התשובה הראשית — 45-55 שניות בדיבור רגיל. תשובות ההמשך — 15-25 שניות כל אחת. תקרא בקול רם, תתזמן את עצמך, ותכוון לטון מדובר ובטוח, לא לקריינות.\nמה אסור להגיד (כל אחד מאלה — גם אם אמת — הופך אותך מ\"סניור שמסתכל קדימה\" ל\"מועמד שמתלונן\"): \"המנהל שלי חדש בתפקיד\" / \"הוא לא ממש מנהל\"; \"אני עושה משימות זניחות\"; \"מישהו אחר בנה את התשתית ואני רק עובד עליה\"; \"ציפיתי לארכיטקטורה ולא קיבלתי\"; \"הכניסו אותי לצוות אחר ממה שהבטיחו\".",
+    "tags": [
+      "imported"
+    ],
+    "id": "03ddca29-a5b3-4d23-84dc-93745b25983c",
+    "createdAt": "2026-10-21T15:10:39.900Z",
+    "updatedAt": "2026-10-21T15:10:39.900Z"
+  },
+  {
+    "question": "What changed in the scope after the reorg?",
+    "answer": "הצוות חולק לשני חצאים, ואני עברתי לחצי שהפוקוס שלו פחות על בנייה גרינפילד של הארכיטקטורה ויותר על אבולוציה והרחבה של מערכות שכבר קיימות. שני הפוקוסים חשובים — אבל אני בנקודה בקריירה שאני רוצה להיות יותר בצד של הבנייה.\n\nהערה: זו השאלה שאת/ה הכי תקבל. שים לב: \"פחות גרינפילד, יותר אבולוציה\" — זה הניסוח האמת המכובד. לא \"אני עושה תחזוקה\" או \"משימות זניחות\". לעולם לא תאמר את זה — גם כשזה נכון.",
+    "tags": [
+      "imported"
+    ],
+    "id": "2dc3afd7-1d73-498a-9251-5324a3ee9895",
+    "createdAt": "2026-10-21T15:10:39.901Z",
+    "updatedAt": "2026-10-21T15:10:39.901Z"
+  },
+  {
+    "question": "Didn't you know what the scope was when you joined?",
+    "answer": "ידעתי במאה אחוז את הטכנולוגיות והתחומים. אבל סקופ ספציפי בתוך צוות — איזה שירותים אתה בעלים שלהם, איזה החלטות עיצוב נכנסות אליך — זה משהו שמתחיל להתברר רק בחודשים הראשונים, ובאמת מתברר רק אחרי שאתה עובר reorg. זה לא משהו שיכולתי לדעת בראיון.",
+    "tags": [
+      "imported"
+    ],
+    "id": "1c359447-3cd5-4c0e-970a-de335ef79f4f",
+    "createdAt": "2026-10-21T15:10:39.902Z",
+    "updatedAt": "2026-10-21T15:10:39.902Z"
+  },
+  {
+    "question": "Did you raise this internally?",
+    "answer": "כן, ישבתי עם ראש הצוות החדש שלי על הכיוון של ה-pipeline שלי לטווח קצר. הם הוגנים לחלוטין — נושאים את החלוקה הקיימת בכובד ראש. אני לא מתלונן על משהו ספציפי, אני מסתכל על איפה התפקיד הכולל מוביל אותי לטווח ארוך.",
+    "tags": [
+      "imported"
+    ],
+    "id": "93660c2c-bf67-45ea-b670-95dbb5ee98ae",
+    "createdAt": "2026-10-21T15:10:39.903Z",
+    "updatedAt": "2026-10-21T15:10:39.903Z"
+  },
+  {
+    "question": "Are you sure it's not just a temporary phase?",
+    "answer": "זה השיקול שאני בודק, ובדיוק בגלל זה אני בוחן בשקט ולא קופץ. אבל יש פה שני דברים שמצטברים — לא רק הסקופ הקצר-טווח אלא גם השאלה הגדולה של דומיין. בדומיין אני לא מצפה לשינוי, ולכן מבחינתי זה לא 'פאזה' אלא נקודת החלטה.",
+    "tags": [
+      "imported"
+    ],
+    "id": "c9576521-b387-41cd-ae99-7835a4095e3e",
+    "createdAt": "2026-10-21T15:10:39.904Z",
+    "updatedAt": "2026-10-21T15:10:39.904Z"
+  },
+  {
+    "question": "ספר לי על עצמך",
+    "answer": "אז בשמחה, אני אריה, מפתח Backend עם מעל 12 שנות ניסיון, שמתוכם כמעט שש שנים באופטימוב. התחלתי שם כמפתח Full-Stack בכיר עם פוקוס חזק על Backend, ובהמשך קודמתי לראש צוות פיתוח.\n\nבתור ראש צוות, הובלתי פרויקטים בצד ה-Backend מקצה לקצה – משלב ההבנה העסקית, דרך האפיון והפיתוח, ועד להעלאה לפרודקשן ו-monitor. עבדתי בשיתוף פעולה הדוק עם צוות מוצר, מנהלי פרויקטים, וצוותים נוספים – בתוך אופטימוב וגם מחוצה לה. ההובלה תמיד התבססה על הבנת צרכי המוצר – עם דגש על יציבות, סקייל וערך ללקוח, גם כשעבדנו בארכיטקטורת Microservices וב-GCP. החלטות טכנולוגיות התקבלו רק כשישרתו מטרה עסקית ברורה.\n\nאחד הפרויקטים המרכזיים שהובלתי כמפתח בכיר היה הקמה מאפס של מערכת להרצת משימות מבוזרות, המשרתת את כלל הלקוחות והחברה. כל תהליך מיוצג כגרף תלוי (DAG), והמערכת מנהלת אלפי תהליכים ביום, מבוססי Event-ים. הארכיטקטורה כללה RabbitMQ, Cloud Functions, Pub/Sub ו-GCP Composer, והביאה לקיצור משמעותי של זמני העיבוד ולשיפור ניכר באמינות התהליכים הקריטיים של החברה.\n\nבנוסף, הובלתי את המעבר של כלל המיקרוסרוויסים שלנו ל-TypeScript – מהלך שכלל תכנון הדרגתי של המיגרציה, התאמות לתשתיות קיימות, והכשרת הצוות לעבודה עם טיפוסיות חזקה. המהלך שיפר משמעותית את איכות הקוד, אפשר גילוי מוקדם של באגים כבר בשלב הפיתוח, והפחית תקלות בזמן ריצה בצורה ניכרת. הוא גם תרם לשיפור התחזוקה ארוכת הטווח והאיץ את מהירות הפיתוח בצוותים.\n\nלפני אופטימוב עבדתי כמעט שלוש שנים ב-CodeValue כמפתח Full-Stack בכיר, עם התמחות בצד ה-Backend. עבדתי על פרויקטים מורכבים ללקוחות כמו רפאל וסימנטק – משלב האפיון מול הלקוח ועד לפיתוחו והעלאה לפרודקשן. הפרויקטים כללו עבודה בסביבות רגישות, דרישות ביצועים גבוהות, ואינטגרציה עם מערכות קיימות. השתמשתי בטכנולוגיות כמו Node.js, TypeScript, C# ו-Python כדי לבנות מערכות יציבות ויעילות שהתאימו לצרכים של כל לקוח.",
+    "tags": [
+      "imported"
+    ],
+    "id": "b5f6550c-3bf4-4ed5-84b6-e17d032f77f0",
+    "createdAt": "2026-10-21T15:10:39.905Z",
+    "updatedAt": "2026-10-21T15:10:39.905Z"
+  },
+  {
+    "question": "איך אתה מוודא שיתוף פעולה אפקטיבי עם עובדים מרחוק?",
+    "answer": "אני דואג שיהיו פגישות קבועות, שקיפות מלאה על מה קורה, וערוצים פתוחים לשאלות. אני מקפיד להיות זמין, לתת פידבק מיידי, ולייצר תחושת שייכות גם מרחוק.",
+    "tags": [
+      "imported"
+    ],
+    "id": "8d4c4ac6-cf37-480f-aada-0dad23219614",
+    "createdAt": "2026-10-21T15:10:39.906Z",
+    "updatedAt": "2026-10-21T15:10:39.906Z"
+  },
+  {
+    "question": "איך אתה מנהל את הזמן כשיש הרבה משימות במקביל?",
+    "answer": "אני אוהב לעבוד עם לוחות Kanban או Scrum, לפי הצורך. אני מתחיל בזיהוי של משימות קריטיות, מנתח תלותיות, ושם פוקוס על Deliverables. אני גם משתדל להשאיר זמן לבלתי צפוי – כי תמיד יש.",
+    "tags": [
+      "imported"
+    ],
+    "id": "0bd32f45-7d0e-4c5d-91e0-16e5249cb22c",
+    "createdAt": "2026-10-21T15:10:39.907Z",
+    "updatedAt": "2026-10-21T15:10:39.907Z"
+  },
+  {
+    "question": "איך אתה מתמודד עם לחץ או דד-ליין צפוף?",
+    "answer": "כשיש לחץ או דד-ליין צפוף, אני קודם כל עוצר רגע ומפרק את כל המשימות לחלקים קטנים ומדויקים – זה עוזר לי לראות מה באמת דחוף ומה אפשר לדחות או לפשט.\nאני עושה סדרי עדיפויות ברורים, ומעדכן את מי שצריך – בין אם זה מנהל מוצר, צוות אחר או מנהל ישיר – כדי שיהיה שקיפות מלאה לגבי המצב ומה אפשר להספיק בזמן שנשאר.\nאני משתדל גם לשמור על תקשורת פתוחה עם הצוות, כדי שכולם יהיו מתואמים ונרגיש שאנחנו באותו כיוון. בהרבה מקרים, עצם זה שכולם רואים את התמונה האמיתית עוזר להוריד את הלחץ ולהתמקד בביצוע.",
+    "tags": [
+      "imported"
+    ],
+    "id": "79054132-62e4-4fde-805d-b7d55434f483",
+    "createdAt": "2026-10-21T15:10:39.908Z",
+    "updatedAt": "2026-10-21T15:10:39.908Z"
+  },
+  {
+    "question": "איך אתה מתמודד עם קונפליקטים בצוות?",
+    "answer": "כשיש קונפליקט, אני תמיד מנסה להבין קודם כל את נקודת המבט של כל אחד – מה חשוב לו, איפה זה פוגש אותו. מבחינתי זה לא עניין של אגו או מי צודק, אלא איך פותרים את זה בצורה שמקדמת את הצוות.\nלמשל, היה מצב שבו אחד המפתחים התעקש על גישה טכנולוגית מסוימת, בזמן שאני חשבתי שהיא פחות מתאימה מבחינת תחזוקה לטווח ארוך. במקום להכריע מיד, הצעתי לו להכין POC קצר, ובמקביל הסכמתי שנבחן את שתי האפשרויות לעומק יחד עם הצוות.\nבסוף בחרנו בגישה שלו עם כמה התאמות, והוא גם הרגיש שמקשיבים לו וגם קיבל פידבק בונה. זה פתר את המתח וחיזק את התחושה בצוות שכל אחד תורם.",
+    "tags": [
+      "imported"
+    ],
+    "id": "f3d20790-26d7-4f02-b274-2cf0ae0e256b",
+    "createdAt": "2026-10-21T15:10:39.909Z",
+    "updatedAt": "2026-10-21T15:10:39.909Z"
+  },
+  {
+    "question": "איך אתה מתקשר עם צוותים חוצי-תחום?",
+    "answer": "בצוותים שעבדתי בהם, אני מקפיד לתרגם את הצרכים העסקיים לשפה טכנית – ולהפך. אני מקשיב, שואל שאלות, ומוודא שכולם מסונכרנים. זה כולל תיאום עם מוצר, דיזיין, DevOps ועוד.",
+    "tags": [
+      "imported"
+    ],
+    "id": "2b0e3a05-6686-4478-b10a-7492a2f9bf30",
+    "createdAt": "2026-10-21T15:10:39.910Z",
+    "updatedAt": "2026-10-21T15:10:39.910Z"
+  },
+  {
+    "question": "איך אתה נשאר מעודכן בטכנולוגיות חדשות?",
+    "answer": "אני אוהב ללמוד דרך עשייה, אז כשיש טכנולוגיה או כלי חדש שמעניין אותי – אני ישר בונה עליו POC קטן כדי להבין איך הוא מרגיש בפועל, לא רק בתיאוריה. זה יכול להיות אפילו איזה שירות ענן חדש, או ספרייה ב-Node – אני מרים סביבה מינימלית ובודק איך זה משתלב עם דברים שאני כבר מכיר.\nחוץ מזה, אני משתדל להיחשף לדברים חדשים דרך Code Reviews – כשאני רואה שמישהו בצוות משתמש בטכנולוגיה שלא הכרתי, או מנסה גישה אחרת, אני נכנס לעומק כדי להבין. זה גם עוזר לי להתעדכן וגם נותן לי השראה לדברים שאני רוצה לבדוק בעצמי.",
+    "tags": [
+      "imported"
+    ],
+    "id": "6040c3a5-c929-4acb-b5fe-f61e7879f027",
+    "createdAt": "2026-10-21T15:10:39.911Z",
+    "updatedAt": "2026-10-21T15:10:39.911Z"
+  },
+  {
+    "question": "איך מתמודדים עם ביקורת",
+    "answer": "אני לא תמיד אוהב לקבל ביקורת, וזה טבעי – אף אחד לא אוהב לשמוע שמשהו שהוא עשה לא היה מושלם. אבל עם הזמן למדתי להסתכל על זה בצורה עניינית: אם מישהו משקיע זמן בלתת פידבק, במיוחד אם הוא קונקרטי, זה אומר שיש פה משהו שיכול לשפר אותי.\nכשאני מקבל ביקורת, אני קודם כל מקשיב, מוודא שאני באמת מבין מה נאמר ולמה – ואז שואל את עצמי איך אפשר לשפר. לדוגמה, באחד הפרויקטים מנהל העיר לי שהתיעוד שכתבתי היה חלקי מדי. במקום לקחת את זה אישית, הבנתי שיש פה נקודה נכונה – שיפרתי את התיעוד באותו פרויקט, ויותר מזה, בניתי תבניות קבועות לתיעוד כדי שלא ניתקל שוב באותה בעיה.\nאני לא חושב שצריך להסכים עם כל ביקורת אוטומטית, אבל כן חשוב להקשיב, לשקול ברצינות, ולהשתפר איפה שצריך. בסוף, זה חלק מהתהליך המקצועי.",
+    "tags": [
+      "imported"
+    ],
+    "id": "e565c691-5f3f-4eae-8e90-b8ff1a853476",
+    "createdAt": "2026-10-21T15:10:39.912Z",
+    "updatedAt": "2026-10-21T15:10:39.912Z"
+  },
+  {
+    "question": "איך מתמודדים עם מצבי לחץ",
+    "answer": "אני לא אוהב לחץ, אף אחד לא באמת אוהב – אבל אני יודע להתמודד איתו כשצריך. כשאני נכנס לסיטואציה לחוצה, הדבר הראשון שאני עושה זה לנסות להבין מה באמת דחוף, ומה אפשר לשים רגע בצד. אני מפרק את הבעיה לגורמים, מתמקד בדברים הקריטיים, ומתחיל להזיז דברים אחד אחד.\nהיו מקרים, כמו בפרויקט עם דדליין צפוף ודרישות משתנות, שבהם פשוט לא הייתה ברירה אלא לעצור, לעשות סדר עדיפויות, ולשמור על תקשורת פתוחה עם כל מי שמעורב. גם כשיש לחץ – אם מדברים בפתיחות, מתאמים ציפיות ומתמקדים בעיקר – אפשר לעבור את זה.",
+    "tags": [
+      "imported"
+    ],
+    "id": "e9ba727a-a27c-4d2d-a182-58796cf32848",
+    "createdAt": "2026-10-21T15:10:39.913Z",
+    "updatedAt": "2026-10-21T15:10:39.913Z"
+  },
+  {
+    "question": "איפה אתה רואה את עצמך בעוד 3–5 שנים?",
+    "answer": "רואה את עצמי מוביל צוות Backend חזק מבחינה טכנית, או מתמקד בפרויקטים מורכבים שדורשים הבנה עמוקה של המערכת. מה שברור לי זה שאני נשאר hands-on – אני אוהב לפתח, לפתור בעיות, ולהיות מחובר למה שקורה בקוד ברמה היומיומית",
+    "tags": [
+      "imported"
+    ],
+    "id": "d0cfbdc9-00c8-4228-a54c-b221ba0e5475",
+    "createdAt": "2026-10-21T15:10:39.914Z",
+    "updatedAt": "2026-10-21T15:10:39.914Z"
+  },
+  {
+    "question": "איפה אתה רואה את עצמך בעוד X שנים",
+    "answer": "בעוד כמה שנים אני רואה את עצמי ממשיך לעבוד בצוותים חזקים, על מערכות גדולות ומורכבות, כשאני לוקח תפקיד טכנולוגי משמעותי – כזה שמערב גם ארכיטקטורה, גם Hands-on, וגם השפעה על הכיוונים הטכנולוגיים של המוצר. אני לא מחפש תואר או טייטל – אני מחפש מקום שבו אוכל להעמיק טכנולוגית, להיות חלק מהחלטות החשובות, ולהשפיע בפועל על איך שהמערכת נראית ועובדת. אם זה כולל גם ליווי של מפתחים אחרים ופתרון בעיות ברמת תשתית – מה טוב. העיקר שזה יהיה מאתגר, רציני, ועם אנשים שאני יכול ללמוד מהם ולצמוח איתם.",
+    "tags": [
+      "imported"
+    ],
+    "id": "e27c8f9a-d49f-4656-9a0e-20ce4303f72e",
+    "createdAt": "2026-10-21T15:10:39.915Z",
+    "updatedAt": "2026-10-21T15:10:39.915Z"
+  },
+  {
+    "question": "באיזה סוג של תרבות ארגונית אתה פורח?",
+    "answer": "אני מתחבר לסביבה עם תקשורת פתוחה ושקיפות, שבה אנשים מדברים בגובה העיניים ואכפת להם ממה שהם בונים – גם מבחינת איכות וגם כי אכפת להם מהמוצר עצמו. אני אוהב מקומות שנותנים מקום ליוזמה, עובדים בשיתוף פעולה, ומאפשרים להוביל פיצ'רים מקצה לקצה – מהרעיון ועד ההשקה. בסביבה כזו אני מרגיש שאני יכול באמת לתת את כל מה שיש לי.",
+    "tags": [
+      "imported"
+    ],
+    "id": "825a2826-67d8-44ef-95d2-bf3ad6d57a68",
+    "createdAt": "2026-10-21T15:10:39.916Z",
+    "updatedAt": "2026-10-21T15:10:39.916Z"
+  },
+  {
+    "question": "האם תוכל לפרט על פרויקט מאתגר שעבדת עליו לאחרונה",
+    "answer": "בוודאי. באופטימוב, בתפקיד הנוכחי שלי, עבדתי על פרויקט משמעותי שמטרתו הייתה לשפר את הדרך שבה המערכת שלנו מטפלת במשימות בעומסים גבוהים. ככל שכמות המשימות גדלה, התמודדנו עם אתגרים של ביצועים, אמינות וזמני עיבוד.\n\nאני הובלתי את התכנון והפיתוח של פתרון שיאפשר עיבוד מהיר, יציב ורציף של המשימות – גם תחת עומסים כבדים. בניתי מערכת שמבוססת על ארכיטקטורת מיקרו־שירותים עם תקשורת מבוססת אירועים, תוך שימוש ב-RabbitMQ ובשירותים של Google Cloud כמו Pub/Sub ו־Cloud־Functions. אחת הנקודות המורכבות הייתה לוודא התאוששות אוטומטית משגיאות, מבלי לאבד מידע או לשבור את הרצף של העיבוד.\n\nהתוצאה הייתה שיפור של כ-50% בזמני העיבוד של המשימות – מה שהשפיע ישירות על ביצועי המערכת, חווית המשתמש ושביעות רצון הלקוחות. מבחינתי, זה היה אחד הפרויקטים המהנים והמשמעותיים, כי הוא איפשר לי גם להתמודד עם אתגר טכני מורכב, גם לעבוד בצמוד עם הצוות, וגם לראות את ההשפעה הישירה של העבודה שלי על המוצר והלקוחות.\n\nפרויקטים כאלה הם בדיוק הסיבה שאני כל כך מחובר לפיתוח Backend – היכולת לפתור בעיות אמיתיות, לבנות פתרונות יציבים, ולהשפיע באמת על המערכת.",
+    "tags": [
+      "imported"
+    ],
+    "id": "c8a8fe94-501e-47f2-900c-224e628cdf30",
+    "createdAt": "2026-10-21T15:10:39.917Z",
+    "updatedAt": "2026-10-21T15:10:39.917Z"
+  },
+  {
+    "question": "למה אתה מתעניין בחברה/בתפקיד הזה?",
+    "answer": "אני מחפש תפקיד שבו אוכל לחזור להיות hands-on, במיוחד בצד של ה-Backend – שזה התחום שאני הכי מתחבר אליו. חשוב לי להוביל פיצ'רים מקצה לקצה – מהשלב של הבנת הצרכים, דרך מחקר, תכנון, ועד לפיתוח והעלאה לפרודקשן. ממה שהבנתי על החברה, אתם עובדים עם טכנולוגיות שאני אוהב כמו Node.js ו-TypeScript, ויש לכם אתגרים מעניינים בצמיחה ובסקייל. זה נשמע כמו מקום שאני יכול להביא אליו הרבה ערך מהניסיון שלי, וגם להמשיך ללמוד ולהתפתח.",
+    "tags": [
+      "imported"
+    ],
+    "id": "5378b6b9-85bf-4e25-9461-e208e4245b52",
+    "createdAt": "2026-10-21T15:10:39.918Z",
+    "updatedAt": "2026-10-21T15:10:39.918Z"
+  },
+  {
+    "question": "למה אתה עובר מראש צוות בחזרה למפתח",
+    "answer": "נהניתי מאוד מהתפקיד שלי כראש צוות – ליוויתי מפתחים (Mentoring), הובלתי פרויקטים משמעותיים, ושיפרתי תהליכים שתרמו לצמיחה של הצוות ולמערכת. אבל עם הזמן הבנתי שהמקום שבו אני הכי נהנה ויכול לתרום באמת הוא דווקא בצד הטכנולוגי – לתכנן ארכיטקטורות, לפתור בעיות מורכבות בצד ה־Backend, ולבנות מערכות סקיילביליות ויעילות.\n\nהתפקיד הניהולי נתן לי פרספקטיבה רחבה ויכולות של תקשורת, הנעה של תהליכים ושיתוף פעולה – אבל אני מרגיש שהמקום שבו אני הכי פורח, גם אישית וגם מקצועית, הוא כשאני עובד Hands-on, צולל לקוד, ומתמודד עם אתגרים טכנולוגיים אמיתיים.\n\nככה שאני לא רואה בזה \"חזרה אחורה\", אלא להפך – חזרה למקום שבו אני מביא את הערך הכי גדול. אני מגיע עם ניסיון ניהולי שמחזק אותי גם בתור מפתח בכיר: אני יודע לעבוד בצוותים, להוביל כשצריך, וגם להבין את התמונה הרחבה – אבל בלב אני מפתח, וזה מה שמניע אותי קדימה.",
+    "tags": [
+      "imported"
+    ],
+    "id": "8f1930a3-e54f-4dea-a278-140ba0969442",
+    "createdAt": "2026-10-21T15:10:39.919Z",
+    "updatedAt": "2026-10-21T15:10:39.919Z"
+  },
+  {
+    "question": "מה אתה מחפש בתפקיד הבא שלך",
+    "answer": "בתפקיד הבא שלי, אני מחפש הזדמנות לעבוד על מערכות Backend מאתגרות בקנה מידה גדול – כאלה שדורשות חשיבה ארכיטקטונית, פתרון בעיות מורכבות, ועבודה עם טכנולוגיות מתקדמות כמו Node.js, Python ומיקרו־שירותים. חשוב לי להיות במקום שבו אני יכול לתרום מהניסיון שלי, במיוחד בפיתוח מערכות סקיילביליות ואמינות, ובמקביל להמשיך להתפתח מקצועית.\n\nאני מחפש סביבה שמעריכה חדשנות, ביצועים גבוהים, ותרבות של למידה מתמשכת ושיתוף פעולה. חשוב לי להיות חלק מצוות שמוביל יחד פתרונות – לא רק כותב קוד, אלא משפיע על הארכיטקטורה, משפר תהליכים, ותורם באופן ישיר לאיכות המוצר.\n\nמה שמשך אותי במיוחד במשרה הזו הוא השילוב בין אתגרים טכנולוגיים אמיתיים לבין השפעה על המוצר והצוות. אני מחפש מקום שבו אוכל להיכנס לעומק, לעבוד Hands-on, ולעזור לבנות משהו משמעותי – וזה מרגיש שהתפקיד הזה מדבר בדיוק את השפה הזו.",
+    "tags": [
+      "imported"
+    ],
+    "id": "a12cf345-8ca3-46b3-a123-392fe93c8e61",
+    "createdAt": "2026-10-21T15:10:39.920Z",
+    "updatedAt": "2026-10-21T15:10:39.920Z"
+  },
+  {
+    "question": "מה החולשה הכי גדולה שלך",
+    "answer": "אחת הנקודות שאני עובד עליה היא האצלת סמכויות בצורה אפקטיבית יותר. בתפקידי הניהולי, לא פעם הרגשתי דחף לקחת על עצמי את המשימות הטכנולוגיות המורכבות בעצמי – גם מתוך תחושת אחריות וגם כי אני נהנה מהאתגרים האלה.\nאבל עם הזמן הבנתי שכדי שצוות יגדל ויתפתח באמת, חשוב לתת לחברים בו להתמודד עם האתגרים בעצמם. זה גם מחזק את היכולות שלהם וגם משפר את הביצועים הכוללים של הצוות. בשנה-שנתיים האחרונות אני מתמקד בלאפשר לאחרים להוביל, ולתמוך מהצד דרך הכוונה, ליווי ומתן כלים – ולא דרך פתרון ישיר של כל בעיה.\nזו תכונה שאני ממשיך לעבוד עליה, כי אני מאמין שהיא חשובה לא רק כמוביל, אלא גם כחבר צוות בצוות חזק שבו כל אחד לוקח אחריות.",
+    "tags": [
+      "imported"
+    ],
+    "id": "6cb80b83-fa7d-48cd-927e-ff5c96452631",
+    "createdAt": "2026-10-21T15:10:39.921Z",
+    "updatedAt": "2026-10-21T15:10:39.921Z"
+  },
+  {
+    "question": "מה הייתה ההחלטה הכי קשה שקיבלת",
+    "answer": "אחת ההחלטות הכי קשות שקיבלתי הייתה לעבור מתפקיד של מפתח לתפקיד ניהולי. לא כי לא עניין אותי להוביל, אלא כי ידעתי שזה אומר לוותר על משהו שאני באמת אוהב – לכתוב קוד, לפתור בעיות טכניות, ולהיות עמוק בתוך העשייה היומיומית.\nלקח לי זמן להסתגל. היו רגעים שבהם הרגשתי שאני מתרחק מהשטח ומהטכנולוגיה, וזה לא תמיד היה פשוט. אבל בחרתי לקחת את האתגר ולנסות להשפיע ממקום אחר – דרך הכוונה של מפתחים, קבלת החלטות מערכתיות, וחיבור בין האנשים לבין מה שהמוצר צריך.\nבסופו של דבר, למדתי המון מהתקופה הזו, אבל היום אני מרגיש שזה הזמן לחזור לתפקיד Hands-on – עם הבנה הרבה יותר רחבה של המערכת, הצוותים, וההשפעה של כל שורת קוד.",
+    "tags": [
+      "imported"
+    ],
+    "id": "7df807a2-f630-45d5-9710-6577839813e7",
+    "createdAt": "2026-10-21T15:10:39.922Z",
+    "updatedAt": "2026-10-21T15:10:39.922Z"
+  },
+  {
+    "question": "מה הכוח הכי גדול שלך",
+    "answer": "החוזקה המרכזית שלי היא היכולת לתכנן ולפתח מערכות Backend אמינות וסקיילביליות. אני יודע לפרק בעיות מורכבות לפתרונות פרקטיים ויעילים, תוך שמירה על קו ברור עם היעדים העסקיים.\nלמשל, באופטימוב, הובלתי פרויקט שבו בניתי מערכת להרצת משימות מבוזרות. עבדתי עם ארכיטקטורת מיקרו־שירותים, RabbitMQ ו־GCP כדי לשפר את היכולת של המערכת להתמודד עם עומסים גבוהים. לא רק שהצלחנו לקצר את זמני העיבוד בכ־50%, אלא גם שיפרנו משמעותית את יציבות השירותים והתאוששות מתקלות.\nבנוסף, הרקע שלי בהובלת צוותים תרם לי מאוד מבחינת יכולת לתקשר בצורה טובה עם צוותים מגוונים – פיתוח, QA, DevOps, ולוודא שכולם מיושרים לאותו כיוון. אני משלב בין עומק טכנולוגי לבין עבודת צוות, וזה מאפשר לי להוביל פתרונות איכותיים שמקדמים את המערכת ואת הצוות ביחד.",
+    "tags": [
+      "imported"
+    ],
+    "id": "6d05c92a-9fec-4372-b5b8-b42429cc691b",
+    "createdAt": "2026-10-21T15:10:39.923Z",
+    "updatedAt": "2026-10-21T15:10:39.923Z"
+  },
+  {
+    "question": "מה הכי מרגש אותך בפיתוח Backend?",
+    "answer": "אני אוהב את המורכבות – לחשוב איך דברים עובדים מאחורי הקלעים, לבנות מערכות שצריכות לעמוד בעומסים ולעשות אינטגרציות בין שירותים. זה דורש חשיבה עמוקה ויש בזה גם הרבה יצירתיות. ברור שיש גם תקלות ובאגים בדרך, אבל דווקא לפצח אותם ולהבין מה השתבש – זה חלק ממה שעושה את העבודה למעניינת.",
+    "tags": [
+      "imported"
+    ],
+    "id": "bc5b395e-bf53-4cb7-86da-1e1bfb5070f6",
+    "createdAt": "2026-10-21T15:10:39.924Z",
+    "updatedAt": "2026-10-21T15:10:39.924Z"
+  },
+  {
+    "question": "מה סגנון ההובלה שלך?",
+    "answer": "אני מאמין בלהוביל דרך דוגמה אישית – להיות שם, להבין את הקוד, להשתתף בהחלטות, ולא רק \"לנהל מרחוק\". אני משתדל להיות כמה שיותר פתוח ושקוף עם הצוות – אם יש בעיה, מדברים עליה. אם יש הצלחה, חוגגים אותה יחד.\nאני כן נותן לאנשים הרבה חופש ועצמאות – חשוב לי שכל אחד ירגיש בעלות על מה שהוא עושה – אבל במקביל אני שומר על סטנד ברורים כדי שכולם ידעו מה מצופה מהם.\nכשצריך, אני נכנס לעומק הטכני ועוזר לפרק בעיה, וכשלא – אני לגמרי סומך על הצוות שיביא תוצאות",
+    "tags": [
+      "imported"
+    ],
+    "id": "071738d8-2793-43f0-9346-e08cf3405c03",
+    "createdAt": "2026-10-21T15:10:39.925Z",
+    "updatedAt": "2026-10-21T15:10:39.925Z"
+  },
+  {
+    "question": "מהן המטרות שלך לטווח ארוך",
+    "answer": "המטרה שלי בטווח הארוך היא להעמיק עוד יותר כמומחה טכני בתחום ה-Backend, עם דגש על פיתוח מערכות סקיילביליות, יעילות, ועמידות – תוך התמקדות בטכנולוגיות מתקדמות כמו מערכות מבוזרות וענן. אני שואף להישאר תמיד מעודכן ולהיות חלק מקו החזית הטכנולוגי.\nבנוסף, חשוב לי גם לתרום לסביבת העבודה דרך חניכה של מפתחים צעירים, שיתוף ידע, והשפעה חיובית על איכות הקוד והארכיטקטורה בצוות. אני רוצה להיות חלק מפרויקטים עם ערך אמיתי כאלה שמקדמים גם את ההצלחה של החברה וגם את הצמיחה האישית שלי כמפתח וכמוביל טכנולוגי.\nבסופו של דבר, המטרה שלי היא להוביל פתרונות חדשניים, להשפיע טכנית על המוצר והמערכת, ולהיות דמות מרכזית שמחברת בין עומק מקצועי לבין עשייה משמעותית.",
+    "tags": [
+      "imported"
+    ],
+    "id": "66bfa5b6-ba55-4bf4-b0d5-e768666fd781",
+    "createdAt": "2026-10-21T15:10:39.926Z",
+    "updatedAt": "2026-10-21T15:10:39.926Z"
+  },
+  {
+    "question": "ספר לי על מקרה שבו היית צריך לתת פידבק קשה",
+    "answer": "היה מפתח בצוות שלי שהקוד שלו חזר הרבה פעמים מ־Code Review עם בעיות – לפעמים חוסר הקפדה על naming, לפעמים חוסר הבנה של הארכיטקטורה הכללית. ראיתי שזה מתחיל להשפיע גם על שאר הצוות, אז במקום רק להעיר לו בתגובות, קבעתי איתו שיחה אחד על אחד.\nבמקום לבוא בגישה ביקורתית, הראיתי לו דוגמאות מהקוד, והסברתי איפה זה מקשה על אחרים ולמה זה חשוב. הצעתי לו שנעבוד יחד על כמה משימות הבאות, שהוא יעבור איתי על PRים של אחרים – ובאופן כללי שיקבל ממני ליווי יותר צמוד לתקופה קצרה.\nהוא לקח את זה ממש ברצינות, ואחרי שבועיים כבר היה שינוי מורגש. גם הבטחון שלו עלה, וגם שאר הצוות הרגיש בהבדל. מבחינתי, זו דוגמה איך פידבק קשה לא חייב להיות שלילי – להפך, זה יכול להפוך להזדמנות לצמיחה.",
+    "tags": [
+      "imported"
+    ],
+    "id": "2c881374-25bc-4c44-8f9f-db1888353a65",
+    "createdAt": "2026-10-21T15:10:39.927Z",
+    "updatedAt": "2026-10-21T15:10:39.927Z"
+  },
+  {
+    "question": "ספר לי על עצמך (טלפון)",
+    "answer": "אז בשמחה, אני אריה , מפתח Backend עם מעל 12 שנות ניסיון, שמתוכם כמעט שש שנים באופטימוב. התחלתי שם כמפתח Full-Stack בכיר עם פוקוס חזק על Backend, ובהמשך קודמתי לראש צוות פיתוח.\n\nכראש צוות, אני מוביל פרויקטים בצד ה־Backend שכוללים הרבה אינטגרציות עם מערכות צד שלישי וצוותים אחרים ומיגרציות של תשתיות ו־Data. אנחנו עובדים הרבה עם שירותי ענן (בעיקר Google Cloud), עם Microservices, ובצמוד לצוותים מרוחקים (אוקראינה, סקוטלנד). אחד הדברים שאני הכי הרבה שם עליהם דגש בצוות אינפרא כמו שלנו זה יציבות של המערכות בסקייל – גם בצד האפליקטיבי וגם בתשתיות.\n\nבתקופה שלי כמפתח בכיר הובלתי פרויקטים משמעותיים, כמו מערכת להרצת משימות מבוזרות, שהקמנו אותה בארכיטקטורת Microservices מבוססת Event-ים, עם RabbitMQ ו־GCP. זה שיפר משמעותית את ביצועי המערכת והוריד את זמני עיבוד המידע בעשרות אחוזים. בנוסף, הובלתי את המעבר של מערכת גדולה ל-TypeScript, תהליך ששיפר את האיכות והתחזוקה של הקוד לאורך זמן.\n\nלפני אופטימוב, עבדתי כשלוש שנים ב־CodeValue כמפתח Full-Stack בכיר. הובלתי שם פרויקטים עבור לקוחות כמו רפאל וסימנטק, עם מיקוד חזק בפיתוח Backend למערכות מורכבות – גם ווב וגם דסקטופ. זה כלל עבודה עם Node.js, TypeScript, C# ו-Python. הייתי גם מעורב בצד של גיוס והובלת צוות – ראיינתי מעל 20 מועמדים כדי לבנות צוותים טכנולוגיים חזקים ויעילים.\n\nבסך הכול אני מגיע עם רקע חזק ב-Node.js, TypeScript, Python,יש לי ניסיון עמוק בפיתוח מערכות Backend מבוזרות, עבודה בסביבות ענן, ואינטגרציות מורכבות וגם אני מביא ניסיון ניהולי משמעותי – אבל עכשיו אני מחפש לחזור לתפקיד יותר Hands-on כ-Senior Backend Developer, במקום של סביבה טכנולוגית חזקה עם אתגרים אמיתיים והשפעה על המוצר.",
+    "tags": [
+      "imported"
+    ],
+    "id": "1f0f9762-c3a3-4dfa-8498-6362c3148957",
+    "createdAt": "2026-10-21T15:10:39.928Z",
+    "updatedAt": "2026-10-21T15:10:39.928Z"
+  },
+  {
+    "question": "ספר לי על פרויקט שעשית",
+    "answer": "פרויקט Orchestration של תהליכים (Workflow Engine) באופטימוב\n\nבאופטימוב הייתי אחראי על אחד השירותים הקריטיים ביותר בארגון – מנוע להרצת תהליכים (Workflow Orchestration) עבור כלל לקוחות החברה. כל תהליך מיוצג כ-DAG, כלומר גרף מכוון שבו כל node הוא פעולה (action) שיש להריץ. המערכת מנהלת מאות תהליכים ביום – חלקם רצים באופן יומי, אחרים באופן שעתיים – לכל אחד מלקוחות החברה.\n\nהארכיטקטורה המקורית\nכשהצטרפתי, המערכת הייתה בנויה ממספר רכיבים:\n\nCoordi – ממשק משתמש Backend + UI דרכו צוותי אופס יכולים לראות תהליכים, לנטר את מצבם ולבצע שליטה ידנית (להריץ מחדש, לעצור, להריץ חלקים בלבד וכו').\n\nPM (Process Manager) – המוח של המערכת. טוען את ה-DAG לזיכרון (הDag מיוצג בDB), ומחליט איזה node לרוץ הבא. מבוסס על MassTransit, ומפעית In-House כלומר הסרוויס הזה שמנהל את הריצה זה פיתוח פנימי שנעשה באופטימוב.\nMassTransit - זה בעצם פריימוורק לטיפול בהודעות, כלומר היא מתחברת לRabbit ובעזרת הפריימוורק הזה אנחנו יכולים לנהל את ההודעות שלנו.\n\nScheduler – מתזמן את הריצות על פי Cron expressions ומיושם באמצעות Quartz.\n\nAgent – רכיב הריצה: EXE שרץ על Windows, מקבל הודעות מ-RabbitMQ ומריץ את ה-action המתאים. להסביר על הקוד ה.net , ואיך מריצים ברפלקשיין, ושאותו EXE יכול להריץ actions של טנטים שונים.\n\nRabbitMQ – ה-message broker.\nלהסביר מה זה מאסק, ממה הוא מורכב (סוג דאג, מוגדר לו כל פעם מתי הוא רץ וכו)\n\nיש שתי בעיות מרכזיות במבנה הזה:\nתלות בסרוויס יחיד (EXE) – פעולה אחת \"כבדה\" של לקוח מסוים יכולה להפיל את כל התהליכים של שאר הלקוחות שרצו על אותו EXE. לא הייתה בידודיות בין תהליכים.\nחוסר תמיכה בתהליכים אסינכרוניים – המערכת לא הייתה מסוגלת לתקשר עם מנועי עבודה חיצוניים (Airflow, Kubernetes Jobs וכו'), דבר שהגביל את היכולת לאוטומציה רחבה, אינטגרציה, או שימוש בעולמות חדשים של ML/DataOps/DevOps.\n\nהפתרון שהובלתי – הרחבה של התשתית באצעות Sidecar Pattern\nכלומר בחרתי בגישה של הרחבת המערכת ולא בשכתוב כולל, על מנת לשמור על יציבות, תאימות לאחור וגם להפחתת הסיכונים.\nיצרתי שני שירותים חדשים:\nStarter – סרוויס שמטרגר תהליכים חיצוניים בצורה אסינכרונית, בהתאם ל-strategy המתאים.\nListener – סרוויס שמקבל את תוצאת הריצה החיצונית (HTTP Callback) ומחזיר את המידע ל-PM להמשך ההרצה.\nכל action במערכת קיבל metadata שמגדיר האם מדובר בפעולה פנימית או חיצונית. בהתאם, ה-PM שולח את ההודעה ל-agent או ל-starter.\n\nStrategy Pattern\nמימשתי את הלוגיקה של ההרצה החיצונית לפי Strategy Pattern:\nכל אסטרטגיה יודעת לזהות אם היא רלוונטית (useStrategy)\nלהפעיל את התהליך (run)\nולטפל בתשובה (handleMessage)\nדוגמה: טריגר ל-job ב-Kubernetes או airflow DAG – כל אחד עם הגדרה שונה של authentication, payload, response.\n\nארכיטקטורת חבילות\nלמען סדר וניקיון קוד:\nRabbitHelper – עטיפה של התחברות ל-RabbitMQ ושליחת/קבלת הודעות.\nExternalServices – מכיל את כל ה-strategies הרלוונטיים, נצרך גם ע\"י Starter וגם Listener.\n\nיתרונות טכנולוגיים ועסקים\nבידוד תהליכים – אין השפעה של פעולה אחת על תהליכים אחרים.\nתמיכה ב-async orchestration – גמישות מלאה באינטגרציה עם מערכות חיצוניות.\nגישה מבוססת תצורה – מאפשר שליטה קלה אילו תהליכים ימשיכו לרוץ \"ישן\" ואילו יעברו דרך ההרחבה.\nשדרוג מדורג ובטוח – גישה Sidecar אפשרה אפס השפעה על לקוחות קיימים.\nהפחתת תקלות – ניטור ו-troubleshooting מדויק יותר.\n\nסיכום\nהפרויקט הזה מדגים את היכולת שלי להבין מערכת קיימת, לזהות צווארי בקבוק ואיומים, לתכנן ארכיטקטורה מודרנית שמטפלת בבעיה מבלי לשבור את הקיים, ולהוביל יישום מדורג שמביא ערך אמיתי לארגון – הן בפן הטכנולוגי והן בפן העסקי.",
+    "tags": [
+      "imported"
+    ],
+    "id": "a66c3a8e-a48e-4070-bd4e-af1075d3d3a7",
+    "createdAt": "2026-10-21T15:10:39.929Z",
+    "updatedAt": "2026-10-21T15:10:39.929Z"
+  },
+  {
+    "question": "ספר לי על תקופה שבה נאלצת להתמודד עם אדם \"קשה\"",
+    "answer": "",
+    "tags": [
+      "imported"
+    ],
+    "id": "67f1f50d-3b89-43d6-8d9a-147f73d9c771",
+    "createdAt": "2026-10-21T15:10:39.930Z",
+    "updatedAt": "2026-10-21T15:10:39.930Z"
+  },
+  {
+    "question": "ספר על כישלון או אתגר שנאלצת להתמודד איתו?",
+    "answer": "בתחילת פרויקט מיגרציה של כמה מהשירותים שלנו ל-TypeScript, התחלתי לגשת לזה בצורה יחסית גורפת – מתוך רצון \"לנקות הכל\" ולשדרג כמה שיותר מהר. בדיעבד, לא הערכתי מספיק את ההשלכות על שירותים שתלויים באותם רכיבים, והיו מקרים של תקלות בפרודקשן בגלל חוסר תאימות שלא זיהינו בזמן.\nזה היה רגע מלחיץ, כי היינו כבר עמוק בתהליך, אבל לקחתי צעד אחורה, עצרתי את ההטמעה הרחבה והעברתי את הגישה לגישה הדרגתית יותר – עם פיילוטים קטנים, הרבה בדיקות ביניים, ושיתוף של שאר הצוותים בתהליך.\nמהחוויה הזאת למדתי הרבה – בעיקר איך להוביל שינויים בצורה יותר אחראית, עם תכנון מדורג ותיאום בין כל מי שמושפע. מאז אני תמיד ניגש לפרויקטים מהסוג הזה בגישת Incremental – לא כי זה יותר נוח, אלא כי זה הרבה יותר יציב ובטוח לארגון.",
+    "tags": [
+      "imported"
+    ],
+    "id": "57af33ad-8e22-47d8-8236-3bfe7bb367ae",
+    "createdAt": "2026-10-21T15:10:39.931Z",
+    "updatedAt": "2026-10-21T15:10:39.931Z"
+  },
+  {
+    "question": "Can u tell me about yourself (phone interview):",
+    "answer": "Answer 1:\nTalk about your current position and responsibility\nMention your experience if any\nInnovative ideas that you have introduced in your previous job\nMention your accomplishments/achievements\nWrap up your answer by telling why you are a great fit\n\nExample:\n(Current position and responsibility)\nHi, I'm diksha. I'm currently working as an accounting executive at XY company wherein I handle the top performing clients.\n(past experience)\nBefore that I was working with AB company wherein I was in charge of__\n(Why they should hire you?)\nI have spent the last 7 years developing my skills. This has helped to bring in 4 million worth of new business to the company I was working with.\n(Accomplishments)\nI have also been awarded as the best employee and have been promoted twice.\n\nAnswer 2:\nSummarize work history\nShare Achievements\nTell what you know about the role\nHow you are a good fit\n\nExample:\n(Work History)\nI am head of sales with over 5 years of experience in multiple industries.\n(Achievements)\nIn my recent role I grew the sales by 188% by expanding the business in the new market.\n(Refer to the role)\nI know you are looking for someone who has experience of doing that.\n(Why you)\nAnd I have a track record of growing the business in the new market.\nTherefore I am confident ill succeed in this role you are hiring.\n\nAnswer 3:\nSuccess\nStrengths\nWhy you are a good fit\n\nExample:\n(success)\nI have been In sales for over 5 years and I specialize in growing business in the new market and this year I grew sales by 470%\n(strength)\nMy strength is my ability to establish meaningful connections & working collaboratively\n(why you?)\nI know you are looking for someone to grow the business in the new market & I can utilize my experience and skillset to add value to this role quickly",
+    "tags": [
+      "imported"
+    ],
+    "id": "d28e92cc-1c6c-4c43-9df7-f7299d57023b",
+    "createdAt": "2026-10-21T15:10:39.932Z",
+    "updatedAt": "2026-10-21T15:10:39.932Z"
+  },
+  {
+    "question": "What are your long-terms goals?",
+    "answer": "Describe your long-term goal\nDescribe the steps that you've already taken to achieve it\nDescribe how the company you are interviewing for will help you to achieve your long term goals\n\nExample:\n(Mention the goal)\nMy long-term goal is to manage the sales department at company.\n(How do you plan to achieve)\nI hope to achieve that by first getting to manage a smaller team for next 2 years. I would work hard to generate good results and to be considered for the position of the department manager after another 2 years.\n(Show focus)\nI am happy to share that I have always stayed focused on achieving my goals ad have prepared myself well in the past year by taking sales courses, and I am planning up on taking management courses as well\n(Show your passion for the company)\nYour company's sales department is where I want to work and contribute. I truly believe I have the right skill set to help the company achieve its targets",
+    "tags": [
+      "imported"
+    ],
+    "id": "0c6ce9c6-37aa-4ac3-9e9a-bd414f806b25",
+    "createdAt": "2026-10-21T15:10:39.933Z",
+    "updatedAt": "2026-10-21T15:10:39.933Z"
+  },
+  {
+    "question": "Questions you should ask at the interview to get the inner insight",
+    "answer": "What do you find most challenging about working here?\nHow would you describe the company's culture?\nCan you give me an example of what kind of support you give your employee to succeed in their roles?\nWhat does a typical day look like in this role?\nCan you tell me about the team I will be working with?\nDo you expect the primary responsibilities of the role to change in the next six months?\nWhat are the areas of improvement for this department?\nWho will I be working most closely with?\nHow will my performance be measured?\nWhat training programs are available to your employees?",
+    "tags": [
+      "imported"
+    ],
+    "id": "5a34b967-8fbd-426f-ac05-62d44c0d3009",
+    "createdAt": "2026-10-21T15:10:39.934Z",
+    "updatedAt": "2026-10-21T15:10:39.934Z"
+  },
+  {
+    "question": "Tell me when you had to \"WORK WITH A DIFFICULT PERSON\"?",
+    "answer": "4 things to consider when answer this question:\nWhat caused the problem\nShow how you took the ownership\nHow you resolved it\nShare your learning\n\nExample:\n(The problem)\nI once had to work with someone who wasn't giving me the information on time.\n(Ownership)\nI organized meeting to understand the reason for the delay and I learnt he was worried about giving wrong information because he was not aware with the new system.\n(How you resolved)\nI explained him how the system works to ensure he felt confident to share the data.\n(Learnings)\nThis taught me to never assume anything and \"Communication is the key to getting things done\".",
+    "tags": [
+      "imported"
+    ],
+    "id": "8ced6a70-1b0f-47d4-9a5c-979b017b97f5",
+    "createdAt": "2026-10-21T15:10:39.935Z",
+    "updatedAt": "2026-10-21T15:10:39.935Z"
+  },
+  {
+    "question": "What's your biggest WEAKNESS?",
+    "answer": "Don't select the weakness that will disqualify you from the job\nShow how you are planning to work on it.\n\nExample 1:\nI get excited in the brainstorming sessions & I volunteer to do too much\nWhich sometimes impacts my work\nI am working on ways to reduce the impact of y eagerness\nBy doing more careful how much I offer to help\n\nExample 2:\nSure, I find it quite difficult to say NO to people.\nWhich means sometimes I take too much work and get overwhelmed.\nI am working on my ways to be more. Mindful in situations like this.\nSo, for example, when someone asks for my help, I analyze my current workload to see if I can help without impacting my work.\n\nExample 3:\n(Be honest)\nAsking for help because I feel bothersome.\n(Elaborate)\nI am starting to realize that to learn new skills and balance my workload, its often necessary to ask for help.\n(Back it up with an example)\nI decided to reach out to a senior I admire and ask her if she's had this issue before.\n(Explain how you have overcome it)\nLucky for me, she had, and she had overcome this tendency. She shared some strategies for recognizing when it's time to ask for help, and she pointed out that I have coworkers for a reason.\nMany of them have knowledge or skills that could improve the project I'm working on, but I am missing out on those benefits if I never ask them to help.\nI have sincerely listened to her advice and I've worked on my weakness.",
+    "tags": [
+      "imported"
+    ],
+    "id": "c52bc534-3718-4da0-86c6-bd854ad5f289",
+    "createdAt": "2026-10-21T15:10:39.936Z",
+    "updatedAt": "2026-10-21T15:10:39.936Z"
+  },
+  {
+    "question": "What's your greatest strength?",
+    "answer": "Be humble\nBack it up with an example\n\nExample 1:\nWhat I bring to the team is a strong record of relationship building & networking\nAnd because of that I double my client base\nWhich helped me to over deliver on my target by 140%\n\nExample 2:\nSure I am collaborative & I can also work under pressure.\nRecently I was assigned a project with a tight deadline. I knew it was a not possible to meet the deadline by myself.\nTherefore I convinced my team to help me by explaining the strategic importance of the project.\nI led the project and worked with the team which made it possible to hit the deadline.\nAnd I also ensured everyone was credited fairly for their work, which helped to boost team morale.\n\nAnswer 2:\nExample 1:\n(State your strength)\nI have a solid work ethic\n(Provide an example of when you used this strength and how)\nWhen im working on a project, I don't just want to meet deadlines.\nRather, I prefer to complete the project well ahead of schedule.\nLast year I even earned a bonus for completing my three most recent reports one week ahead of time.\n\nExample 2:\n(State your strength)\nMy strength is my flexibility to handle change\n(Provide an example of when you used this strength and how)\nAs a customer service manager at my last job, I was able to turn around a negative working environment and develop a very supportive team\n\nExample 3:\nI am a quick learner and a great team player.",
+    "tags": [
+      "imported"
+    ],
+    "id": "b488d24b-0640-45df-8d33-ca28df21b4c6",
+    "createdAt": "2026-10-21T15:10:39.937Z",
+    "updatedAt": "2026-10-21T15:10:39.937Z"
+  },
+  {
+    "question": "Why do you want to leave your current job?",
+    "answer": "Example 1:\nI am eager to find a company where I can grow\nI have been doing the same kind of work for 2 years and despite overachieving, I am not promoted\nAs my company doesn't have any role available\nTherefore I am excited about the prospect of becoming a marketing manager at your firm\nAnd utilize my SEO skills to improve your website to drive more sales\n\nExample 2:\n(Always show that you want to learn more)\n\"I've worked at the organization for a long time(# of years) and wanted to experience a different environment to help me to grow.\"\n\"I'm looking for an opportunity to advanced my career\"\n\"I reevaluated my career goals and decided a change was needed.\"",
+    "tags": [
+      "imported"
+    ],
+    "id": "8476b5b0-8741-45a1-a43f-bfec15f17527",
+    "createdAt": "2026-10-21T15:10:39.938Z",
+    "updatedAt": "2026-10-21T15:10:39.938Z"
+  },
+  {
+    "question": "How do you handle criticism?",
+    "answer": "(Situation)\nSure I always see constructive criticism as an opportunity to learn and grow.\n(Task)\nFor example early in my career my manager asked me to make a report and I started to work on it without clarifying the key objectives.\n(Action)\nAs a result, my manager wasn't happy with the outcome and suggested I should always clarify the objective before starting working.\n(Result)\nSince then, I have always followed that advice and consistently delivered projects which met the expectations.",
+    "tags": [
+      "imported"
+    ],
+    "id": "0553653a-201d-484d-924f-439cf2349914",
+    "createdAt": "2026-10-21T15:10:39.939Z",
+    "updatedAt": "2026-10-21T15:10:39.939Z"
+  },
+  {
+    "question": "Tell me about the time you managed an important project",
+    "answer": "Behavioral Questions - Answer with STAR Format:\nS: Situation\nT: Task\nA: Action\nR: Result\n\nExample:\n(Situation)\nMy company wanted to get more people signed up for their newsletter\n(Task)\nAs a digital marketer, I had the task of getting more people to sign up\n(Action)\nI organized a meeting with the marketing team to develop creative ideas, and I led the social media campaign to drive email sign up\n(Result)\nAs a result there was an 20% increase in sign-ups to the newsletter in one month",
+    "tags": [
+      "imported"
+    ],
+    "id": "102133ec-fd87-4640-a356-86134b3c873c",
+    "createdAt": "2026-10-21T15:10:39.940Z",
+    "updatedAt": "2026-10-21T15:10:39.940Z"
+  },
+  {
+    "question": "Where do you see yourself in   years?",
+    "answer": "Answer 1:\nDon't give a generic answer.\nFocus how you will add value in short, mid, long term\n\nExample:\n(Short Term)\nI am passionate about X(e.g. cybersecurity) industry and I want to continue to expand on my knowledge in this area. right now I have good working knowledge of A and B(e.g. Azure and cloud computing)\n(Mid Term)\nIn addition to mastering those I would also like to learn X and Y (security concepts). So I can become expert and help your company with new strategies in this field.\n(Long Term)\nAnd I know you provide mentors to all new hires, so in next few years I would like to be able to provide similar guidance and take on leadership role.\n\nAnswer 2:\n(Get clear about your career goals)\nA few of the goals I've set for myself over the next few years include acquiring management skills within my position to up-skill my knowledge\n(Find connections between your goals and the job description)\nI also reviewed your website before the interview and I was drawn to the training programs that your company offers. I would love to learn new skills and grow within my position.\n(Show that you will stick with the company for at least 5 years)\nOver the next five years, I see myself taking on new and exciting projects within your company. I truly believe that I can pursue my career goals and eventually move into a management position within your organization",
+    "tags": [
+      "imported"
+    ],
+    "id": "9b6153c0-ba40-4b3b-9263-cba77f14833b",
+    "createdAt": "2026-10-21T15:10:39.941Z",
+    "updatedAt": "2026-10-21T15:10:39.941Z"
+  },
+  {
+    "question": "So how do you handle stressful situations?",
+    "answer": "Example 1 -\nFor me planning & communicating is the key to managing stressful situations.\nRecently I was assigned a project with tight deadline.\nAnd instead of panicking I made a detailed plan and started working backwards from the deadline.\nAnd I also communicated the project progress to everyone involved.\nThis allowed me to get quick approvals on all key decisions, and I finished the project on time.\n\nExample 2 -\nI understand deadlines and complicated projects can be stressful. Its part of every job. I have trained myself to handle such situations, I always prefer to chalk out a plan so that I don't cross the deadlines and avoid stressful situations.\n\nExample 3 -\nI am an organized person and I strictly work according to a time table. This habit has really helped me to increase my productivity level and complete my tasks well ahead of schedule. I strongly belive stressful situations are part of any job but it can be handled if we are organized.",
+    "tags": [
+      "imported"
+    ],
+    "id": "1e9f4760-8e65-4a44-9d97-15a5950c99f1",
+    "createdAt": "2026-10-21T15:10:39.942Z",
+    "updatedAt": "2026-10-21T15:10:39.942Z"
+  },
+  {
+    "question": "What was the most difficult decision you made?",
+    "answer": "Explain the difficult situation\nHow you handled it\nHow it ultimately benefited your team or the company?\n\nExample:\nI was working on a team project, and my colleagues and I had to make a number of choices about how to use our limited budget.\nI decided to take a help of a senior and follow his strategy.\nBecause these decisions involved group conversations, our team learned how to communicate effectively with one another, and I believe we ultimately made the best decisions for the team.",
+    "tags": [
+      "imported"
+    ],
+    "id": "67faf523-a009-4e9e-9e62-0081eb613273",
+    "createdAt": "2026-10-21T15:10:39.943Z",
+    "updatedAt": "2026-10-21T15:10:39.943Z"
+  },
+  {
+    "question": "Are u applying to other companies as well?",
+    "answer": "Example 1 -\nYes, I have submitted my applications in some of the best companies like [...].\nAbove all, my priority and hope are that I will be able to land a job in your company.\n\nExample 2 -\nI do have a couple of interviews coming up soon with x,y & z for a,b & c position.\nBut I can tell you that, based on what I know, this position has exactly the kinds of challenges im looking for in my next role.",
+    "tags": [
+      "imported"
+    ],
+    "id": "55170bbf-750b-4f90-b38b-9ccf2930db92",
+    "createdAt": "2026-10-21T15:10:39.944Z",
+    "updatedAt": "2026-10-21T15:10:39.944Z"
+  },
+  {
+    "question": "Are you willing to work overtime?",
+    "answer": "I understand that being asked to work for an extended number of hours comes with a god reason in the first place, so im ok with it.",
+    "tags": [
+      "imported"
+    ],
+    "id": "1113f94c-1d63-4b05-b25e-f4f16a63ec3b",
+    "createdAt": "2026-10-21T15:10:39.945Z",
+    "updatedAt": "2026-10-21T15:10:39.945Z"
+  },
+  {
+    "question": "What is most important to you in your job?",
+    "answer": "Example 1 -\nIt is important for me to be productive in my role. I am known for delivering quality results in a timely manner.",
+    "tags": [
+      "imported"
+    ],
+    "id": "97a3e974-1254-47b5-805a-540ce00b80ce",
+    "createdAt": "2026-10-21T15:10:39.946Z",
+    "updatedAt": "2026-10-21T15:10:39.946Z"
+  },
+  {
+    "question": "Describe your management style?",
+    "answer": "I will be constantly keeping tab of assigned work with my subordinates and seniors, finishing the assigned job before deadlines.",
+    "tags": [
+      "imported"
+    ],
+    "id": "c4bd1d61-70a8-422f-874d-2a76189a5e7e",
+    "createdAt": "2026-10-21T15:10:39.947Z",
+    "updatedAt": "2026-10-21T15:10:39.947Z"
+  },
+  {
+    "question": "Reason behind leaving your last job?",
+    "answer": "In order to enhance my skillset, I am looking for better opportunities.",
+    "tags": [
+      "imported"
+    ],
+    "id": "4945bd9c-f6e2-4237-809f-cb02ee79d823",
+    "createdAt": "2026-10-21T15:10:39.948Z",
+    "updatedAt": "2026-10-21T15:10:39.948Z"
+  },
+  {
+    "question": "Describe your dream job?",
+    "answer": "Three words describe how you should answer this question.\nRelevance, relevance, relevance.",
+    "tags": [
+      "imported"
+    ],
+    "id": "1ec65baa-c9c9-454b-8f2d-ea2c5af36816",
+    "createdAt": "2026-10-21T15:10:39.949Z",
+    "updatedAt": "2026-10-21T15:10:39.949Z"
+  },
+  {
+    "question": "Why do you want to work with our company?",
+    "answer": "Tell them what you like about the company\nRelate it to your long term career goals\n\nExample:\nSir, it's a great privilege for anyone to work in reputed company like yours. When I read about your company I found that my skills are matching your requirement where I can showcase my technical skills to contribute to the company growth.",
+    "tags": [
+      "imported"
+    ],
+    "id": "ea582367-7181-4e0d-bb02-86ead02976ce",
+    "createdAt": "2026-10-21T15:10:39.950Z",
+    "updatedAt": "2026-10-21T15:10:39.950Z"
+  },
+  {
+    "question": "תוכל לספר על עצמך?",
+    "answer": "שמי אריה, אני ראש צוות infra team בחברת אופטימוב.\nאני עובד בחברה מזה כ4 שנים, התחלתי כמפתח full stack בכיר עם התמקדות בbackend ולפני כשנה וחצי נהפכתי להיות ראש צוות.\n\nבמסגרת עבודתי מימשתי וניהלתי הרחבה של התשתית שלנו באמצעות Sidecar pattern, הרחבה זו יצרה בעצם תשתית חדשה שכלל מחלקת ה-R&D מתממשקת איתה וגם שיפרה וייצבה ריצות של תהליכים פנימיים בעשרות אחוזים.\nהרחבת התשתית כללה מימוש של מיקרו סרוויסים שנכתבו ב- Nodejs, TypeScript, .NetCore בנוסף עבדנו עם RabbitMQ לצורך מימוש תקשורת בין כלל המיקרו סרוויסים. כמו כן ביצעתי מנטורינג עבור שאר אנשי הצוות(2 מפתחים ואיש QA) שכללו Code Reviews, עבודה משותפת על פרויקטים פגישות ארכיטקטורה, whiteboard, retrospecs וכו.\n\nלפני אופטימוב עבדתי בחברת CodeValue כ- Full- Stack Developer, Senior כ3 שנים, שם הייתי שותף במספר פרויקטים, אחד מהפרויקטים הייתה עבודה עם חברה ביטחונית. גם שם עבדנו בסביבות מיקרו סרוויסים שנכתבו בNodejs, Typescript, python, C#. לפני כן עבדתי בחברת Intergraph שם הייתי Full-Stack עבדתי על מוצר desktop.\n\nלפני זה עבדתי בחברת Iscar, שם הייתי Software Developer גם שם עבדתי על מוצר desktop.",
+    "tags": [
+      "imported"
+    ],
+    "id": "438382de-a47a-46e4-8d68-5161842f0e7d",
+    "createdAt": "2026-10-21T15:10:39.951Z",
+    "updatedAt": "2026-10-21T15:10:39.951Z"
+  },
+  {
+    "question": "מהן המטרות שלך לטווח ארוך?",
+    "answer": "המטרה שלי לטווח ארוך היא להמשיך להתפתח בתור מפתח עם דגש על מעבר להיות ארכיטקט.\n\nאני מקווה להגיע לזה על ידי זה שכרגע אני עושה קורסים על מנת לעשות הסמכת Cloud architect של גוגל.\n\nאני יכול לומר שתמיד נשארתי ממוקד בהשגת המטרה ע״י למידה והתפתחות תמידית בתור מפתח וגם כראש צוות.\n\nאני חושב שבתפקיד הזה אני אוכל לעבוד ולתרום. ואני מאמין שיש לי את כלל הכלים להצליח בתפקיד ולקדם את החברה.",
+    "tags": [
+      "imported"
+    ],
+    "id": "06740e85-02be-4868-9471-d835cf750baf",
+    "createdAt": "2026-10-21T15:10:39.952Z",
+    "updatedAt": "2026-10-21T15:10:39.952Z"
+  },
+  {
+    "question": "ספר לי על פעם שהיית צריך לעבוד עם אדם ״קשה״?",
+    "answer": "פעם הייתי צריך לעבוד עם מישהו שלא נתן לי את המידע בזמן, כלומר היה מתעכב.\n\nמה שעשיתי הוא שארגנתי פגישה על מנת להבין את הסיבה לעיכוב והבנתי ממנו שהוא היה מודאג ממתן מידע שגוי כי הוא לא היה מספיק בקיא במערכת החדשה.\n\nמה שעשינו היה שקבענו session של שנינו עם הsupport team של המערכת החדשה, שבו שנינו יכולנו לשאול שאלות ולהבין את המערכת.\n\nזה לימד אותי לעולם לא להניח שום דבר ו\"תקשורת היא המפתח לביצוע דברים\".",
+    "tags": [
+      "imported"
+    ],
+    "id": "0c36930f-ae39-44bb-aa63-91a40825ed82",
+    "createdAt": "2026-10-21T15:10:39.953Z",
+    "updatedAt": "2026-10-21T15:10:39.953Z"
+  },
+  {
+    "question": "מהי החולשה הכי גדולה שלך?",
+    "answer": "אני מאמין שבקשת עזרה, כי זה מרגיש שאני מטריד.\n\nאני מבין שכדי ללמוד מיומנויות חדשות ולאזן את עומס העבודה שלי, לעתים קרובות יש צורך לבקש עזרה.\n\nמה שעשיתי היה לפנות למנהלת מנוסה שאני מעריך ולשאול אותה אם הייתה לה הבעיה הזו בעבר.\n\nלמזלי כן, היא שתפה כמה אסטרטגיות מתי צריך לבקש עזרה או להוריד מעט מהעומס עבודה ולהאציל סמכויות על שאר אנשי הצוות.",
+    "tags": [
+      "imported"
+    ],
+    "id": "a8505fba-7310-4032-9dd7-fe686764c637",
+    "createdAt": "2026-10-21T15:10:39.954Z",
+    "updatedAt": "2026-10-21T15:10:39.954Z"
+  },
+  {
+    "question": "שאלות שכדאי לשאול בראיון כדי לקבל את התובנה הפנימית?",
+    "answer": "1. מה נראה לך הכי מאתגר בעבודה כאן?\n2. איך היית מתאר את תרבות החברה?\n3. האם תוכל לתת לי דוגמה לאיזה סוג תמיכה אתה נותן לעובד שלך כדי להצליח בתפקידו?\n4. איך נראה יום טיפוסי בתפקיד הזה?\n5. האם תוכל לספר לי על הצוות איתו אעבוד?\n6. האם אתה מצפה שתחומי האחריות העיקריים של התפקיד ישתנו בחצי השנה הקרובה?\n7. מהם תחומי השיפור של מחלקה זו?\n8. עם מי אעבוד הכי קרוב?\n9. כיצד יימדדו הביצועים שלי?\n10. אילו תוכניות הכשרה עומדות לרשות העובדים שלך?",
+    "tags": [
+      "imported"
+    ],
+    "id": "6a5692ac-669c-4c63-b801-b6a283613352",
+    "createdAt": "2026-10-21T15:10:39.955Z",
+    "updatedAt": "2026-10-21T15:10:39.955Z"
+  },
+  {
+    "question": "מה החוזק הכי גדול שלך?",
+    "answer": "הכוח שלי הוא הגמישות שלי להתמודד עם שינויים, ומוסר עבודה גבוה\n\nכחלק מצוות אינפרה הייתי צריך לעשות הרבה switch context ולהתממשק עם הרבה גורמים, כמו כן יש לעיתים מקרים של incident-ים ב-production שצריך לטובתם להתחבר, לדבג או לערוך פריסות בשעות הערב",
+    "tags": [
+      "imported"
+    ],
+    "id": "50582f4b-a5c4-4c45-bc57-e59f70951b2a",
+    "createdAt": "2026-10-21T15:10:39.956Z",
+    "updatedAt": "2026-10-21T15:10:39.956Z"
+  },
+  {
+    "question": "למה אתה רוצה לעזוב את העבודה הנוכחית שלך?",
+    "answer": "אני עובד בארגון כ 4 שנים ורציתי לחוות סביבה אחרת שתוכל לעזור לי לצמוח ולאפשר לי להגיע ליעדים שלי.\n\nנכון לכרגע אין למקום העבודה הנוכחי שלי דרך להציע לי על מנת לקדם אותי בדרך שאני רוצה, כמו כן אין צוות אחר או משרה אחרת שגם יכולה לקדם אותי לשם.",
+    "tags": [
+      "imported"
+    ],
+    "id": "35b2debd-f726-4854-8e9d-27ae3bd136af",
+    "createdAt": "2026-10-21T15:10:39.957Z",
+    "updatedAt": "2026-10-21T15:10:39.957Z"
+  },
+  {
+    "question": "איך אתה מתמודד עם ביקורת?",
+    "answer": "אני לוקח ביקורת בונה כהזדמנות ללמוד ולהתפתח.\n\nבתחילת העבודה שלי היינו צריכים להכין poc גדול\n\nוהייתי מכניס PR. בלי code review, והייתי מפספס דברים, קיבלתי בראש מהראש צוות שלי\n\nמה שעשיתי היה לשים הגנות על הpr -ים כלומר שלא ניתן יהיה לעשות comit ללא pr\n\nכתוצאה מזה פחות דברים נשברו וזה גרם לעוד אנשים לעבוד בצורה הזאת",
+    "tags": [
+      "imported"
+    ],
+    "id": "776c9953-f477-403c-88ed-8fc5effd3b2f",
+    "createdAt": "2026-10-21T15:10:39.958Z",
+    "updatedAt": "2026-10-21T15:10:39.958Z"
+  },
+  {
+    "question": "איפה אתה רואה את עצמך בעוד X שנים?",
+    "answer": "אני נלהב מארכיטקטורה ואני רוצה להמשיך ולהרחיב את הידע שלי בתחום זה. כרגע אני עוסק בלקיחת קורסים של למידה.\n\nבהמשך הייתי מעוניין לעשות את ההסמכה של cloud architect of gcp\nולהמשיך להתפתח באזור הזה\n\nבשנים הקרובות הייתי מעוניין להתברג כארכיטקט בחברה שלכם",
+    "tags": [
+      "imported"
+    ],
+    "id": "5d1f37ef-ae21-44c8-9a25-f850e45c1750",
+    "createdAt": "2026-10-21T15:10:39.959Z",
+    "updatedAt": "2026-10-21T15:10:39.959Z"
+  },
+  {
+    "question": "איך אתה מתמודד עם מצבי לחץ?",
+    "answer": "עבורי תכנון ותקשורת הם המפתח.\nאני מבין שיעדים ופרויקטים מסובכים עלולים להלחיץ. זה חלק מכל עבודה. הכשרתי את עצמי להתמודד עם מצבים כאלה, אני תמיד מעדיף לגבש תוכנית ולסנכרן אותה עם שאר האנשים בפרויקט וכדי שלא אעבור את המועדים ואמנע ממצבי לחץ.",
+    "tags": [
+      "imported"
+    ],
+    "id": "8840d658-1e62-4926-8bfe-9058e2a64e29",
+    "createdAt": "2026-10-21T15:10:39.960Z",
+    "updatedAt": "2026-10-21T15:10:39.960Z"
+  },
+  {
+    "question": "מה הייתה ההחלטה הכי קשה שקיבלת?",
+    "answer": "המעבר להיות ראש צוות.\n\nהמסלול שלי היה מאוד ברור לכיוון ארכיטקטורה, וכאשר ראש הצוות שלי עזב, ניתנה לי הזדמנות להתנסות במשהו שלא הכרתי נכון שהייתי הסניור והייתי מנטור אבל ניהול בפועל לא עשיתי.\nוהחלטתי כן ללכת על זה, אני לא אוהב לפסול דברים, אני מעדיף לנסות לעשות כמיטב יכולתי ואז להגיד כן או לא.",
+    "tags": [
+      "imported"
+    ],
+    "id": "ad3c6269-edc1-40bd-86d1-01997c045282",
+    "createdAt": "2026-10-21T15:10:39.961Z",
+    "updatedAt": "2026-10-21T15:10:39.961Z"
+  },
+  {
+    "question": "האם אתה פונה גם לחברות אחרות?",
+    "answer": "כן, הגשתי את המועמדות שלי לכמה חברות אחרות.\nאבל אני יכול להגיד לך שמעל הכל, העדיפות והתקווה שלי הם שאוכל להשיג עבודה בחברה שלך.",
+    "tags": [
+      "imported"
+    ],
+    "id": "3a8f4ca6-75f0-457d-bbbb-594be29127e1",
+    "createdAt": "2026-10-21T15:10:39.962Z",
+    "updatedAt": "2026-10-21T15:10:39.962Z"
+  },
+  {
+    "question": "האם אתה מוכן לעבוד שעות נוספות?",
+    "answer": "אני מבין שלבקשה לעבוד במשך מספר שעות ממושך מגיע עם סיבה טובה מלכתחילה, אז אני בסדר עם זה.",
+    "tags": [
+      "imported"
+    ],
+    "id": "c16c938b-4e10-43ee-8275-babd6ed7baa2",
+    "createdAt": "2026-10-21T15:10:39.963Z",
+    "updatedAt": "2026-10-21T15:10:39.963Z"
+  },
+  {
+    "question": "מה הכי חשוב לך בעבודה שלך?",
+    "answer": "חשוב לי להיות פרודוקטיבי בתפקידי.",
+    "tags": [
+      "imported"
+    ],
+    "id": "a69f2a17-7d17-45a4-9b5b-cc46090f3e25",
+    "createdAt": "2026-10-21T15:10:39.964Z",
+    "updatedAt": "2026-10-21T15:10:39.964Z"
+  },
+  {
+    "question": "תאר את סגנון הניהול שלך?",
+    "answer": "",
+    "tags": [
+      "imported"
+    ],
+    "id": "99adc02c-68ff-40b9-920b-47a2787897f0",
+    "createdAt": "2026-10-21T15:10:39.965Z",
+    "updatedAt": "2026-10-21T15:10:39.965Z"
+  },
+  {
+    "question": "תאר לי את מקום העבודה הבא שלך",
+    "answer": "אני מחפש מקום עם צוות מגובש ותקשורת פתוחה, שבו אנשים אכפתיים, משתפים פעולה, ונהנים ממה שהם עושים. חשוב לי לעבוד בסביבה טכנולוגית מתקדמת, עם אתגרים אמיתיים בצד של ה-Backend – סקייל, אינטגרציות, תהליכים מורכבים.\nאני רואה את עצמי מוביל פיצ'רים מקצה לקצה – מהשלב של ההבנה והאפיון ועד לפיתוח וההשקה, עם מקום לחשוב, לחקור, ולהביא ערך אמיתי. אני גם מבין שבדרך שבה יש תקלות ובאגים – וזה חלק מהיומיום, לפתח בעיות ולשפר את המערכת תוך כדי תנועה.\nאני רוצה לעבוד עם מנהל שיודע להכווין אבל גם נותן מרחב ואחריות, ולהרגיש חלק ממשהו משמעותי שאני מאמין בו. מקום שאפשר להתפתח בו – גם טכנית וגם כבנאדם.",
+    "tags": [
+      "imported"
+    ],
+    "id": "406fd213-34fd-4349-9d39-20d1f51ab39d",
+    "createdAt": "2026-10-21T15:10:39.966Z",
+    "updatedAt": "2026-10-21T15:10:39.966Z"
   }
 ]
