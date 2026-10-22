@@ -23,17 +23,9 @@ export type DigestInterviewRound = {
   createdAt: string
 }
 
-export type DigestQaEntry = {
-  id: string
-  question: string
-  kind: 'behavioral' | 'technical'
-  createdAt: string
-}
-
 export type WeeklyDigest = {
   stageChanges: DigestStageChange[]
   newInterviewRounds: DigestInterviewRound[]
-  newQaEntries: DigestQaEntry[]
 }
 
 export type DashboardSummary = {

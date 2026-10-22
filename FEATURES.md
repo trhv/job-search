@@ -75,7 +75,7 @@ manually. Cross-cutting features pull data from all others.
 
 - [x] Stage counts, active pipeline count
 - [x] Upcoming interviews (next 7 days)
-- [x] Weekly digest (last 7 days: stage changes, new rounds, new QA entries)
+- [x] Weekly digest (last 7 days: stage changes, new rounds)
 - [x] Local-first, no auth
 
 ## Links — `lib/links/`

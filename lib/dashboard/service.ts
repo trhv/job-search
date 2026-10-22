@@ -1,7 +1,5 @@
 import { listEntries as listTrackerEntries } from '@/lib/tracker/service'
 import { readAll as readInterviewRounds } from '@/lib/interview-prep/storage'
-import { listEntries as listBehavioralEntries } from '@/lib/behavioral-qa/service'
-import { listEntries as listTechnicalEntries } from '@/lib/technical-qa/service'
 import { STAGES, type Stage } from '@/lib/tracker/types'
 import type { DashboardSummary } from './types'
 
@@ -13,8 +11,6 @@ const MS_PER_DAY = 24 * 60 * 60 * 1000
 export type DashboardFilePaths = {
   trackerFilePath?: string
   interviewPrepFilePath?: string
-  behavioralFilePath?: string
-  technicalFilePath?: string
 }
 
 function isWithin(isoString: string, startMs: number, endMs: number): boolean {
@@ -26,11 +22,9 @@ export async function getDashboardSummary(
   filePaths: DashboardFilePaths = {},
   now: Date = new Date(),
 ): Promise<DashboardSummary> {
-  const [entries, rounds, behavioralEntries, technicalEntries] = await Promise.all([
+  const [entries, rounds] = await Promise.all([
     listTrackerEntries(filePaths.trackerFilePath),
     readInterviewRounds(filePaths.interviewPrepFilePath),
-    listBehavioralEntries(filePaths.behavioralFilePath),
-    listTechnicalEntries(filePaths.technicalFilePath),
   ])
 
   const entryById = new Map(entries.map((entry) => [entry.id, entry]))
@@ -84,27 +78,10 @@ export async function getDashboardSummary(
     })
     .sort((a, b) => b.createdAt.localeCompare(a.createdAt))
 
-  const newQaEntries = [
-    ...behavioralEntries.map((entry) => ({
-      id: entry.id,
-      question: entry.question,
-      kind: 'behavioral' as const,
-      createdAt: entry.createdAt,
-    })),
-    ...technicalEntries.map((entry) => ({
-      id: entry.id,
-      question: entry.question,
-      kind: 'technical' as const,
-      createdAt: entry.createdAt,
-    })),
-  ]
-    .filter((entry) => isWithin(entry.createdAt, digestStartMs, nowMs))
-    .sort((a, b) => b.createdAt.localeCompare(a.createdAt))
-
   return {
     stageCounts,
     activeCount,
     upcomingInterviews,
-    weeklyDigest: { stageChanges, newInterviewRounds, newQaEntries },
+    weeklyDigest: { stageChanges, newInterviewRounds },
   }
 }

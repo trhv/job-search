@@ -5,12 +5,8 @@ import { afterEach, beforeEach, describe, expect, it } from 'vitest'
 import { getDashboardSummary } from './service'
 import { writeAll as writeTrackerEntries } from '@/lib/tracker/storage'
 import { writeAll as writeInterviewRounds } from '@/lib/interview-prep/storage'
-import { writeAll as writeBehavioralEntries } from '@/lib/behavioral-qa/storage'
-import { writeAll as writeTechnicalEntries } from '@/lib/technical-qa/storage'
 import type { TrackerEntry } from '@/lib/tracker/types'
 import type { InterviewRound } from '@/lib/interview-prep/types'
-import type { BehavioralEntry } from '@/lib/behavioral-qa/types'
-import type { TechnicalEntry } from '@/lib/technical-qa/types'
 
 const NOW = new Date('2026-09-07T12:00:00.000Z')
 
@@ -22,15 +18,11 @@ describe('dashboard service', () => {
   let dir: string
   let trackerFilePath: string
   let interviewPrepFilePath: string
-  let behavioralFilePath: string
-  let technicalFilePath: string
 
   beforeEach(async () => {
     dir = await mkdtemp(path.join(tmpdir(), 'dashboard-service-'))
     trackerFilePath = path.join(dir, 'tracker.json')
     interviewPrepFilePath = path.join(dir, 'interview-prep-rounds.json')
-    behavioralFilePath = path.join(dir, 'behavioral-qa.json')
-    technicalFilePath = path.join(dir, 'technical-qa.json')
   })
 
   afterEach(async () => {
@@ -40,8 +32,6 @@ describe('dashboard service', () => {
   const filePaths = () => ({
     trackerFilePath,
     interviewPrepFilePath,
-    behavioralFilePath,
-    technicalFilePath,
   })
 
   it('counts entries per stage and sums the active (non-terminal) stages', async () => {
@@ -132,7 +122,7 @@ describe('dashboard service', () => {
     expect(summary.weeklyDigest.stageChanges.map((c) => c.stage)).toEqual(['Screen', 'Interview'])
   })
 
-  it('includes interview rounds and QA entries created in the past 7 days in the weekly digest', async () => {
+  it('includes interview rounds created in the past 7 days in the weekly digest', async () => {
     await writeTrackerEntries(
       [{ id: 'e1', companyName: 'Acme', roleTitle: 'X', currentStage: 'Interview', stageHistory: [], techStack: [], createdAt: isoDaysFromNow(-20), updatedAt: isoDaysFromNow(-20) }],
       trackerFilePath,
@@ -144,21 +134,11 @@ describe('dashboard service', () => {
       ],
       interviewPrepFilePath,
     )
-    const behavioral: BehavioralEntry[] = [
-      { id: 'b-new', question: 'Tell me about a conflict', answer: 'A', tags: [], createdAt: isoDaysFromNow(-1), updatedAt: isoDaysFromNow(-1) },
-      { id: 'b-old', question: 'Old one', answer: 'A', tags: [], createdAt: isoDaysFromNow(-14), updatedAt: isoDaysFromNow(-14) },
-    ]
-    await writeBehavioralEntries(behavioral, behavioralFilePath)
-    const technical: TechnicalEntry[] = [
-      { id: 't-new', question: 'Explain CAP theorem', answer: 'A', tags: [], createdAt: isoDaysFromNow(-4), updatedAt: isoDaysFromNow(-4) },
-    ]
-    await writeTechnicalEntries(technical, technicalFilePath)
 
     const summary = await getDashboardSummary(filePaths(), NOW)
 
     expect(summary.weeklyDigest.newInterviewRounds.map((r) => r.trackerEntryId)).toEqual(['e1'])
     expect(summary.weeklyDigest.newInterviewRounds).toHaveLength(1)
-    expect(summary.weeklyDigest.newQaEntries.map((e) => e.id)).toEqual(['b-new', 't-new'])
   })
 
   it('returns empty collections when there is no data', async () => {
@@ -169,7 +149,6 @@ describe('dashboard service', () => {
     expect(summary.weeklyDigest).toEqual({
       stageChanges: [],
       newInterviewRounds: [],
-      newQaEntries: [],
     })
   })
 })
