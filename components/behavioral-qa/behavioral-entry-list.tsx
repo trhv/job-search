@@ -24,9 +24,10 @@ export function BehavioralEntryList({ entries, onEdit, onDelete }: Props) {
 
   return (
     <div className="flex flex-col gap-3">
-      {entries.map((entry) => (
+      {entries.map((entry, index) => (
         <BehavioralEntryRow
           key={entry.id}
+          number={index + 1}
           entry={entry}
           onView={setViewingEntry}
           onEdit={onEdit}
@@ -42,11 +43,13 @@ export function BehavioralEntryList({ entries, onEdit, onDelete }: Props) {
 }
 
 function BehavioralEntryRow({
+  number,
   entry,
   onView,
   onEdit,
   onDelete,
 }: {
+  number: number
   entry: BehavioralEntry
   onView: (entry: BehavioralEntry) => void
   onEdit: (entry: BehavioralEntry) => void
@@ -57,7 +60,10 @@ function BehavioralEntryRow({
   return (
     <div className="nautical-card flex flex-col gap-2 rounded-[4px] border border-(--rule) p-4">
       <div className="flex items-start justify-between gap-4">
-        <p className="font-medium">{entry.question}</p>
+        <p className="font-medium">
+          <span className="mr-2 text-muted-foreground tabular-nums">{number}.</span>
+          {entry.question}
+        </p>
         <div className="flex shrink-0 gap-1">
           <Button variant="ghost" size="icon-sm" onClick={() => onView(entry)} aria-label="View">
             <Eye className="size-4" />
