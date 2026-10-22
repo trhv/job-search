@@ -4,6 +4,7 @@ import Link from 'next/link'
 import { usePathname } from 'next/navigation'
 import { cn } from '@/lib/utils'
 import { NAV_TABS } from '@/lib/nav-tabs'
+import { ThemeToggle } from '@/components/theme-toggle'
 
 export function AppNav() {
   const pathname = usePathname()
@@ -33,6 +34,9 @@ export function AppNav() {
             )
           })}
         </nav>
+        <div className="ml-auto">
+          <ThemeToggle />
+        </div>
       </div>
     </header>
   )

@@ -15,7 +15,7 @@ Legend: `[x]` done · `[ ]` not started · `[~]` partial
 6. [x] Company Watchlist
 7. [x] Cross-cutting (Dashboard)
 
-Added outside the original plan: Links, Tips.
+Added outside the original plan: Links, Tips, Themes.
 
 Rationale: Tracker is the foundation — other features attach data to
 tracker entries. Doc Generation needs job description context, which lives
@@ -95,7 +95,7 @@ manually. Cross-cutting features pull data from all others.
 
 ## Themes
 
-- [ ] Light and dark themes with a toggle
+- [x] Light and dark themes with a sun/moon toggle in the nav (`components/theme-toggle.tsx`); always loads dark, choice not persisted
 
 ## Ideas / backlog
 

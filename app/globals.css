@@ -51,6 +51,43 @@
 }
 
 :root {
+  --background: #f4f6f8;
+  --foreground: #14202a;
+  --card: #ffffff;
+  --card-foreground: #14202a;
+  --popover: #ffffff;
+  --popover-foreground: #14202a;
+  --primary: #0a7ea4;
+  --primary-foreground: #ffffff;
+  --secondary: #e8edf1;
+  --secondary-foreground: #14202a;
+  --muted: #e8edf1;
+  --muted-foreground: #5b6b77;
+  --accent: #e1e8ee;
+  --accent-foreground: #14202a;
+  --destructive: #c4442a;
+  --border: #d5dde3;
+  --input: #d5dde3;
+  --ring: #0a7ea4;
+  --chart-1: oklch(0.87 0 0);
+  --chart-2: oklch(0.556 0 0);
+  --chart-3: oklch(0.439 0 0);
+  --chart-4: oklch(0.371 0 0);
+  --chart-5: oklch(0.269 0 0);
+  --brass: #9a6f1c;
+  --phosphor: #1f7d67;
+  --radius: 0.625rem;
+  --sidebar: oklch(0.985 0 0);
+  --sidebar-foreground: oklch(0.145 0 0);
+  --sidebar-primary: oklch(0.205 0 0);
+  --sidebar-primary-foreground: oklch(0.985 0 0);
+  --sidebar-accent: oklch(0.97 0 0);
+  --sidebar-accent-foreground: oklch(0.205 0 0);
+  --sidebar-border: oklch(0.922 0 0);
+  --sidebar-ring: oklch(0.708 0 0);
+}
+
+.dark {
   --background: #0a0f14;
   --foreground: #e3e8ec;
   --card: #121a21;
@@ -76,43 +113,6 @@
   --chart-5: oklch(0.269 0 0);
   --brass: #cf9f42;
   --phosphor: #3aab8f;
-  --radius: 0.625rem;
-  --sidebar: oklch(0.985 0 0);
-  --sidebar-foreground: oklch(0.145 0 0);
-  --sidebar-primary: oklch(0.205 0 0);
-  --sidebar-primary-foreground: oklch(0.985 0 0);
-  --sidebar-accent: oklch(0.97 0 0);
-  --sidebar-accent-foreground: oklch(0.205 0 0);
-  --sidebar-border: oklch(0.922 0 0);
-  --sidebar-ring: oklch(0.708 0 0);
-}
-
-.dark {
-  --background: #05080b;
-  --foreground: #dce2e7;
-  --card: #0d141a;
-  --card-foreground: #dce2e7;
-  --popover: #0d141a;
-  --popover-foreground: #dce2e7;
-  --primary: #4fb8e6;
-  --primary-foreground: #06141d;
-  --secondary: #121a21;
-  --secondary-foreground: #dce2e7;
-  --muted: #121a21;
-  --muted-foreground: #7f8e98;
-  --accent: #17212a;
-  --accent-foreground: #dce2e7;
-  --destructive: #f0a583;
-  --border: #1c2833;
-  --input: #1c2833;
-  --ring: #4fb8e6;
-  --chart-1: oklch(0.87 0 0);
-  --chart-2: oklch(0.556 0 0);
-  --chart-3: oklch(0.439 0 0);
-  --chart-4: oklch(0.371 0 0);
-  --chart-5: oklch(0.269 0 0);
-  --brass: #d6a54a;
-  --phosphor: #45b89e;
   --sidebar: oklch(0.205 0 0);
   --sidebar-foreground: oklch(0.985 0 0);
   --sidebar-primary: oklch(0.488 0.243 264.376);
@@ -129,6 +129,18 @@
    phosphor only for its own subtree, leaving the site's blue base
    theme untouched everywhere else. */
 .nautical-card {
+  --rule: rgba(20, 32, 42, 0.12);
+  --rule-strong: rgba(20, 32, 42, 0.28);
+  --card: #ffffff;
+  --card-foreground: #14202a;
+  --foreground: #14202a;
+  --muted-foreground: #5b6b77;
+  --background: #f4f6f8;
+  --brass: #9a6f1c;
+  --phosphor: #1f7d67;
+  --hw-shadow: 0 1px 2px rgba(20, 32, 42, 0.08);
+}
+.dark .nautical-card {
   --rule: rgba(226, 232, 236, 0.14);
   --rule-strong: rgba(226, 232, 236, 0.3);
   --card: #121a21;
@@ -139,18 +151,6 @@
   --brass: #cf9f42;
   --phosphor: #3aab8f;
   --hw-shadow: 0 1px 0 rgba(0, 0, 0, 0.4);
-}
-.dark .nautical-card {
-  --rule: rgba(226, 232, 236, 0.16);
-  --rule-strong: rgba(226, 232, 236, 0.32);
-  --card: #0d141a;
-  --card-foreground: #dce2e7;
-  --foreground: #dce2e7;
-  --muted-foreground: #7f8e98;
-  --background: #05080b;
-  --brass: #d6a54a;
-  --phosphor: #45b89e;
-  --hw-shadow: none;
 }
 
 @layer base {
