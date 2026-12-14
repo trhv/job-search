@@ -43,11 +43,14 @@ manually. Cross-cutting features pull data from all others.
 - [x] Post-interview retro
 - [~] Company research snapshot — free-text notes only (no structured funding/news/culture fields)
 - [ ] Link QA entries to specific rounds
+- [ ] Pre-interview / phone-call company prep skill: agent skill that prepares a tailored company brief before an interview or phone call
 
 ## 3. QA Bank — `lib/behavioral-qa/`, `lib/technical-qa/`
 
 - [x] Behavioral + technical questions, tagged
 - [x] Technical entries: diagram image upload, detail page
+- [ ] Behavioral entries: change view when selecting a question (currently opens a modal dialog)
+- [ ] Filter by tags in Behavioral QA and Technical QA tabs
 - [ ] Confidence/difficulty rating per question, surface weak ones
 
 ## 4. Doc Generation
@@ -120,3 +123,23 @@ manually. Cross-cutting features pull data from all others.
   - Attach/upload the specific resume file (PDF, DOCX) directly to a tracker application entry.
   - Support adjusting/tailoring resumes per application while maintaining a historical record of exactly what was sent to which company.
   - Ability to view, download, or reference the attached resume directly from the tracker card or entry dialog.
+
+- **Pre-interview / phone-call company prep skill**:
+  - Create an agent skill that prepares a focused brief about a company ahead of an interview or phone screen.
+  - Pull together company overview, product/domain, tech stack, recent news, role alignment, and tailored questions to ask, reusing any existing notes from the tracker, watchlist, and company research data.
+
+- **Tag filtering in Behavioral & Technical QA tabs**:
+  - Add a tag filter bar above the question list in both Behavioral QA and Technical QA tabs, populated from tags currently in use.
+  - Support toggling one or more tags (plus clicking tag badges on entries and a "Clear" action) to narrow the displayed questions.
+
+- **Behavioral QA: change view when selecting a question**:
+  - Replace/redesign the current view shown when selecting a behavioral question (currently a `BehavioralViewDialog` modal) with an improved reading/detail view for long answers.
+
+- **Sticky navigation bar**:
+  - Keep the top navbar (`components/app-nav.tsx`) always visible while scrolling down across pages (sticky/fixed header with appropriate z-index and background).
+
+- **Reorder navigation tabs (move Links after Tips)**:
+  - Reorder `NAV_TABS` in `lib/nav-tabs.ts` so the `Links` tab appears after `Tips`.
+
+- **CV PDF viewer**:
+  - Add an option to upload/load and view your CV (PDF) directly on the site.
