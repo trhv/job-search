@@ -15,7 +15,7 @@ Legend: `[x]` done · `[ ]` not started · `[~]` partial
 6. [x] Company Watchlist
 7. [x] Cross-cutting (Dashboard)
 
-Added outside the original plan: Links, Tips, Themes.
+Added outside the original plan: Links, Tips, Themes, Markdown File Viewer.
 
 Rationale: Tracker is the foundation — other features attach data to
 tracker entries. Doc Generation needs job description context, which lives
@@ -34,6 +34,8 @@ manually. Cross-cutting features pull data from all others.
 - [ ] Comp tracking: offer side-by-side compare
 - [ ] Funnel analytics: conversion rate/stage, time-in-stage, response rate by channel
 - [ ] Email import: auto-create entry from "thank you for applying" emails
+- [ ] Resume attachment: attach/upload tailored resume version per application to track what was sent to whom
+- [ ] Stage conversation history: save and view transcripts/notes per stage to preserve context throughout the pipeline
 
 ## 2. Interview Prep — `lib/interview-prep/`, `lib/company-research/`
 
@@ -97,6 +99,24 @@ manually. Cross-cutting features pull data from all others.
 
 - [x] Light and dark themes with a sun/moon toggle in the nav (`components/theme-toggle.tsx`); always loads dark, choice not persisted
 
+## Markdown File Viewer — `lib/markdown/`
+
+- [x] Dedicated in-app Markdown file viewer (`/markdown`)
+  - Workspace markdown files: automatic discovery and safe reading of repository `.md` files (`README.md`, `CLAUDE.md`, `FEATURES.md`, `docs/**/*.md`) with path traversal guards
+  - Uploaded/custom library: upload `.md` files or paste markdown documents stored in `data/markdown-docs.json`
+  - Two-panel layout: sidebar with live search/filter, categorized document list with size and date badges, and deletion for custom docs
+  - Rich reader pane: zero-dependency React Markdown renderer supporting GFM tables, task lists, code blocks with language badge and copy button, blockquotes, headings, and links in both light and dark themes
+  - Raw / Preview view mode toggle and one-click copy of raw content
+
 ## Ideas / backlog
 
 <!-- Add new feature ideas here before they get a spec. -->
+
+- **Stage conversation history & transcripts per application**:
+  - Ability to paste, save, and view transcripts and conversation notes per application stage (e.g., recruiter screen, technical interviews, offer negotiation).
+  - Keeps a chronological history of conversations associated with each stage for reference throughout the hiring process.
+
+- **Resume attachment & version tracking per application**:
+  - Attach/upload the specific resume file (PDF, DOCX) directly to a tracker application entry.
+  - Support adjusting/tailoring resumes per application while maintaining a historical record of exactly what was sent to which company.
+  - Ability to view, download, or reference the attached resume directly from the tracker card or entry dialog.
