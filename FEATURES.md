@@ -74,6 +74,7 @@ manually. Cross-cutting features pull data from all others.
 - [x] Pre-application list: website/careers URLs, why-interested, notes
 - [x] Manual ordering — stored array order is the display order; new entries go to the bottom. Cards/Rows layout toggle (remembered in `localStorage`); drag-and-drop reorder in Rows view only (`@dnd-kit/sortable`), saved via `PUT /api/watchlist/order` (rejects id sets that don't match exactly). Replaced the old priority tier, which was removed
 - [x] Company logo on each card — scraped server-side from `websiteUrl` on create/update (apple-touch-icon → largest icon → og:image → `/favicon.ico`), stored as `logoUrl`; initials fallback; `POST /api/watchlist/logos` backfills entries missing one
+- [x] Tags + filter by tag — optional normalized `tags?: string[]`, editable in the add/edit dialog, clickable tag badges on cards/rows, and tag filter chip bar above the list (disables drag-and-drop reorder while filtered)
 - [ ] Promote → tracker pipeline on apply
 
 ## 7. Dashboard — `lib/dashboard/`

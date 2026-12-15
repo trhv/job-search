@@ -6,8 +6,11 @@ type Params = { params: Promise<{ id: string }> }
 
 export async function PUT(request: Request, { params }: Params) {
   const { id } = await params
-  const input = (await request.json()) as Partial<WatchlistEntryInput>
-  const entry = await updateEntry(id, input)
+  const input = (await request.json()) as Partial<WatchlistEntryInput> & { tags?: unknown }
+  if (input.tags !== undefined && (!Array.isArray(input.tags) || !input.tags.every((t) => typeof t === 'string'))) {
+    return NextResponse.json({ error: 'tags must be an array of strings' }, { status: 400 })
+  }
+  const entry = await updateEntry(id, input as Partial<WatchlistEntryInput>)
   if (!entry) {
     return NextResponse.json({ error: 'Not found' }, { status: 404 })
   }

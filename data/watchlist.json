@@ -1052,5 +1052,208 @@
     "id": "4c2bd7ef-4883-4c21-a76a-6751bd00a531",
     "createdAt": "2026-09-03T18:24:34.667Z",
     "updatedAt": "2026-09-03T18:24:34.667Z"
+  },
+  {
+    "companyName": "Oak",
+    "websiteUrl": "https://www.oak.id",
+    "whyInterested": "AI-native identity OS for human, machine & AI-agent identities (founded 2025 by Shai Morag & Tal Marom, ~60 employees).",
+    "notes": "City: Tel Aviv | LinkedIn Top 15 Israeli Startups (#1)",
+    "tags": [
+      "startup"
+    ],
+    "logoUrl": "https://cdn.prod.website-files.com/699c31f14c21ca84334d5864/6a5757798fd7b2477c2f787b_Webclip.png",
+    "id": "5744a8c2-4e1f-43bf-9936-3eaaf876d83a",
+    "createdAt": "2026-12-15T07:36:40.185Z",
+    "updatedAt": "2026-12-15T07:36:40.185Z"
+  },
+  {
+    "companyName": "doubleAI",
+    "websiteUrl": "https://www.doubleai.com",
+    "careersUrl": "https://www.doubleai.com/careers",
+    "whyInterested": "Frontier AI lab for Artificial Expert Intelligence (AEI), deep reasoning & scientific problem solving (founded 2023 by Prof. Amnon Shashua & Prof. Shai Shalev-Shwartz, ~40 employees).",
+    "notes": "City: Ramat Gan | LinkedIn Top 15 Israeli Startups (#2)",
+    "tags": [
+      "startup"
+    ],
+    "logoUrl": "https://www.doubleai.com/apple-icon.png?apple-icon.335aw1sydyj3y.png",
+    "id": "23aa910a-cb80-4efe-8b95-77887bc6624e",
+    "createdAt": "2026-12-15T07:36:40.873Z",
+    "updatedAt": "2026-12-15T07:36:40.873Z"
+  },
+  {
+    "companyName": "Wonderful",
+    "websiteUrl": "https://www.wonderful.ai",
+    "careersUrl": "https://www.wonderful.ai/careers",
+    "whyInterested": "Enterprise AI agents & workflow automation OS (~265 employees, $550M raised at $5B valuation).",
+    "notes": "City: Tel Aviv | LinkedIn Top 15 Israeli Startups (#3)",
+    "tags": [
+      "startup"
+    ],
+    "logoUrl": "https://framerusercontent.com/images/RlVX2Ppi8NAkXgqwDa2IDocBnlI.png",
+    "id": "6b79debe-405f-4413-9e4b-8999701ca2fe",
+    "createdAt": "2026-12-15T07:36:41.315Z",
+    "updatedAt": "2026-12-15T07:36:41.315Z"
+  },
+  {
+    "companyName": "Kela Technologies",
+    "websiteUrl": "https://kela.io",
+    "whyInterested": "Defense-tech startup building next-gen command & control, autonomous, and integration systems.",
+    "notes": "קלע טכנולוגיות | LinkedIn Top 15 Israeli Startups (#4)",
+    "tags": [
+      "startup"
+    ],
+    "logoUrl": "https://kela.io/apple-touch-icon.png",
+    "id": "40e0044a-3219-4096-96e9-e5696f7a51e7",
+    "createdAt": "2026-12-15T07:36:41.857Z",
+    "updatedAt": "2026-12-15T07:36:41.857Z"
+  },
+  {
+    "companyName": "Echo",
+    "websiteUrl": "https://www.echo.ai",
+    "careersUrl": "https://www.echo.ai/company/careers",
+    "whyInterested": "Cloud-native container security & AI-remediated clean base images (Argon co-founders).",
+    "notes": "City: Tel Aviv | LinkedIn Top 15 Israeli Startups (#5)",
+    "tags": [
+      "startup"
+    ],
+    "logoUrl": "https://cdn.prod.website-files.com/6802658e9743d47bf5d7ef2d/68063b9815ff7e735f11672c_256x256.png",
+    "id": "13dcb979-1ce6-4e78-b5ab-2f36f42f1d86",
+    "createdAt": "2026-12-15T07:36:42.307Z",
+    "updatedAt": "2026-12-15T07:36:42.307Z"
+  },
+  {
+    "companyName": "Cyera",
+    "websiteUrl": "https://cyera.io",
+    "careersUrl": "https://cyera.io/careers",
+    "whyInterested": "AI-powered Data Security Posture Management (DSPM) platform.",
+    "notes": "City: Tel Aviv | LinkedIn Top 15 Israeli Startups (#6)",
+    "tags": [
+      "startup"
+    ],
+    "logoUrl": "https://cdn.prod.website-files.com/69443372754a5005a10559a5/6990e658d40fead42c8a42ef_Cyera-Webclip.png",
+    "id": "a79358e2-8485-4ed9-a95b-d0b162383a66",
+    "createdAt": "2026-12-15T07:36:43.914Z",
+    "updatedAt": "2026-12-15T07:36:43.914Z"
+  },
+  {
+    "companyName": "Notch",
+    "websiteUrl": "https://www.notch.cx",
+    "whyInterested": "AI operating system & autonomous agent platform for regulated industries (insurance, finance).",
+    "notes": "City: Tel Aviv / Ramat Gan | LinkedIn Top 15 Israeli Startups (#7)",
+    "tags": [
+      "startup"
+    ],
+    "logoUrl": "https://cdn.prod.website-files.com/688cc380e0eef12aee397a29/68a9e468fd724d30cab714dd_fav_256%20(3).png",
+    "id": "2a37e32d-a5b4-413d-8d81-caf7b09195d9",
+    "createdAt": "2026-12-15T07:36:44.134Z",
+    "updatedAt": "2026-12-15T07:36:44.134Z"
+  },
+  {
+    "companyName": "Mate",
+    "websiteUrl": "https://mate.security",
+    "whyInterested": "AI-native SOC platform with memory-based AI agents for threat investigation (Wiz/Microsoft alumni).",
+    "notes": "Mate Security | LinkedIn Top 15 Israeli Startups (#8)",
+    "tags": [
+      "startup"
+    ],
+    "logoUrl": "https://cdn.prod.website-files.com/69b3d25a9c7c76c082f78989/69d375b02129dff2b2eebf74_webclip.png",
+    "id": "d12aab9b-d7e2-4efd-9805-2a27e2c91d28",
+    "createdAt": "2026-12-15T07:36:44.738Z",
+    "updatedAt": "2026-12-15T07:36:44.738Z"
+  },
+  {
+    "companyName": "Eon",
+    "websiteUrl": "https://www.eon.io",
+    "careersUrl": "https://boards.greenhouse.io/eon",
+    "whyInterested": "Cloud Backup Posture Management (CBPM) & queryable cloud backups (CloudEndure founders).",
+    "notes": "City: Tel Aviv | LinkedIn Top 15 Israeli Startups (#9)",
+    "tags": [
+      "startup"
+    ],
+    "logoUrl": "https://cdn.prod.website-files.com/675ab1d60fb117a2f287dbd1/675ab1d60fb117a2f287dc63_webclip.png",
+    "id": "ca2488ca-9844-4afb-8339-f9fd2829a7ca",
+    "createdAt": "2026-12-15T07:36:45.150Z",
+    "updatedAt": "2026-12-15T07:36:45.150Z"
+  },
+  {
+    "companyName": "Port",
+    "websiteUrl": "https://www.port.io",
+    "careersUrl": "https://www.port.io/careers",
+    "whyInterested": "Open Internal Developer Portal (IDP) & agentic engineering platform.",
+    "notes": "City: Tel Aviv | LinkedIn Top 15 Israeli Startups (#10)",
+    "tags": [
+      "startup"
+    ],
+    "logoUrl": "https://cdn.prod.website-files.com/622996415264e2107087774c/65f7539b76116e14d602f334_Favicon%20256.svg",
+    "id": "b7a07c51-c3b4-4c8c-9ca9-7ddbf51bc0cd",
+    "createdAt": "2026-12-15T07:36:46.481Z",
+    "updatedAt": "2026-12-15T07:36:46.481Z"
+  },
+  {
+    "companyName": "Encore AI",
+    "websiteUrl": "https://www.gainencore.ai",
+    "whyInterested": "Enterprise AI interaction mining & conversational AI agents for financial/regulated organizations (Team8-backed).",
+    "notes": "אנקור איי איי (formerly Insait IO) | City: Tel Aviv area | LinkedIn Top 15 Israeli Startups (#11)",
+    "tags": [
+      "startup"
+    ],
+    "logoUrl": "https://cdn.prod.website-files.com/6a5b72290d130488f412d2b2/6a5e734a393f9644b0128ac1_favicon.png",
+    "id": "7984d6d2-d449-4326-8965-ef0011cc8486",
+    "createdAt": "2026-12-15T07:36:47.539Z",
+    "updatedAt": "2026-12-15T07:36:47.539Z"
+  },
+  {
+    "companyName": "Limitless Labs",
+    "websiteUrl": "https://limitless-labs.ai",
+    "whyInterested": "Physical AI & AI agents for CAD/CAM and CNC manufacturing (Unit 81 alumni).",
+    "notes": "LinkedIn Top 15 Israeli Startups (#12)",
+    "tags": [
+      "startup"
+    ],
+    "logoUrl": "https://limitless-labs.ai/__l5e/assets-v1/b338d85c-4a28-492e-bcce-2a1c7c96b20b/favicon.png",
+    "id": "c04f44ab-027c-44e6-a942-6bfa325e8629",
+    "createdAt": "2026-12-15T07:36:48.326Z",
+    "updatedAt": "2026-12-15T07:36:48.326Z"
+  },
+  {
+    "companyName": "Adaptive6",
+    "websiteUrl": "https://www.adaptive6.com",
+    "careersUrl": "https://www.adaptive6.com/careers",
+    "whyInterested": "Cloud & AI cost governance and automated FinOps remediation in engineering workflows.",
+    "notes": "City: Tel Aviv | LinkedIn Top 15 Israeli Startups (#13)",
+    "tags": [
+      "startup"
+    ],
+    "logoUrl": "https://www.adaptive6.com/apple-touch-icon.png",
+    "id": "232ee109-2b2e-4977-8386-f4d36bf86599",
+    "createdAt": "2026-12-15T07:36:48.873Z",
+    "updatedAt": "2026-12-15T07:36:48.873Z"
+  },
+  {
+    "companyName": "Dream",
+    "websiteUrl": "https://dreamgroup.com",
+    "careersUrl": "https://dreamgroup.com/careers",
+    "whyInterested": "Sovereign AI-driven cybersecurity platform for governments and critical infrastructure.",
+    "notes": "Dream Security | City: Tel Aviv | LinkedIn Top 15 Israeli Startups (#14)",
+    "tags": [
+      "startup"
+    ],
+    "id": "c32e272d-4831-4c73-955f-5296484fa256",
+    "createdAt": "2026-12-15T07:36:49.056Z",
+    "updatedAt": "2026-12-15T07:39:10.189Z",
+    "logoUrl": "https://cdn.prod.website-files.com/6a1324866930e66fe78a27d6/6a324f6e3649826a83d27520_webclip.jpg"
+  },
+  {
+    "companyName": "FINQ",
+    "websiteUrl": "https://finqai.com",
+    "whyInterested": "AI-powered investment and pension optimization fintech (founded by Eldad Tamir & Nir Zuk).",
+    "notes": "City: Tel Aviv | IL site: https://finqai.co.il | LinkedIn Top 15 Israeli Startups (#15)",
+    "tags": [
+      "startup"
+    ],
+    "logoUrl": "https://finqai.com/favicon.svg",
+    "id": "c3324432-0a1d-4823-aca2-3928091da98d",
+    "createdAt": "2026-12-15T07:36:49.710Z",
+    "updatedAt": "2026-12-15T07:36:49.710Z"
   }
 ]

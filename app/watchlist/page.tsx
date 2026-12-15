@@ -1,12 +1,14 @@
 'use client'
 
 import { LayoutGrid, List, Plus } from 'lucide-react'
-import { useEffect, useState } from 'react'
+import { useEffect, useMemo, useState } from 'react'
+import { Badge } from '@/components/ui/badge'
 import { Button } from '@/components/ui/button'
 import { WatchlistFormDialog } from '@/components/watchlist/watchlist-form-dialog'
 import { WatchlistCards } from '@/components/watchlist/watchlist-cards'
 import { WatchlistRows } from '@/components/watchlist/watchlist-rows'
 import { cn } from '@/lib/utils'
+import { filterByTags } from '@/lib/watchlist/tags'
 import type { WatchlistEntry, WatchlistEntryInput } from '@/lib/watchlist/types'
 
 type Layout = 'cards' | 'rows'
@@ -27,7 +29,27 @@ export default function WatchlistPage() {
   const [dialogOpen, setDialogOpen] = useState(false)
   const [editingEntry, setEditingEntry] = useState<WatchlistEntry | null>(null)
   const [layout, setLayout] = useState<Layout>('cards')
+  const [selectedTags, setSelectedTags] = useState<string[]>([])
   const [reorderError, setReorderError] = useState<string | null>(null)
+
+  const allTags = useMemo(() => {
+    const tags = new Set<string>()
+    for (const entry of entries) {
+      for (const tag of entry.tags ?? []) tags.add(tag)
+    }
+    return Array.from(tags).sort()
+  }, [entries])
+
+  const visibleEntries = useMemo(
+    () => filterByTags(entries, selectedTags),
+    [entries, selectedTags],
+  )
+
+  function toggleTag(tag: string) {
+    setSelectedTags((prev) =>
+      prev.includes(tag) ? prev.filter((t) => t !== tag) : [...prev, tag],
+    )
+  }
 
   async function refresh() {
     const res = await fetch('/api/watchlist')
@@ -136,19 +158,52 @@ export default function WatchlistPage() {
         </div>
       </div>
 
+      {allTags.length > 0 && (
+        <div className="mb-6 flex flex-wrap items-center gap-1.5">
+          <span className="mr-1 text-xs font-medium text-muted-foreground">Filter by tag:</span>
+          {allTags.map((tag) => {
+            const active = selectedTags.includes(tag)
+            return (
+              <button
+                key={tag}
+                type="button"
+                onClick={() => toggleTag(tag)}
+                className="cursor-pointer"
+              >
+                <Badge variant={active ? 'default' : 'outline'}>{tag}</Badge>
+              </button>
+            )
+          })}
+          {selectedTags.length > 0 && (
+            <Button variant="ghost" size="sm" onClick={() => setSelectedTags([])} className="h-6 px-2 text-xs">
+              Clear
+            </Button>
+          )}
+        </div>
+      )}
+
       {reorderError && <p className="mb-4 text-sm text-destructive">{reorderError}</p>}
 
       {loading ? (
         <p className="text-sm text-muted-foreground">Loading…</p>
-      ) : layout === 'rows' && entries.length > 0 ? (
+      ) : layout === 'rows' && visibleEntries.length > 0 ? (
         <WatchlistRows
-          entries={entries}
+          entries={visibleEntries}
+          reorderDisabled={selectedTags.length > 0}
+          selectedTags={selectedTags}
+          onTagClick={toggleTag}
           onReorder={handleReorder}
           onEdit={openEditDialog}
           onDelete={handleDelete}
         />
       ) : (
-        <WatchlistCards entries={entries} onEdit={openEditDialog} onDelete={handleDelete} />
+        <WatchlistCards
+          entries={visibleEntries}
+          selectedTags={selectedTags}
+          onTagClick={toggleTag}
+          onEdit={openEditDialog}
+          onDelete={handleDelete}
+        />
       )}
 
       <WatchlistFormDialog

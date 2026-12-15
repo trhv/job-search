@@ -8,7 +8,10 @@ export async function GET() {
 }
 
 export async function POST(request: Request) {
-  const input = (await request.json()) as WatchlistEntryInput
-  const entry = await createEntry(input)
+  const input = (await request.json()) as WatchlistEntryInput & { tags?: unknown }
+  if (input.tags !== undefined && (!Array.isArray(input.tags) || !input.tags.every((t) => typeof t === 'string'))) {
+    return NextResponse.json({ error: 'tags must be an array of strings' }, { status: 400 })
+  }
+  const entry = await createEntry(input as WatchlistEntryInput)
   return NextResponse.json(entry, { status: 201 })
 }

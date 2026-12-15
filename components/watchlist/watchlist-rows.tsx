@@ -18,6 +18,7 @@ import {
 } from '@dnd-kit/sortable'
 import { CSS } from '@dnd-kit/utilities'
 import { GripVertical, Pencil, Trash2 } from 'lucide-react'
+import { Badge } from '@/components/ui/badge'
 import { Button } from '@/components/ui/button'
 import { cn } from '@/lib/utils'
 import type { WatchlistEntry } from '@/lib/watchlist/types'
@@ -26,13 +27,24 @@ import { CompanyLogo, LinkChip } from './watchlist-cards'
 type RowProps = {
   entry: WatchlistEntry
   rank: number
+  reorderDisabled?: boolean
+  selectedTags?: string[]
+  onTagClick?: (tag: string) => void
   onEdit: (entry: WatchlistEntry) => void
   onDelete: (entry: WatchlistEntry) => void
 }
 
-function WatchlistRow({ entry, rank, onEdit, onDelete }: RowProps) {
+function WatchlistRow({
+  entry,
+  rank,
+  reorderDisabled = false,
+  selectedTags = [],
+  onTagClick,
+  onEdit,
+  onDelete,
+}: RowProps) {
   const { attributes, listeners, setNodeRef, setActivatorNodeRef, transform, transition, isDragging } =
-    useSortable({ id: entry.id })
+    useSortable({ id: entry.id, disabled: reorderDisabled })
 
   return (
     <li
@@ -43,18 +55,41 @@ function WatchlistRow({ entry, rank, onEdit, onDelete }: RowProps) {
         isDragging && 'relative z-10 border-dashed opacity-70 shadow-(--hw-shadow)',
       )}
     >
-      <button
-        ref={setActivatorNodeRef}
-        {...attributes}
-        {...listeners}
-        className="cursor-grab touch-none text-muted-foreground hover:text-foreground active:cursor-grabbing"
-        aria-label={`Reorder ${entry.companyName}`}
-      >
-        <GripVertical className="size-4" />
-      </button>
+      {!reorderDisabled && (
+        <button
+          ref={setActivatorNodeRef}
+          {...attributes}
+          {...listeners}
+          className="cursor-grab touch-none text-muted-foreground hover:text-foreground active:cursor-grabbing"
+          aria-label={`Reorder ${entry.companyName}`}
+        >
+          <GripVertical className="size-4" />
+        </button>
+      )}
       <span className="w-6 shrink-0 text-right font-mono text-xs text-muted-foreground">{rank}</span>
       <CompanyLogo key={entry.logoUrl} companyName={entry.companyName} logoUrl={entry.logoUrl} />
       <span className="min-w-0 truncate font-bold tracking-[0.01em] uppercase">{entry.companyName}</span>
+      {entry.tags && entry.tags.length > 0 && (
+        <div className="hidden shrink-0 flex-wrap gap-1 sm:flex">
+          {entry.tags.map((tag) => {
+            const active = selectedTags.includes(tag)
+            return onTagClick ? (
+              <button
+                key={tag}
+                type="button"
+                onClick={() => onTagClick(tag)}
+                className="cursor-pointer"
+              >
+                <Badge variant={active ? 'default' : 'outline'}>{tag}</Badge>
+              </button>
+            ) : (
+              <Badge key={tag} variant="outline">
+                {tag}
+              </Badge>
+            )
+          })}
+        </div>
+      )}
       <div className="hidden shrink-0 gap-1.5 md:flex">
         {entry.websiteUrl && <LinkChip href={entry.websiteUrl}>Website</LinkChip>}
         {entry.careersUrl && <LinkChip href={entry.careersUrl}>Careers</LinkChip>}
@@ -76,19 +111,30 @@ function WatchlistRow({ entry, rank, onEdit, onDelete }: RowProps) {
 
 type Props = {
   entries: WatchlistEntry[]
+  reorderDisabled?: boolean
+  selectedTags?: string[]
+  onTagClick?: (tag: string) => void
   onReorder: (entries: WatchlistEntry[]) => void
   onEdit: (entry: WatchlistEntry) => void
   onDelete: (entry: WatchlistEntry) => void
 }
 
-export function WatchlistRows({ entries, onReorder, onEdit, onDelete }: Props) {
+export function WatchlistRows({
+  entries,
+  reorderDisabled = false,
+  selectedTags = [],
+  onTagClick,
+  onReorder,
+  onEdit,
+  onDelete,
+}: Props) {
   const sensors = useSensors(
     useSensor(PointerSensor),
     useSensor(KeyboardSensor, { coordinateGetter: sortableKeyboardCoordinates }),
   )
 
   function handleDragEnd({ active, over }: DragEndEvent) {
-    if (!over || active.id === over.id) return
+    if (reorderDisabled || !over || active.id === over.id) return
     const from = entries.findIndex((entry) => entry.id === active.id)
     const to = entries.findIndex((entry) => entry.id === over.id)
     onReorder(arrayMove(entries, from, to))
@@ -103,6 +149,9 @@ export function WatchlistRows({ entries, onReorder, onEdit, onDelete }: Props) {
               key={entry.id}
               entry={entry}
               rank={index + 1}
+              reorderDisabled={reorderDisabled}
+              selectedTags={selectedTags}
+              onTagClick={onTagClick}
               onEdit={onEdit}
               onDelete={onDelete}
             />

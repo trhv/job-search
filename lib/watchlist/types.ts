@@ -6,6 +6,7 @@ export type WatchlistEntry = {
   logoUrl?: string
   whyInterested?: string
   notes?: string
+  tags?: string[]
   createdAt: string
   updatedAt: string
 }

@@ -1,7 +1,10 @@
 import { randomUUID } from 'crypto'
 import { fetchLogo } from './logo'
 import { readAll, writeAll } from './storage'
+import { filterByTags, normalizeTags } from './tags'
 import type { WatchlistEntry, WatchlistEntryInput } from './types'
+
+export { filterByTags, normalizeTags }
 
 const LOGO_FETCH_CONCURRENCY = 5
 
@@ -26,11 +29,13 @@ export async function createEntry(
   input: WatchlistEntryInput,
   filePath?: string,
 ): Promise<WatchlistEntry> {
-  const logoUrl = await logoFor(input.websiteUrl)
+  const fields = withoutLogo(input)
+  const logoUrl = await logoFor(fields.websiteUrl)
   const entries = await readAll(filePath)
   const now = new Date().toISOString()
   const entry: WatchlistEntry = {
-    ...withoutLogo(input),
+    ...fields,
+    tags: normalizeTags(fields.tags),
     logoUrl,
     id: randomUUID(),
     createdAt: now,
@@ -64,6 +69,7 @@ export async function updateEntry(
   const updated: WatchlistEntry = {
     ...entries[index],
     ...fields,
+    ...('tags' in fields ? { tags: normalizeTags(fields.tags) } : {}),
     logoUrl,
     updatedAt: new Date().toISOString(),
   }

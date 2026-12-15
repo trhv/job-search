@@ -14,12 +14,47 @@ import { Label } from '@/components/ui/label'
 import { Textarea } from '@/components/ui/textarea'
 import type { WatchlistEntry, WatchlistEntryInput } from '@/lib/watchlist/types'
 
-const EMPTY_FORM: WatchlistEntryInput = {
+type FormState = {
+  companyName: string
+  websiteUrl: string
+  careersUrl: string
+  whyInterested: string
+  notes: string
+  tagsInput: string
+}
+
+const EMPTY_FORM: FormState = {
   companyName: '',
   websiteUrl: '',
   careersUrl: '',
   whyInterested: '',
   notes: '',
+  tagsInput: '',
+}
+
+function toFormState(entry: WatchlistEntry): FormState {
+  return {
+    companyName: entry.companyName,
+    websiteUrl: entry.websiteUrl ?? '',
+    careersUrl: entry.careersUrl ?? '',
+    whyInterested: entry.whyInterested ?? '',
+    notes: entry.notes ?? '',
+    tagsInput: entry.tags?.join(', ') ?? '',
+  }
+}
+
+function toInput(form: FormState): WatchlistEntryInput {
+  return {
+    companyName: form.companyName,
+    websiteUrl: form.websiteUrl,
+    careersUrl: form.careersUrl,
+    whyInterested: form.whyInterested,
+    notes: form.notes,
+    tags: form.tagsInput
+      .split(',')
+      .map((tag) => tag.trim())
+      .filter(Boolean),
+  }
 }
 
 type Props = {
@@ -30,12 +65,12 @@ type Props = {
 }
 
 export function WatchlistFormDialog({ open, onOpenChange, entry, onSubmit }: Props) {
-  const [form, setForm] = useState<WatchlistEntryInput>(EMPTY_FORM)
+  const [form, setForm] = useState<FormState>(EMPTY_FORM)
   const [submitting, setSubmitting] = useState(false)
 
   useEffect(() => {
     if (open) {
-      setForm(entry ? { ...EMPTY_FORM, ...entry } : EMPTY_FORM)
+      setForm(entry ? toFormState(entry) : EMPTY_FORM)
     }
   }, [open, entry])
 
@@ -43,7 +78,7 @@ export function WatchlistFormDialog({ open, onOpenChange, entry, onSubmit }: Pro
     event.preventDefault()
     setSubmitting(true)
     try {
-      await onSubmit(form)
+      await onSubmit(toInput(form))
       onOpenChange(false)
     } finally {
       setSubmitting(false)
@@ -98,6 +133,15 @@ export function WatchlistFormDialog({ open, onOpenChange, entry, onSubmit }: Pro
               id="notes"
               value={form.notes}
               onChange={(e) => setForm({ ...form, notes: e.target.value })}
+            />
+          </div>
+          <div className="flex flex-col gap-1.5">
+            <Label htmlFor="tags">Tags (comma-separated)</Label>
+            <Input
+              id="tags"
+              placeholder="startup, cybersecurity, ai"
+              value={form.tagsInput}
+              onChange={(e) => setForm({ ...form, tagsInput: e.target.value })}
             />
           </div>
           <DialogFooter>

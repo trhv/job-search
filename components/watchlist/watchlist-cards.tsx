@@ -2,6 +2,7 @@
 
 import { useState } from 'react'
 import { ExternalLink, Pencil, Trash2 } from 'lucide-react'
+import { Badge } from '@/components/ui/badge'
 import { Button } from '@/components/ui/button'
 import { cn } from '@/lib/utils'
 import type { WatchlistEntry } from '@/lib/watchlist/types'
@@ -55,17 +56,23 @@ export function CompanyLogo({ companyName, logoUrl }: { companyName: string; log
 
 type Props = {
   entries: WatchlistEntry[]
+  selectedTags?: string[]
+  onTagClick?: (tag: string) => void
   onEdit: (entry: WatchlistEntry) => void
   onDelete: (entry: WatchlistEntry) => void
 }
 
-export function WatchlistCards({ entries, onEdit, onDelete }: Props) {
+export function WatchlistCards({ entries, selectedTags = [], onTagClick, onEdit, onDelete }: Props) {
   if (entries.length === 0) {
     return (
       <div className="flex flex-col items-center gap-1 rounded-2xl border border-dashed border-border py-16 text-center">
-        <p className="text-sm font-medium text-foreground">No companies yet</p>
+        <p className="text-sm font-medium text-foreground">
+          {selectedTags.length > 0 ? 'No companies match these tags' : 'No companies yet'}
+        </p>
         <p className="text-sm text-muted-foreground">
-          Add a company you&apos;d like to check for openings later.
+          {selectedTags.length > 0
+            ? 'Try clearing or changing your tag filter.'
+            : "Add a company you'd like to check for openings later."}
         </p>
       </div>
     )
@@ -91,6 +98,28 @@ export function WatchlistCards({ entries, onEdit, onDelete }: Props) {
             <div className="mb-3 flex flex-wrap gap-1.5">
               {entry.websiteUrl && <LinkChip href={entry.websiteUrl}>Website</LinkChip>}
               {entry.careersUrl && <LinkChip href={entry.careersUrl}>Careers</LinkChip>}
+            </div>
+          )}
+
+          {entry.tags && entry.tags.length > 0 && (
+            <div className="mb-3 flex flex-wrap gap-1.5">
+              {entry.tags.map((tag) => {
+                const active = selectedTags.includes(tag)
+                return onTagClick ? (
+                  <button
+                    key={tag}
+                    type="button"
+                    onClick={() => onTagClick(tag)}
+                    className="cursor-pointer"
+                  >
+                    <Badge variant={active ? 'default' : 'outline'}>{tag}</Badge>
+                  </button>
+                ) : (
+                  <Badge key={tag} variant="outline">
+                    {tag}
+                  </Badge>
+                )
+              })}
             </div>
           )}
 

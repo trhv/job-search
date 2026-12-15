@@ -6,7 +6,9 @@ import {
   createEntry,
   deleteEntry,
   fillMissingLogos,
+  filterByTags,
   listEntries,
+  normalizeTags,
   reorderEntries,
   updateEntry,
 } from './service'
@@ -233,6 +235,53 @@ describe('watchlist service', () => {
       expect(await fillMissingLogos(filePath)).toBe(0)
       expect(fetchLogo).not.toHaveBeenCalled()
       expect(await readAll(filePath)).toEqual(seed)
+    })
+  })
+
+  describe('tags', () => {
+    it('normalizes tags (trim, lowercase, dedupe, drop empty)', () => {
+      expect(normalizeTags([' Startup ', 'AI', 'startup', '', '  ', 'ai'])).toEqual([
+        'startup',
+        'ai',
+      ])
+      expect(normalizeTags(['', '   '])).toBeUndefined()
+      expect(normalizeTags(undefined)).toBeUndefined()
+    })
+
+    it('normalizes tags on create and omits empty tags', async () => {
+      const tagged = await createEntry(
+        { ...baseInput, tags: [' Startup ', 'cyber', 'STARTUP', ''] },
+        filePath,
+      )
+      expect(tagged.tags).toEqual(['startup', 'cyber'])
+
+      const untagged = await createEntry({ ...baseInput, tags: ['  '] }, filePath)
+      expect(untagged.tags).toBeUndefined()
+    })
+
+    it('preserves existing tags on partial update and clears them when passed empty', async () => {
+      const entry = await createEntry({ ...baseInput, tags: ['startup'] }, filePath)
+
+      const kept = await updateEntry(entry.id, { notes: 'updated' }, filePath)
+      expect(kept?.tags).toEqual(['startup'])
+
+      const changed = await updateEntry(entry.id, { tags: [' AI ', 'Startup'] }, filePath)
+      expect(changed?.tags).toEqual(['ai', 'startup'])
+
+      const cleared = await updateEntry(entry.id, { tags: [] }, filePath)
+      expect(cleared?.tags).toBeUndefined()
+    })
+
+    it('filterByTags returns all when no tags selected and matches any selected tag', () => {
+      const entries = [
+        seedEntry({ id: '1', tags: ['startup', 'ai'] }),
+        seedEntry({ id: '2', tags: ['cyber'] }),
+        seedEntry({ id: '3' }),
+      ]
+      expect(filterByTags(entries, []).map((e) => e.id)).toEqual(['1', '2', '3'])
+      expect(filterByTags(entries, ['startup']).map((e) => e.id)).toEqual(['1'])
+      expect(filterByTags(entries, ['STARTUP', 'cyber']).map((e) => e.id)).toEqual(['1', '2'])
+      expect(filterByTags(entries, ['fintech'])).toEqual([])
     })
   })
 })
