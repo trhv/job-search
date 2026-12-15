@@ -15,7 +15,7 @@ Legend: `[x]` done · `[ ]` not started · `[~]` partial
 6. [x] Company Watchlist
 7. [x] Cross-cutting (Dashboard)
 
-Added outside the original plan: Links, Tips, Themes, Markdown File Viewer.
+Added outside the original plan: Links, Tips, Themes, Markdown File Viewer, CV PDF Viewer.
 
 Rationale: Tracker is the foundation — other features attach data to
 tracker entries. Doc Generation needs job description context, which lives
@@ -112,6 +112,12 @@ manually. Cross-cutting features pull data from all others.
   - Rich reader pane: zero-dependency React Markdown renderer supporting GFM tables, task lists, code blocks with language badge and copy button, blockquotes, headings, and links in both light and dark themes
   - Raw / Preview view mode toggle and one-click copy of raw content
 
+## CV PDF Viewer — `lib/cv/`
+
+- [x] Dedicated in-app CV PDF viewer (`/cv`)
+  - Reads `.pdf` files directly from `data/cv/` (including nested subfolders) with path-traversal guards and `no-store` caching so newly added PDFs show up immediately
+  - Two-panel layout: left sidebar listing PDFs with live search, file sizes, and a Refresh button; right pane rendering the selected PDF inline via the browser's native PDF viewer with Open in Tab and Download actions
+
 ## Ideas / backlog
 
 <!-- Add new feature ideas here before they get a spec. -->
@@ -135,12 +141,3 @@ manually. Cross-cutting features pull data from all others.
 
 - **Behavioral QA: change view when selecting a question**:
   - Replace/redesign the current view shown when selecting a behavioral question (currently a `BehavioralViewDialog` modal) with an improved reading/detail view for long answers.
-
-- **Sticky navigation bar**:
-  - Keep the top navbar (`components/app-nav.tsx`) always visible while scrolling down across pages (sticky/fixed header with appropriate z-index and background).
-
-- **Reorder navigation tabs (move Links after Tips)**:
-  - Reorder `NAV_TABS` in `lib/nav-tabs.ts` so the `Links` tab appears after `Tips`.
-
-- **CV PDF viewer**:
-  - Add an option to upload/load and view your CV (PDF) directly on the site.
