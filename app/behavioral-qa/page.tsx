@@ -1,17 +1,30 @@
 'use client'
 
 import { Plus } from 'lucide-react'
-import { useEffect, useState } from 'react'
+import { useEffect, useMemo, useState } from 'react'
+import { TagFilterBar } from '@/components/tag-filter-bar'
 import { Button } from '@/components/ui/button'
 import { BehavioralFormDialog } from '@/components/behavioral-qa/behavioral-form-dialog'
 import { BehavioralEntryList } from '@/components/behavioral-qa/behavioral-entry-list'
 import type { BehavioralEntry, BehavioralEntryInput } from '@/lib/behavioral-qa/types'
+import { collectTags, filterByTags, toggleTag } from '@/lib/tags'
 
 export default function BehavioralQAPage() {
   const [entries, setEntries] = useState<BehavioralEntry[]>([])
   const [loading, setLoading] = useState(true)
   const [dialogOpen, setDialogOpen] = useState(false)
   const [editingEntry, setEditingEntry] = useState<BehavioralEntry | null>(null)
+  const [selectedTags, setSelectedTags] = useState<string[]>([])
+
+  const allTags = useMemo(() => collectTags(entries), [entries])
+  const visibleEntries = useMemo(
+    () => filterByTags(entries, selectedTags),
+    [entries, selectedTags],
+  )
+
+  function handleToggleTag(tag: string) {
+    setSelectedTags((prev) => toggleTag(prev, tag))
+  }
 
   async function refresh() {
     const res = await fetch('/api/behavioral-qa')
@@ -70,10 +83,23 @@ export default function BehavioralQAPage() {
         </Button>
       </div>
 
+      <TagFilterBar
+        tags={allTags}
+        selectedTags={selectedTags}
+        onToggleTag={handleToggleTag}
+        onClear={() => setSelectedTags([])}
+      />
+
       {loading ? (
         <p className="text-sm text-muted-foreground">Loading…</p>
       ) : (
-        <BehavioralEntryList entries={entries} onEdit={openEditDialog} onDelete={handleDelete} />
+        <BehavioralEntryList
+          entries={visibleEntries}
+          selectedTags={selectedTags}
+          onTagClick={handleToggleTag}
+          onEdit={openEditDialog}
+          onDelete={handleDelete}
+        />
       )}
 
       <BehavioralFormDialog

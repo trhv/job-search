@@ -1,25 +1,35 @@
 'use client'
 
 import { Eye, Pencil, Trash2 } from 'lucide-react'
-import { useState } from 'react'
+import Link from 'next/link'
 import { Badge } from '@/components/ui/badge'
 import { Button } from '@/components/ui/button'
 import type { BehavioralEntry } from '@/lib/behavioral-qa/types'
-import { BehavioralViewDialog } from './behavioral-view-dialog'
+import { isTagSelected } from '@/lib/tags'
 
 const ANSWER_CLAMP_THRESHOLD = 240
 
 type Props = {
   entries: BehavioralEntry[]
+  selectedTags?: string[]
+  onTagClick?: (tag: string) => void
   onEdit: (entry: BehavioralEntry) => void
   onDelete: (entry: BehavioralEntry) => void
 }
 
-export function BehavioralEntryList({ entries, onEdit, onDelete }: Props) {
-  const [viewingEntry, setViewingEntry] = useState<BehavioralEntry | null>(null)
-
+export function BehavioralEntryList({
+  entries,
+  selectedTags = [],
+  onTagClick,
+  onEdit,
+  onDelete,
+}: Props) {
   if (entries.length === 0) {
-    return <p className="text-sm text-muted-foreground">No questions yet.</p>
+    return (
+      <p className="text-sm text-muted-foreground">
+        {selectedTags.length > 0 ? 'No questions match these tags.' : 'No questions yet.'}
+      </p>
+    )
   }
 
   return (
@@ -29,15 +39,12 @@ export function BehavioralEntryList({ entries, onEdit, onDelete }: Props) {
           key={entry.id}
           number={index + 1}
           entry={entry}
-          onView={setViewingEntry}
+          selectedTags={selectedTags}
+          onTagClick={onTagClick}
           onEdit={onEdit}
           onDelete={onDelete}
         />
       ))}
-      <BehavioralViewDialog
-        entry={viewingEntry}
-        onOpenChange={(open) => !open && setViewingEntry(null)}
-      />
     </div>
   )
 }
@@ -45,13 +52,15 @@ export function BehavioralEntryList({ entries, onEdit, onDelete }: Props) {
 function BehavioralEntryRow({
   number,
   entry,
-  onView,
+  selectedTags,
+  onTagClick,
   onEdit,
   onDelete,
 }: {
   number: number
   entry: BehavioralEntry
-  onView: (entry: BehavioralEntry) => void
+  selectedTags: string[]
+  onTagClick?: (tag: string) => void
   onEdit: (entry: BehavioralEntry) => void
   onDelete: (entry: BehavioralEntry) => void
 }) {
@@ -62,10 +71,21 @@ function BehavioralEntryRow({
       <div className="flex items-start justify-between gap-4">
         <p className="font-medium">
           <span className="mr-2 text-muted-foreground tabular-nums">{number}.</span>
-          {entry.question}
+          <Link
+            href={`/behavioral-qa/${entry.id}`}
+            className="transition-colors hover:text-primary hover:underline"
+          >
+            {entry.question}
+          </Link>
         </p>
         <div className="flex shrink-0 gap-1">
-          <Button variant="ghost" size="icon-sm" onClick={() => onView(entry)} aria-label="View">
+          <Button
+            variant="ghost"
+            size="icon-sm"
+            aria-label="View"
+            nativeButton={false}
+            render={<Link href={`/behavioral-qa/${entry.id}`} />}
+          >
             <Eye className="size-4" />
           </Button>
           <Button variant="ghost" size="icon-sm" onClick={() => onEdit(entry)} aria-label="Edit">
@@ -81,29 +101,43 @@ function BehavioralEntryRow({
           </Button>
         </div>
       </div>
-      <p
-        className={`whitespace-pre-wrap text-sm text-muted-foreground ${
-          isLong ? 'line-clamp-4' : ''
-        }`}
-      >
-        {entry.answer}
-      </p>
+      {entry.answer && (
+        <p
+          className={`whitespace-pre-wrap text-sm text-muted-foreground ${
+            isLong ? 'line-clamp-4' : ''
+          }`}
+        >
+          {entry.answer}
+        </p>
+      )}
       {isLong && (
-        <button
-          type="button"
-          onClick={() => onView(entry)}
+        <Link
+          href={`/behavioral-qa/${entry.id}`}
           className="self-start text-xs font-medium text-primary hover:underline"
         >
           View full answer
-        </button>
+        </Link>
       )}
       {entry.tags.length > 0 && (
         <div className="flex flex-wrap gap-1.5">
-          {entry.tags.map((tag) => (
-            <Badge key={tag} variant="outline">
-              {tag}
-            </Badge>
-          ))}
+          {entry.tags.map((tag) => {
+            const active = isTagSelected(selectedTags, tag)
+            return onTagClick ? (
+              <button
+                key={tag}
+                type="button"
+                aria-pressed={active}
+                onClick={() => onTagClick(tag)}
+                className="cursor-pointer"
+              >
+                <Badge variant={active ? 'default' : 'outline'}>{tag}</Badge>
+              </button>
+            ) : (
+              <Badge key={tag} variant="outline">
+                {tag}
+              </Badge>
+            )
+          })}
         </div>
       )}
     </div>

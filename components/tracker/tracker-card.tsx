@@ -1,19 +1,20 @@
 'use client'
 
 import { useDraggable } from '@dnd-kit/core'
-import { ExternalLink, MessageSquareText, Pencil, Trash2 } from 'lucide-react'
+import { ExternalLink, History, MessageSquareText, Pencil, Trash2 } from 'lucide-react'
 import Link from 'next/link'
-import { Button, buttonVariants } from '@/components/ui/button'
+import { Button } from '@/components/ui/button'
 import { Badge } from '@/components/ui/badge'
 import type { TrackerEntry } from '@/lib/tracker/types'
 
 type Props = {
   entry: TrackerEntry
+  conversationCount?: number
   onEdit: (entry: TrackerEntry) => void
   onDelete: (entry: TrackerEntry) => void
 }
 
-export function TrackerCard({ entry, onEdit, onDelete }: Props) {
+export function TrackerCard({ entry, conversationCount = 0, onEdit, onDelete }: Props) {
   const { attributes, listeners, setNodeRef, transform, isDragging } = useDraggable({
     id: entry.id,
   })
@@ -55,33 +56,47 @@ export function TrackerCard({ entry, onEdit, onDelete }: Props) {
         </a>
       )}
 
-      <div className="mt-2 flex justify-end gap-1 opacity-0 transition-opacity group-hover:opacity-100 focus-within:opacity-100">
-        <Link
-          href={`/interview-prep/${entry.id}`}
-          aria-label="Interview prep"
-          onPointerDown={(e) => e.stopPropagation()}
-          className={buttonVariants({ variant: 'ghost', size: 'icon-sm' })}
-        >
-          <MessageSquareText className="size-3.5" />
-        </Link>
-        <Button
-          variant="ghost"
-          size="icon-sm"
-          onPointerDown={(e) => e.stopPropagation()}
-          onClick={() => onEdit(entry)}
-          aria-label="Edit"
-        >
-          <Pencil className="size-3.5" />
-        </Button>
-        <Button
-          variant="ghost"
-          size="icon-sm"
-          onPointerDown={(e) => e.stopPropagation()}
-          onClick={() => onDelete(entry)}
-          aria-label="Delete"
-        >
-          <Trash2 className="size-3.5" />
-        </Button>
+      <div className="mt-2.5 flex items-center justify-between gap-2">
+        <div className="flex items-center gap-2.5">
+          <Link
+            href={`/interview-prep/${entry.id}`}
+            aria-label="Interview prep"
+            onPointerDown={(e) => e.stopPropagation()}
+            className="inline-flex items-center gap-1 whitespace-nowrap text-xs font-medium text-muted-foreground transition-colors hover:text-foreground"
+          >
+            <MessageSquareText className="size-3.5 shrink-0" />
+            Prep
+          </Link>
+          <Link
+            href={`/tracker/${entry.id}`}
+            aria-label="Stage conversation history"
+            onPointerDown={(e) => e.stopPropagation()}
+            className="inline-flex items-center gap-1 whitespace-nowrap text-xs font-medium text-muted-foreground transition-colors hover:text-foreground"
+          >
+            <History className="size-3.5 shrink-0" />
+            {conversationCount > 0 ? `History (${conversationCount})` : 'History'}
+          </Link>
+        </div>
+        <div className="flex items-center gap-1 opacity-0 transition-opacity group-hover:opacity-100 focus-within:opacity-100">
+          <Button
+            variant="ghost"
+            size="icon-sm"
+            onPointerDown={(e) => e.stopPropagation()}
+            onClick={() => onEdit(entry)}
+            aria-label="Edit"
+          >
+            <Pencil className="size-3.5" />
+          </Button>
+          <Button
+            variant="ghost"
+            size="icon-sm"
+            onPointerDown={(e) => e.stopPropagation()}
+            onClick={() => onDelete(entry)}
+            aria-label="Delete"
+          >
+            <Trash2 className="size-3.5" />
+          </Button>
+        </div>
       </div>
     </div>
   )

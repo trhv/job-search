@@ -35,7 +35,7 @@ manually. Cross-cutting features pull data from all others.
 - [ ] Funnel analytics: conversion rate/stage, time-in-stage, response rate by channel
 - [ ] Email import: auto-create entry from "thank you for applying" emails
 - [ ] Resume attachment: attach/upload tailored resume version per application to track what was sent to whom
-- [ ] Stage conversation history: save and view transcripts/notes per stage to preserve context throughout the pipeline
+- [x] Stage conversation history: save and view transcripts/notes per stage to preserve context throughout the pipeline — dedicated `/tracker/[id]` page with pipeline stage history strip, chronological stage conversations & transcripts (`data/tracker-conversations.json`), stage filter chips, full-text search, oldest/newest sort, Markdown + auto-RTL rendering with Raw/Preview toggle, collapsible long transcripts, copy/edit/delete, conversation count badges on tracker cards, and cross-links with Interview Prep
 
 ## 2. Interview Prep — `lib/interview-prep/`, `lib/company-research/`
 
@@ -43,14 +43,14 @@ manually. Cross-cutting features pull data from all others.
 - [x] Post-interview retro
 - [~] Company research snapshot — free-text notes only (no structured funding/news/culture fields)
 - [ ] Link QA entries to specific rounds
-- [ ] Pre-interview / phone-call company prep skill: agent skill that prepares a tailored company brief before an interview or phone call
+- [x] Pre-interview / phone-call company prep skill: repo-local agent skill (`.agents/skills/company-prep/SKILL.md`, linked at `.claude/skills/company-prep`) that researches a company, generates a 6-section senior-engineer Markdown brief (Snapshot, Recruiter + HM Ready-to-Say answers, Technical challenges, Recent hooks, Questions to ask, Watch-outs), and saves it into `data/company-research.json` while preserving manual notes under `## My Notes`; `CompanyResearchCard` renders Markdown preview with Copy/Edit toggle, and tracker cards surface an always-visible `Prep` link
 
 ## 3. QA Bank — `lib/behavioral-qa/`, `lib/technical-qa/`
 
 - [x] Behavioral + technical questions, tagged
 - [x] Technical entries: diagram image upload, detail page
-- [ ] Behavioral entries: change view when selecting a question (currently opens a modal dialog)
-- [ ] Filter by tags in Behavioral QA and Technical QA tabs
+- [x] Behavioral entries: dedicated detail page (`/behavioral-qa/[id]`) replacing the modal dialog — Markdown rendering with auto-RTL direction for Hebrew answers, Copy/Edit/Delete actions, Previous/Next question navigation, and clickable question titles in the list
+- [x] Filter by tags in Behavioral QA and Technical QA tabs — tag filter chip bar above the question list populated from tags in use, multi-select OR toggle, clickable tag badges on entries, and Clear action
 - [ ] Confidence/difficulty rating per question, surface weak ones
 
 ## 4. Doc Generation
@@ -88,7 +88,7 @@ manually. Cross-cutting features pull data from all others.
 
 - [x] Saved URLs with OpenGraph preview (title, description, image), refetch
 - [x] Custom title editing
-- [ ] Tags + filter by tag
+- [x] Tags + filter by tag
   - `LinkEntry.tags?: string[]` (optional, no migration); normalized on save: trim, lowercase, dedupe, drop empty
   - `POST /api/links` accepts `tags`; `PATCH /api/links/[id]` accepts `title` and/or `tags` (at least one; `tags` must be a string array, else 400)
   - Create form: "Tags (comma-separated)" input; cards show tag chips (click to filter) and an inline tag-edit button
@@ -122,22 +122,7 @@ manually. Cross-cutting features pull data from all others.
 
 <!-- Add new feature ideas here before they get a spec. -->
 
-- **Stage conversation history & transcripts per application**:
-  - Ability to paste, save, and view transcripts and conversation notes per application stage (e.g., recruiter screen, technical interviews, offer negotiation).
-  - Keeps a chronological history of conversations associated with each stage for reference throughout the hiring process.
-
 - **Resume attachment & version tracking per application**:
   - Attach/upload the specific resume file (PDF, DOCX) directly to a tracker application entry.
   - Support adjusting/tailoring resumes per application while maintaining a historical record of exactly what was sent to which company.
   - Ability to view, download, or reference the attached resume directly from the tracker card or entry dialog.
-
-- **Pre-interview / phone-call company prep skill**:
-  - Create an agent skill that prepares a focused brief about a company ahead of an interview or phone screen.
-  - Pull together company overview, product/domain, tech stack, recent news, role alignment, and tailored questions to ask, reusing any existing notes from the tracker, watchlist, and company research data.
-
-- **Tag filtering in Behavioral & Technical QA tabs**:
-  - Add a tag filter bar above the question list in both Behavioral QA and Technical QA tabs, populated from tags currently in use.
-  - Support toggling one or more tags (plus clicking tag badges on entries and a "Clear" action) to narrow the displayed questions.
-
-- **Behavioral QA: change view when selecting a question**:
-  - Replace/redesign the current view shown when selecting a behavioral question (currently a `BehavioralViewDialog` modal) with an improved reading/detail view for long answers.

@@ -199,4 +199,82 @@ describe('links service', () => {
     expect(result).toBeNull()
     expect(await listEntries(filePath)).toEqual([])
   })
+
+  describe('tags', () => {
+    it('normalizes tags on create and omits empty tags', async () => {
+      vi.mocked(fetchMetadata).mockResolvedValue({ title: 'Example' })
+
+      const tagged = await createEntry(
+        { url: 'https://example.com', tags: [' React ', 'DOCS', 'react', '', '  '] },
+        filePath,
+      )
+      expect(tagged.tags).toEqual(['react', 'docs'])
+
+      const untagged = await createEntry(
+        { url: 'https://other.example', tags: ['', '   '] },
+        filePath,
+      )
+      expect(untagged.tags).toBeUndefined()
+    })
+
+    it('keeps existing title and titleIsCustom on a tags-only update', async () => {
+      vi.mocked(fetchMetadata).mockResolvedValue({ title: 'Scraped Title' })
+      const scraped = await createEntry({ url: 'https://example.com' }, filePath)
+
+      const updatedScraped = await updateEntry(
+        scraped.id,
+        { tags: [' System-Design ', 'prep', 'system-design', ''] },
+        filePath,
+      )
+      expect(updatedScraped?.title).toBe('Scraped Title')
+      expect(updatedScraped?.titleIsCustom).toBeUndefined()
+      expect(updatedScraped?.tags).toEqual(['system-design', 'prep'])
+
+      const custom = await createEntry(
+        { url: 'https://custom.example', title: 'My Custom Title', tags: ['old'] },
+        filePath,
+      )
+      const updatedCustom = await updateEntry(custom.id, { tags: ['New Tag'] }, filePath)
+      expect(updatedCustom?.title).toBe('My Custom Title')
+      expect(updatedCustom?.titleIsCustom).toBe(true)
+      expect(updatedCustom?.tags).toEqual(['new tag'])
+    })
+
+    it('keeps existing tags on a title-only update and clears tags when passed empty array', async () => {
+      vi.mocked(fetchMetadata).mockResolvedValue({ title: 'Scraped' })
+      const entry = await createEntry(
+        { url: 'https://example.com', tags: ['react', 'docs'] },
+        filePath,
+      )
+
+      const renamed = await updateEntry(entry.id, { title: 'Renamed' }, filePath)
+      expect(renamed?.title).toBe('Renamed')
+      expect(renamed?.titleIsCustom).toBe(true)
+      expect(renamed?.tags).toEqual(['react', 'docs'])
+
+      const cleared = await updateEntry(entry.id, { tags: [] }, filePath)
+      expect(cleared?.title).toBe('Renamed')
+      expect(cleared?.titleIsCustom).toBe(true)
+      expect(cleared?.tags).toBeUndefined()
+    })
+
+    it('updates both title and tags together and preserves tags on refetch', async () => {
+      vi.mocked(fetchMetadata).mockResolvedValueOnce({ title: 'Scraped' })
+      const entry = await createEntry({ url: 'https://example.com' }, filePath)
+
+      const updated = await updateEntry(
+        entry.id,
+        { title: '  Custom  ', tags: [' Prep ', 'PREP'] },
+        filePath,
+      )
+      expect(updated?.title).toBe('Custom')
+      expect(updated?.titleIsCustom).toBe(true)
+      expect(updated?.tags).toEqual(['prep'])
+
+      vi.mocked(fetchMetadata).mockResolvedValueOnce({ title: 'New Scraped', description: 'Desc' })
+      const refetched = await refetchEntry(entry.id, filePath)
+      expect(refetched?.tags).toEqual(['prep'])
+      expect(refetched?.description).toBe('Desc')
+    })
+  })
 })

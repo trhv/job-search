@@ -1,10 +1,13 @@
 'use client'
 
-import { useEffect, useState } from 'react'
+import { useEffect, useMemo, useState } from 'react'
 import { LayoutGrid, List } from 'lucide-react'
+import { TagFilterBar } from '@/components/tag-filter-bar'
 import { Button } from '@/components/ui/button'
 import { LinkCards, type LinksView } from '@/components/links/link-cards'
 import { LinkForm } from '@/components/links/link-form'
+import { filterByTags } from '@/lib/links/tags'
+import { collectTags, toggleTag } from '@/lib/tags'
 import { cn } from '@/lib/utils'
 import type { LinkEntry, LinkEntryInput } from '@/lib/links/types'
 
@@ -12,6 +15,17 @@ export default function LinksPage() {
   const [entries, setEntries] = useState<LinkEntry[]>([])
   const [loading, setLoading] = useState(true)
   const [view, setView] = useState<LinksView>('tiles')
+  const [selectedTags, setSelectedTags] = useState<string[]>([])
+
+  const allTags = useMemo(() => collectTags(entries), [entries])
+  const visibleEntries = useMemo(
+    () => filterByTags(entries, selectedTags),
+    [entries, selectedTags],
+  )
+
+  function handleToggleTag(tag: string) {
+    setSelectedTags((prev) => toggleTag(prev, tag))
+  }
 
   async function refresh() {
     const res = await fetch('/api/links')
@@ -19,7 +33,18 @@ export default function LinksPage() {
   }
 
   useEffect(() => {
-    refresh().finally(() => setLoading(false))
+    let active = true
+    fetch('/api/links')
+      .then((res) => res.json())
+      .then((data: LinkEntry[]) => {
+        if (active) setEntries(data)
+      })
+      .finally(() => {
+        if (active) setLoading(false)
+      })
+    return () => {
+      active = false
+    }
   }, [])
 
   async function handleSubmit(input: LinkEntryInput) {
@@ -47,6 +72,15 @@ export default function LinksPage() {
       method: 'PATCH',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({ title }),
+    })
+    await refresh()
+  }
+
+  async function handleUpdateTags(entry: LinkEntry, tags: string[]) {
+    await fetch(`/api/links/${entry.id}`, {
+      method: 'PATCH',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ tags }),
     })
     await refresh()
   }
@@ -84,15 +118,25 @@ export default function LinksPage() {
 
       <LinkForm onSubmit={handleSubmit} />
 
+      <TagFilterBar
+        tags={allTags}
+        selectedTags={selectedTags}
+        onToggleTag={handleToggleTag}
+        onClear={() => setSelectedTags([])}
+      />
+
       {loading ? (
         <p className="text-sm text-muted-foreground">Loading…</p>
       ) : (
         <LinkCards
-          entries={entries}
+          entries={visibleEntries}
           view={view}
+          selectedTags={selectedTags}
+          onTagClick={handleToggleTag}
           onRetry={handleRetry}
           onDelete={handleDelete}
           onUpdateTitle={handleUpdateTitle}
+          onUpdateTags={handleUpdateTags}
         />
       )}
     </main>

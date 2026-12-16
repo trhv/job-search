@@ -1,8 +1,17 @@
 import { NextResponse } from 'next/server'
-import { deleteEntry, updateEntry } from '@/lib/behavioral-qa/service'
+import { deleteEntry, getEntry, updateEntry } from '@/lib/behavioral-qa/service'
 import type { BehavioralEntryInput } from '@/lib/behavioral-qa/types'
 
 type Params = { params: Promise<{ id: string }> }
+
+export async function GET(_request: Request, { params }: Params) {
+  const { id } = await params
+  const entry = await getEntry(id)
+  if (!entry) {
+    return NextResponse.json({ error: 'Not found' }, { status: 404 })
+  }
+  return NextResponse.json(entry)
+}
 
 export async function PUT(request: Request, { params }: Params) {
   const { id } = await params

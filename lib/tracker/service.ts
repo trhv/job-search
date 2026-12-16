@@ -10,6 +10,11 @@ export async function listEntries(filePath?: string): Promise<TrackerEntry[]> {
   return sortEntries(await readAll(filePath))
 }
 
+export async function getEntry(id: string, filePath?: string): Promise<TrackerEntry | null> {
+  const entries = await readAll(filePath)
+  return entries.find((entry) => entry.id === id) ?? null
+}
+
 export async function createEntry(
   input: TrackerEntryInput,
   filePath?: string,

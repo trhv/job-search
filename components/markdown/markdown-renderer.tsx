@@ -6,6 +6,9 @@ import { Check, Copy } from 'lucide-react'
 type MarkdownRendererProps = {
   content: string
   className?: string
+  dir?: 'ltr' | 'rtl' | 'auto'
+  preserveLineBreaks?: boolean
+  proseSize?: 'sm' | 'base'
 }
 
 function CodeBlock({ code, language }: { code: string; language: string }) {
@@ -162,7 +165,17 @@ function renderInline(text: string): React.ReactNode[] {
   return nodes
 }
 
-export function MarkdownRenderer({ content, className = '' }: MarkdownRendererProps) {
+export function MarkdownRenderer({
+  content,
+  className = '',
+  dir,
+  preserveLineBreaks = false,
+  proseSize = 'sm',
+}: MarkdownRendererProps) {
+  const bodyTextClass =
+    proseSize === 'base'
+      ? 'text-[15px] text-foreground leading-7'
+      : 'text-sm text-foreground leading-relaxed'
   const lines = content.split('\n')
   const elements: React.ReactNode[] = []
   let keyIndex = 0
@@ -256,10 +269,10 @@ export function MarkdownRenderer({ content, className = '' }: MarkdownRendererPr
       elements.push(
         <blockquote
           key={keyIndex++}
-          className="border-l-4 border-primary/50 pl-4 py-1 my-3 italic text-muted-foreground bg-muted/20 rounded-r"
+          className="border-s-4 border-primary/50 ps-4 py-1 my-3 italic text-muted-foreground bg-muted/20 rounded-e"
         >
           {quoteLines.map((ql, qIdx) => (
-            <p key={qIdx} className="my-1 text-sm leading-relaxed">
+            <p key={qIdx} className={`my-1 ${proseSize === 'base' ? 'text-[15px] leading-7' : 'text-sm leading-relaxed'}`}>
               {renderInline(ql)}
             </p>
           ))}
@@ -281,8 +294,8 @@ export function MarkdownRenderer({ content, className = '' }: MarkdownRendererPr
       const alignRow = parseRow(lines[i + 1])
       const alignments = alignRow.map((a) => {
         if (a.startsWith(':') && a.endsWith(':')) return 'text-center'
-        if (a.endsWith(':')) return 'text-right'
-        return 'text-left'
+        if (a.endsWith(':')) return 'text-end'
+        return 'text-start'
       })
 
       i += 2
@@ -294,13 +307,13 @@ export function MarkdownRenderer({ content, className = '' }: MarkdownRendererPr
 
       elements.push(
         <div key={keyIndex++} className="my-4 overflow-x-auto rounded-lg border border-border">
-          <table className="w-full text-left text-sm border-collapse">
+          <table className="w-full text-start text-sm border-collapse">
             <thead className="bg-muted/60 border-b border-border">
               <tr>
                 {headerCells.map((cell, cIdx) => (
                   <th
                     key={cIdx}
-                    className={`px-4 py-2.5 font-semibold text-foreground ${alignments[cIdx] || 'text-left'}`}
+                    className={`px-4 py-2.5 font-semibold text-foreground ${alignments[cIdx] || 'text-start'}`}
                   >
                     {renderInline(cell)}
                   </th>
@@ -313,7 +326,7 @@ export function MarkdownRenderer({ content, className = '' }: MarkdownRendererPr
                   {row.map((cell, cIdx) => (
                     <td
                       key={cIdx}
-                      className={`px-4 py-2 text-foreground/90 ${alignments[cIdx] || 'text-left'}`}
+                      className={`px-4 py-2 text-foreground/90 ${alignments[cIdx] || 'text-start'}`}
                     >
                       {renderInline(cell)}
                     </td>
@@ -341,14 +354,14 @@ export function MarkdownRenderer({ content, className = '' }: MarkdownRendererPr
         i++
       }
       elements.push(
-        <ul key={keyIndex++} className="my-2.5 space-y-1.5 list-none pl-1">
+        <ul key={keyIndex++} className="my-2.5 space-y-1.5 list-none ps-1">
           {taskItems.map((item, tIdx) => (
-            <li key={tIdx} className="flex items-start gap-2 text-sm text-foreground">
+            <li key={tIdx} className={`flex items-start gap-2 ${bodyTextClass}`}>
               <input
                 type="checkbox"
                 checked={item.checked}
                 readOnly
-                className="mt-1 h-3.5 w-3.5 rounded border-border accent-primary cursor-default"
+                className="mt-1.5 h-3.5 w-3.5 rounded border-border accent-primary cursor-default"
               />
               <span className={item.checked ? 'line-through text-muted-foreground' : ''}>
                 {renderInline(item.text)}
@@ -370,7 +383,7 @@ export function MarkdownRenderer({ content, className = '' }: MarkdownRendererPr
         i++
       }
       elements.push(
-        <ul key={keyIndex++} className="my-2.5 list-disc list-outside pl-5 space-y-1 text-sm text-foreground leading-relaxed">
+        <ul key={keyIndex++} className={`my-2.5 list-disc list-outside ps-5 space-y-1.5 ${bodyTextClass}`}>
           {listItems.map((item, lIdx) => (
             <li key={lIdx}>{renderInline(item)}</li>
           ))}
@@ -380,7 +393,9 @@ export function MarkdownRenderer({ content, className = '' }: MarkdownRendererPr
     }
 
     // Ordered List (1. 2. etc)
-    if (/^\s*\d+\.\s+(.*)$/.test(line)) {
+    const orderedStartMatch = line.match(/^\s*(\d+)\.\s+(.*)$/)
+    if (orderedStartMatch) {
+      const startNumber = Number.parseInt(orderedStartMatch[1], 10)
       const listItems: string[] = []
       while (i < lines.length) {
         const match = lines[i].match(/^\s*\d+\.\s+(.*)$/)
@@ -389,7 +404,11 @@ export function MarkdownRenderer({ content, className = '' }: MarkdownRendererPr
         i++
       }
       elements.push(
-        <ol key={keyIndex++} className="my-2.5 list-decimal list-outside pl-5 space-y-1 text-sm text-foreground leading-relaxed">
+        <ol
+          key={keyIndex++}
+          start={startNumber !== 1 ? startNumber : undefined}
+          className={`my-2.5 list-decimal list-outside ps-5 space-y-1.5 ${bodyTextClass}`}
+        >
           {listItems.map((item, lIdx) => (
             <li key={lIdx}>{renderInline(item)}</li>
           ))}
@@ -416,16 +435,28 @@ export function MarkdownRenderer({ content, className = '' }: MarkdownRendererPr
     }
 
     if (paragraphLines.length > 0) {
-      elements.push(
-        <p key={keyIndex++} className="my-2 text-sm text-foreground leading-relaxed">
-          {renderInline(paragraphLines.join(' '))}
-        </p>,
-      )
+      if (preserveLineBreaks && paragraphLines.length > 1) {
+        elements.push(
+          <div key={keyIndex++} className="my-3 space-y-2 first:mt-0 last:mb-0">
+            {paragraphLines.map((pLine, pIdx) => (
+              <p key={pIdx} className={bodyTextClass}>
+                {renderInline(pLine)}
+              </p>
+            ))}
+          </div>,
+        )
+      } else {
+        elements.push(
+          <p key={keyIndex++} className={`my-3 first:mt-0 last:mb-0 ${bodyTextClass}`}>
+            {renderInline(paragraphLines.join(' '))}
+          </p>,
+        )
+      }
     }
   }
 
   return (
-    <div className={`prose-container text-foreground max-w-none ${className}`}>
+    <div dir={dir} className={`prose-container text-foreground max-w-none ${className}`}>
       {elements}
     </div>
   )

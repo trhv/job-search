@@ -6,6 +6,7 @@ export type LinkEntry = {
   description?: string
   imageUrl?: string
   fetchFailed?: boolean
+  tags?: string[]
   createdAt: string
   updatedAt: string
 }
@@ -13,4 +14,10 @@ export type LinkEntry = {
 export type LinkEntryInput = {
   url: string
   title?: string
+  tags?: string[]
+}
+
+export type LinkEntryUpdate = {
+  title?: string
+  tags?: string[]
 }

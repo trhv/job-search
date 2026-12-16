@@ -7,11 +7,13 @@ import { TrackerCard } from './tracker-card'
 function StageColumn({
   stage,
   entries,
+  conversationCounts,
   onEdit,
   onDelete,
 }: {
   stage: Stage
   entries: TrackerEntry[]
+  conversationCounts: Record<string, number>
   onEdit: (entry: TrackerEntry) => void
   onDelete: (entry: TrackerEntry) => void
 }) {
@@ -28,7 +30,13 @@ function StageColumn({
       </div>
       <div className="flex flex-col gap-2">
         {entries.map((entry) => (
-          <TrackerCard key={entry.id} entry={entry} onEdit={onEdit} onDelete={onDelete} />
+          <TrackerCard
+            key={entry.id}
+            entry={entry}
+            conversationCount={conversationCounts[entry.id] ?? 0}
+            onEdit={onEdit}
+            onDelete={onDelete}
+          />
         ))}
       </div>
     </div>
@@ -37,12 +45,19 @@ function StageColumn({
 
 type Props = {
   entries: TrackerEntry[]
+  conversationCounts?: Record<string, number>
   onEdit: (entry: TrackerEntry) => void
   onDelete: (entry: TrackerEntry) => void
   onMoveStage: (entry: TrackerEntry, stage: Stage) => void
 }
 
-export function TrackerBoard({ entries, onEdit, onDelete, onMoveStage }: Props) {
+export function TrackerBoard({
+  entries,
+  conversationCounts = {},
+  onEdit,
+  onDelete,
+  onMoveStage,
+}: Props) {
   function handleDragEnd(event: DragEndEvent) {
     const { active, over } = event
     if (!over) return
@@ -62,6 +77,7 @@ export function TrackerBoard({ entries, onEdit, onDelete, onMoveStage }: Props) 
             key={stage}
             stage={stage}
             entries={entries.filter((e) => e.currentStage === stage)}
+            conversationCounts={conversationCounts}
             onEdit={onEdit}
             onDelete={onDelete}
           />

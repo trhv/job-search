@@ -1,10 +1,12 @@
 'use client'
 
 import { Plus } from 'lucide-react'
-import { useEffect, useState } from 'react'
+import { useEffect, useMemo, useState } from 'react'
+import { TagFilterBar } from '@/components/tag-filter-bar'
 import { Button } from '@/components/ui/button'
 import { TechnicalFormDialog } from '@/components/technical-qa/technical-form-dialog'
 import { TechnicalEntryList } from '@/components/technical-qa/technical-entry-list'
+import { collectTags, filterByTags, toggleTag } from '@/lib/tags'
 import type { TechnicalEntry, TechnicalEntryInput } from '@/lib/technical-qa/types'
 
 export default function TechnicalQAPage() {
@@ -12,6 +14,17 @@ export default function TechnicalQAPage() {
   const [loading, setLoading] = useState(true)
   const [dialogOpen, setDialogOpen] = useState(false)
   const [editingEntry, setEditingEntry] = useState<TechnicalEntry | null>(null)
+  const [selectedTags, setSelectedTags] = useState<string[]>([])
+
+  const allTags = useMemo(() => collectTags(entries), [entries])
+  const visibleEntries = useMemo(
+    () => filterByTags(entries, selectedTags),
+    [entries, selectedTags],
+  )
+
+  function handleToggleTag(tag: string) {
+    setSelectedTags((prev) => toggleTag(prev, tag))
+  }
 
   async function refresh() {
     const res = await fetch('/api/technical-qa')
@@ -70,10 +83,23 @@ export default function TechnicalQAPage() {
         </Button>
       </div>
 
+      <TagFilterBar
+        tags={allTags}
+        selectedTags={selectedTags}
+        onToggleTag={handleToggleTag}
+        onClear={() => setSelectedTags([])}
+      />
+
       {loading ? (
         <p className="text-sm text-muted-foreground">Loading…</p>
       ) : (
-        <TechnicalEntryList entries={entries} onEdit={openEditDialog} onDelete={handleDelete} />
+        <TechnicalEntryList
+          entries={visibleEntries}
+          selectedTags={selectedTags}
+          onTagClick={handleToggleTag}
+          onEdit={openEditDialog}
+          onDelete={handleDelete}
+        />
       )}
 
       <TechnicalFormDialog

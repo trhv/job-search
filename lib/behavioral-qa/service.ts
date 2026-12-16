@@ -10,6 +10,11 @@ export async function listEntries(filePath?: string): Promise<BehavioralEntry[]>
   return sortEntries(await readAll(filePath))
 }
 
+export async function getEntry(id: string, filePath?: string): Promise<BehavioralEntry | null> {
+  const entries = await readAll(filePath)
+  return entries.find((entry) => entry.id === id) ?? null
+}
+
 export async function createEntry(input: BehavioralEntryInput, filePath?: string): Promise<BehavioralEntry> {
   const entries = await readAll(filePath)
   const now = new Date().toISOString()

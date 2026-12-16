@@ -1,7 +1,10 @@
 import { randomUUID } from 'crypto'
 import { fetchMetadata } from './metadata'
 import { readAll, writeAll } from './storage'
-import type { LinkEntry, LinkEntryInput } from './types'
+import { filterByTags, normalizeTags } from './tags'
+import type { LinkEntry, LinkEntryInput, LinkEntryUpdate } from './types'
+
+export { filterByTags, normalizeTags }
 
 export async function listEntries(filePath?: string): Promise<LinkEntry[]> {
   const entries = await readAll(filePath)
@@ -22,6 +25,7 @@ export async function createEntry(input: LinkEntryInput, filePath?: string): Pro
     description: metadata?.description,
     imageUrl: metadata?.imageUrl,
     fetchFailed: metadata === null,
+    tags: normalizeTags(input.tags),
     createdAt: now,
     updatedAt: now,
   }
@@ -67,7 +71,7 @@ export async function refetchEntry(id: string, filePath?: string): Promise<LinkE
 
 export async function updateEntry(
   id: string,
-  { title }: { title: string },
+  input: LinkEntryUpdate,
   filePath?: string,
 ): Promise<LinkEntry | null> {
   const entries = await readAll(filePath)
@@ -76,8 +80,10 @@ export async function updateEntry(
 
   const updated: LinkEntry = {
     ...entries[index],
-    title: title.trim(),
-    titleIsCustom: true,
+    ...(input.title !== undefined
+      ? { title: input.title.trim(), titleIsCustom: true }
+      : {}),
+    ...(input.tags !== undefined ? { tags: normalizeTags(input.tags) } : {}),
     updatedAt: new Date().toISOString(),
   }
   entries[index] = updated

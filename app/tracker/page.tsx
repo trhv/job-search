@@ -9,17 +9,45 @@ import type { Stage, TrackerEntry, TrackerEntryInput } from '@/lib/tracker/types
 
 export default function TrackerPage() {
   const [entries, setEntries] = useState<TrackerEntry[]>([])
+  const [conversationCounts, setConversationCounts] = useState<Record<string, number>>({})
   const [loading, setLoading] = useState(true)
   const [dialogOpen, setDialogOpen] = useState(false)
   const [editingEntry, setEditingEntry] = useState<TrackerEntry | null>(null)
 
   async function refresh() {
-    const res = await fetch('/api/tracker')
-    setEntries(await res.json())
+    const [entriesRes, countsRes] = await Promise.all([
+      fetch('/api/tracker'),
+      fetch('/api/tracker/conversations?counts=true'),
+    ])
+    setEntries(await entriesRes.json())
+    if (countsRes.ok) {
+      setConversationCounts(await countsRes.json())
+    }
   }
 
   useEffect(() => {
-    refresh().finally(() => setLoading(false))
+    let cancelled = false
+    async function load() {
+      try {
+        const [entriesRes, countsRes] = await Promise.all([
+          fetch('/api/tracker'),
+          fetch('/api/tracker/conversations?counts=true'),
+        ])
+        if (cancelled) return
+        setEntries(await entriesRes.json())
+        if (countsRes.ok) {
+          setConversationCounts(await countsRes.json())
+        }
+      } finally {
+        if (!cancelled) {
+          setLoading(false)
+        }
+      }
+    }
+    load()
+    return () => {
+      cancelled = true
+    }
   }, [])
 
   function openAddDialog() {
@@ -87,6 +115,7 @@ export default function TrackerPage() {
       ) : (
         <TrackerBoard
           entries={entries}
+          conversationCounts={conversationCounts}
           onEdit={openEditDialog}
           onDelete={handleDelete}
           onMoveStage={handleMoveStage}

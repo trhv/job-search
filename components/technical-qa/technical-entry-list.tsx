@@ -4,25 +4,45 @@ import { Eye, ImageIcon, Pencil, Trash2 } from 'lucide-react'
 import Link from 'next/link'
 import { Badge } from '@/components/ui/badge'
 import { Button } from '@/components/ui/button'
+import { isTagSelected } from '@/lib/tags'
 import type { TechnicalEntry } from '@/lib/technical-qa/types'
 
 const ANSWER_CLAMP_THRESHOLD = 240
 
 type Props = {
   entries: TechnicalEntry[]
+  selectedTags?: string[]
+  onTagClick?: (tag: string) => void
   onEdit: (entry: TechnicalEntry) => void
   onDelete: (entry: TechnicalEntry) => void
 }
 
-export function TechnicalEntryList({ entries, onEdit, onDelete }: Props) {
+export function TechnicalEntryList({
+  entries,
+  selectedTags = [],
+  onTagClick,
+  onEdit,
+  onDelete,
+}: Props) {
   if (entries.length === 0) {
-    return <p className="text-sm text-muted-foreground">No questions yet.</p>
+    return (
+      <p className="text-sm text-muted-foreground">
+        {selectedTags.length > 0 ? 'No questions match these tags.' : 'No questions yet.'}
+      </p>
+    )
   }
 
   return (
     <div className="flex flex-col gap-3">
       {entries.map((entry) => (
-        <TechnicalEntryRow key={entry.id} entry={entry} onEdit={onEdit} onDelete={onDelete} />
+        <TechnicalEntryRow
+          key={entry.id}
+          entry={entry}
+          selectedTags={selectedTags}
+          onTagClick={onTagClick}
+          onEdit={onEdit}
+          onDelete={onDelete}
+        />
       ))}
     </div>
   )
@@ -30,10 +50,14 @@ export function TechnicalEntryList({ entries, onEdit, onDelete }: Props) {
 
 function TechnicalEntryRow({
   entry,
+  selectedTags,
+  onTagClick,
   onEdit,
   onDelete,
 }: {
   entry: TechnicalEntry
+  selectedTags: string[]
+  onTagClick?: (tag: string) => void
   onEdit: (entry: TechnicalEntry) => void
   onDelete: (entry: TechnicalEntry) => void
 }) {
@@ -92,11 +116,24 @@ function TechnicalEntryRow({
       )}
       {entry.tags.length > 0 && (
         <div className="flex flex-wrap gap-1.5">
-          {entry.tags.map((tag) => (
-            <Badge key={tag} variant="outline">
-              {tag}
-            </Badge>
-          ))}
+          {entry.tags.map((tag) => {
+            const active = isTagSelected(selectedTags, tag)
+            return onTagClick ? (
+              <button
+                key={tag}
+                type="button"
+                aria-pressed={active}
+                onClick={() => onTagClick(tag)}
+                className="cursor-pointer"
+              >
+                <Badge variant={active ? 'default' : 'outline'}>{tag}</Badge>
+              </button>
+            ) : (
+              <Badge key={tag} variant="outline">
+                {tag}
+              </Badge>
+            )
+          })}
         </div>
       )}
     </div>

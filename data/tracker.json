@@ -198,7 +198,7 @@
     "workMode": "hybrid",
     "companySize": "mid",
     "techStack": [],
-    "currentStage": "Screen",
+    "currentStage": "Interview",
     "stageHistory": [
       {
         "stage": "Applied",
@@ -207,10 +207,14 @@
       {
         "stage": "Screen",
         "enteredAt": "2026-10-08T04:54:36.762Z"
+      },
+      {
+        "stage": "Interview",
+        "enteredAt": "2026-12-15T15:45:09.428Z"
       }
     ],
     "id": "f4cae8e9-31c5-4c3d-8c7a-dfcd6b0ae42d",
     "createdAt": "2026-10-08T04:53:39.618Z",
-    "updatedAt": "2026-10-08T04:54:36.762Z"
+    "updatedAt": "2026-12-15T15:45:09.428Z"
   }
 ]

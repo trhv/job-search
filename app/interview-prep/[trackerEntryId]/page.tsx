@@ -1,6 +1,6 @@
 'use client'
 
-import { ArrowLeft, Plus } from 'lucide-react'
+import { ArrowLeft, History, Plus } from 'lucide-react'
 import Link from 'next/link'
 import { use, useEffect, useState } from 'react'
 import { Button } from '@/components/ui/button'
@@ -21,6 +21,7 @@ export default function InterviewPrepPage({ params }: Props) {
   const [trackerEntry, setTrackerEntry] = useState<TrackerEntry | null>(null)
   const [research, setResearch] = useState<CompanyResearch | null>(null)
   const [rounds, setRounds] = useState<InterviewRound[]>([])
+  const [conversationCount, setConversationCount] = useState(0)
   const [loading, setLoading] = useState(true)
   const [dialogOpen, setDialogOpen] = useState(false)
   const [editingRound, setEditingRound] = useState<InterviewRound | null>(null)
@@ -38,8 +39,15 @@ export default function InterviewPrepPage({ params }: Props) {
       setTrackerEntry(entry)
 
       if (entry) {
-        const researchRes = await fetch(`/api/company-research/${encodeURIComponent(entry.companyName)}`)
+        const [researchRes, convRes] = await Promise.all([
+          fetch(`/api/company-research/${encodeURIComponent(entry.companyName)}`),
+          fetch(`/api/tracker/conversations?trackerEntryId=${encodeURIComponent(entry.id)}`),
+        ])
         setResearch(await researchRes.json())
+        if (convRes.ok) {
+          const conversations = (await convRes.json()) as unknown[]
+          setConversationCount(conversations.length)
+        }
       }
 
       await refreshRounds()
@@ -112,13 +120,22 @@ export default function InterviewPrepPage({ params }: Props) {
   }
 
   return (
-    <main className="mx-auto max-w-3xl px-6 py-10">
-      <Link
-        href="/tracker"
-        className="mb-4 inline-flex items-center gap-1 text-sm text-muted-foreground hover:text-foreground"
-      >
-        <ArrowLeft className="size-3.5" /> Back to tracker
-      </Link>
+    <main className="mx-auto max-w-4xl px-6 py-10">
+      <div className="mb-4 flex flex-wrap items-center justify-between gap-3">
+        <Link
+          href="/tracker"
+          className="inline-flex items-center gap-1 text-sm text-muted-foreground hover:text-foreground"
+        >
+          <ArrowLeft className="size-3.5" /> Back to tracker
+        </Link>
+        <Link
+          href={`/tracker/${trackerEntry.id}`}
+          className="inline-flex items-center gap-1.5 rounded-[4px] border border-(--rule) bg-card px-3 py-1.5 text-xs font-medium text-muted-foreground transition-colors hover:border-(--rule-strong) hover:text-foreground"
+        >
+          <History className="size-3.5" />
+          {conversationCount > 0 ? `Stage history (${conversationCount})` : 'Stage history'}
+        </Link>
+      </div>
 
       <h1 className="text-2xl font-semibold tracking-tight">{trackerEntry.companyName}</h1>
       <p className="mt-1 text-sm text-muted-foreground">{trackerEntry.roleTitle}</p>
@@ -127,7 +144,11 @@ export default function InterviewPrepPage({ params }: Props) {
         <h2 className="mb-2 text-xs font-bold tracking-[0.08em] text-muted-foreground uppercase">
           Company research
         </h2>
-        <CompanyResearchCard notes={research?.notes ?? ''} onSave={handleSaveResearch} />
+        <CompanyResearchCard
+          notes={research?.notes ?? ''}
+          updatedAt={research?.updatedAt}
+          onSave={handleSaveResearch}
+        />
       </section>
 
       <section className="mt-8">

@@ -2,7 +2,7 @@ import { mkdtemp, rm } from 'fs/promises'
 import { tmpdir } from 'os'
 import path from 'path'
 import { afterEach, beforeEach, describe, expect, it } from 'vitest'
-import { createEntry, deleteEntry, listEntries, updateEntry } from './service'
+import { createEntry, deleteEntry, getEntry, listEntries, updateEntry } from './service'
 import { writeAll } from './storage'
 import type { BehavioralEntry, BehavioralEntryInput } from './types'
 
@@ -56,6 +56,12 @@ describe('qa-bank service', () => {
     const entries = await listEntries(filePath)
 
     expect(entries.map((e) => e.id)).toEqual(['new', 'old'])
+  })
+
+  it('gets an entry by id and returns null when missing', async () => {
+    const entry = await createEntry(baseInput, filePath)
+    expect(await getEntry(entry.id, filePath)).toEqual(entry)
+    expect(await getEntry('missing-id', filePath)).toBeNull()
   })
 
   it('updates fields and bumps updatedAt', async () => {

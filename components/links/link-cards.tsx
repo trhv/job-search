@@ -1,9 +1,12 @@
 'use client'
 
 import { useState } from 'react'
-import { ExternalLink, Pencil, RefreshCw, Trash2 } from 'lucide-react'
+import { ExternalLink, Pencil, RefreshCw, Tag, Trash2 } from 'lucide-react'
+import { Badge } from '@/components/ui/badge'
 import { Button } from '@/components/ui/button'
 import { Input } from '@/components/ui/input'
+import { parseTagsInput } from '@/lib/links/tags'
+import { isTagSelected } from '@/lib/tags'
 import { cn } from '@/lib/utils'
 import type { LinkEntry } from '@/lib/links/types'
 
@@ -12,16 +15,31 @@ export type LinksView = 'tiles' | 'rows'
 type Props = {
   entries: LinkEntry[]
   view: LinksView
+  selectedTags?: string[]
+  onTagClick?: (tag: string) => void
   onRetry: (entry: LinkEntry) => void
   onDelete: (entry: LinkEntry) => void
   onUpdateTitle: (entry: LinkEntry, title: string) => void
+  onUpdateTags: (entry: LinkEntry, tags: string[]) => void
 }
 
-export function LinkCards({ entries, view, onRetry, onDelete, onUpdateTitle }: Props) {
+export function LinkCards({
+  entries,
+  view,
+  selectedTags = [],
+  onTagClick,
+  onRetry,
+  onDelete,
+  onUpdateTitle,
+  onUpdateTags,
+}: Props) {
   const [editingId, setEditingId] = useState<string | null>(null)
   const [editValue, setEditValue] = useState('')
+  const [editingTagsId, setEditingTagsId] = useState<string | null>(null)
+  const [editTagsValue, setEditTagsValue] = useState('')
 
   function startEditing(entry: LinkEntry) {
+    setEditingTagsId(null)
     setEditingId(entry.id)
     setEditValue(entry.title || '')
   }
@@ -32,11 +50,28 @@ export function LinkCards({ entries, view, onRetry, onDelete, onUpdateTitle }: P
     setEditingId(null)
   }
 
+  function startEditingTags(entry: LinkEntry) {
+    setEditingId(null)
+    setEditingTagsId(entry.id)
+    setEditTagsValue(entry.tags?.join(', ') ?? '')
+  }
+
+  function saveTagsEdit(entry: LinkEntry) {
+    onUpdateTags(entry, parseTagsInput(editTagsValue))
+    setEditingTagsId(null)
+  }
+
   if (entries.length === 0) {
     return (
       <div className="flex flex-col items-center gap-1 rounded-2xl border border-dashed border-border py-16 text-center">
-        <p className="text-sm font-medium text-foreground">No links yet</p>
-        <p className="text-sm text-muted-foreground">Save a useful link to see it here.</p>
+        <p className="text-sm font-medium text-foreground">
+          {selectedTags.length > 0 ? 'No links match these tags' : 'No links yet'}
+        </p>
+        <p className="text-sm text-muted-foreground">
+          {selectedTags.length > 0
+            ? 'Try clearing or changing your tag filter.'
+            : 'Save a useful link to see it here.'}
+        </p>
       </div>
     )
   }
@@ -116,6 +151,63 @@ export function LinkCards({ entries, view, onRetry, onDelete, onUpdateTitle }: P
               <p className="mt-2 text-xs text-muted-foreground">Preview unavailable.</p>
             )}
 
+            {editingTagsId === entry.id ? (
+              <div className={cn('flex items-center gap-1', view === 'tiles' ? 'mt-2.5' : 'mt-1.5')}>
+                <Input
+                  autoFocus
+                  placeholder="Tags (comma-separated)"
+                  aria-label="Tags (comma-separated)"
+                  value={editTagsValue}
+                  onChange={(e) => setEditTagsValue(e.target.value)}
+                  onKeyDown={(e) => {
+                    if (e.key === 'Enter') saveTagsEdit(entry)
+                    if (e.key === 'Escape') setEditingTagsId(null)
+                  }}
+                  className="h-7 text-xs"
+                />
+                <Button
+                  variant="ghost"
+                  size="icon-sm"
+                  onClick={() => saveTagsEdit(entry)}
+                  aria-label="Save tags"
+                >
+                  ✓
+                </Button>
+                <Button
+                  variant="ghost"
+                  size="icon-sm"
+                  onClick={() => setEditingTagsId(null)}
+                  aria-label="Cancel editing tags"
+                >
+                  ×
+                </Button>
+              </div>
+            ) : (
+              entry.tags &&
+              entry.tags.length > 0 && (
+                <div className={cn('flex flex-wrap gap-1.5', view === 'tiles' ? 'mt-2.5' : 'mt-1.5')}>
+                  {entry.tags.map((tag) => {
+                    const active = isTagSelected(selectedTags, tag)
+                    return onTagClick ? (
+                      <button
+                        key={tag}
+                        type="button"
+                        aria-pressed={active}
+                        onClick={() => onTagClick(tag)}
+                        className="cursor-pointer"
+                      >
+                        <Badge variant={active ? 'default' : 'outline'}>{tag}</Badge>
+                      </button>
+                    ) : (
+                      <Badge key={tag} variant="outline">
+                        {tag}
+                      </Badge>
+                    )
+                  })}
+                </div>
+              )
+            )}
+
             <div
               className={cn(
                 'flex justify-end gap-1 opacity-0 transition-opacity group-hover:opacity-100 focus-within:opacity-100',
@@ -132,6 +224,14 @@ export function LinkCards({ entries, view, onRetry, onDelete, onUpdateTitle }: P
                   <RefreshCw className="size-3.5" />
                 </Button>
               )}
+              <Button
+                variant="ghost"
+                size="icon-sm"
+                onClick={() => startEditingTags(entry)}
+                aria-label="Edit tags"
+              >
+                <Tag className="size-3.5" />
+              </Button>
               <Button
                 variant="ghost"
                 size="icon-sm"
