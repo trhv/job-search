@@ -75,7 +75,7 @@ manually. Cross-cutting features pull data from all others.
 - [x] Manual ordering — stored array order is the display order; new entries go to the bottom. Cards/Rows layout toggle (remembered in `localStorage`); drag-and-drop reorder in Rows view only (`@dnd-kit/sortable`), saved via `PUT /api/watchlist/order` (rejects id sets that don't match exactly). Replaced the old priority tier, which was removed
 - [x] Company logo on each card — scraped server-side from `websiteUrl` on create/update (apple-touch-icon → largest icon → og:image → `/favicon.ico`), stored as `logoUrl`; initials fallback; `POST /api/watchlist/logos` backfills entries missing one
 - [x] Tags + filter by tag — optional normalized `tags?: string[]`, editable in the add/edit dialog, clickable tag badges on cards/rows, and tag filter chip bar above the list (disables drag-and-drop reorder while filtered)
-- [ ] Promote → tracker pipeline on apply
+- [x] Promote → tracker pipeline on apply — `Promote to Tracker` / `Promote` action button on every watchlist card and row opens a pre-filled dialog (company name, careers/website URL, inferred company size from tags, combined why-interested + notes, initial stage, and an optional "Remove from watchlist after promoting" checkbox defaulting to on), posts to `POST /api/watchlist/[id]/promote`, creates the Tracker entry before removing the watchlist item, and displays a confirmation banner with direct links to the new application, Interview Prep, and Tracker board
 
 ## 7. Dashboard — `lib/dashboard/`
 

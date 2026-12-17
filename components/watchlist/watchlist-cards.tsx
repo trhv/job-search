@@ -1,7 +1,7 @@
 'use client'
 
 import { useState } from 'react'
-import { ExternalLink, Pencil, Trash2 } from 'lucide-react'
+import { ExternalLink, Pencil, Send, Trash2 } from 'lucide-react'
 import { Badge } from '@/components/ui/badge'
 import { Button } from '@/components/ui/button'
 import { cn } from '@/lib/utils'
@@ -58,11 +58,19 @@ type Props = {
   entries: WatchlistEntry[]
   selectedTags?: string[]
   onTagClick?: (tag: string) => void
+  onPromote: (entry: WatchlistEntry) => void
   onEdit: (entry: WatchlistEntry) => void
   onDelete: (entry: WatchlistEntry) => void
 }
 
-export function WatchlistCards({ entries, selectedTags = [], onTagClick, onEdit, onDelete }: Props) {
+export function WatchlistCards({
+  entries,
+  selectedTags = [],
+  onTagClick,
+  onPromote,
+  onEdit,
+  onDelete,
+}: Props) {
   if (entries.length === 0) {
     return (
       <div className="flex flex-col items-center gap-1 rounded-2xl border border-dashed border-border py-16 text-center">
@@ -83,7 +91,7 @@ export function WatchlistCards({ entries, selectedTags = [], onTagClick, onEdit,
       {entries.map((entry) => (
         <div
           key={entry.id}
-          className="nautical-card group relative rounded-[4px] border border-(--rule) bg-card px-[22px] pt-[22px] pb-5 text-foreground shadow-(--hw-shadow) transition-colors duration-150 hover:border-(--rule-strong)"
+          className="nautical-card group relative flex flex-col rounded-[4px] border border-(--rule) bg-card px-[22px] pt-[22px] pb-5 text-foreground shadow-(--hw-shadow) transition-colors duration-150 hover:border-(--rule-strong)"
         >
           <div className="mb-2.5 flex items-center justify-between gap-2.5">
             <div className="flex min-w-0 items-center gap-3">
@@ -133,13 +141,24 @@ export function WatchlistCards({ entries, selectedTags = [], onTagClick, onEdit,
             <p className="max-w-[48ch] text-[0.93rem] text-muted-foreground">{entry.notes}</p>
           )}
 
-          <div className="mt-3 flex justify-end gap-1 opacity-0 transition-opacity group-hover:opacity-100 focus-within:opacity-100">
-            <Button variant="ghost" size="icon-sm" onClick={() => onEdit(entry)} aria-label="Edit">
-              <Pencil className="size-3.5" />
+          <div className="mt-auto flex items-center justify-between gap-2 pt-3">
+            <Button
+              variant="outline"
+              size="sm"
+              onClick={() => onPromote(entry)}
+              className="h-7 gap-1.5 px-2.5 text-xs"
+            >
+              <Send className="size-3" />
+              Promote to Tracker
             </Button>
-            <Button variant="ghost" size="icon-sm" onClick={() => onDelete(entry)} aria-label="Delete">
-              <Trash2 className="size-3.5" />
-            </Button>
+            <div className="flex gap-1 opacity-0 transition-opacity group-hover:opacity-100 focus-within:opacity-100">
+              <Button variant="ghost" size="icon-sm" onClick={() => onEdit(entry)} aria-label="Edit">
+                <Pencil className="size-3.5" />
+              </Button>
+              <Button variant="ghost" size="icon-sm" onClick={() => onDelete(entry)} aria-label="Delete">
+                <Trash2 className="size-3.5" />
+              </Button>
+            </div>
           </div>
         </div>
       ))}

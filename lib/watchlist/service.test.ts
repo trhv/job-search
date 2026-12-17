@@ -2,6 +2,7 @@ import { mkdtemp, rm } from 'fs/promises'
 import { tmpdir } from 'os'
 import path from 'path'
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
+import { readAll as readAllTracker } from '@/lib/tracker/storage'
 import {
   createEntry,
   deleteEntry,
@@ -9,6 +10,7 @@ import {
   filterByTags,
   listEntries,
   normalizeTags,
+  promoteEntry,
   reorderEntries,
   updateEntry,
 } from './service'
@@ -282,6 +284,116 @@ describe('watchlist service', () => {
       expect(filterByTags(entries, ['startup']).map((e) => e.id)).toEqual(['1'])
       expect(filterByTags(entries, ['STARTUP', 'cyber']).map((e) => e.id)).toEqual(['1', '2'])
       expect(filterByTags(entries, ['fintech'])).toEqual([])
+    })
+  })
+
+  describe('promoteEntry', () => {
+    let trackerFilePath: string
+
+    beforeEach(() => {
+      trackerFilePath = path.join(dir, 'tracker.json')
+    })
+
+    it('creates a tracker entry from watchlist defaults and removes the watchlist entry by default', async () => {
+      await writeAll(
+        [
+          seedEntry({
+            id: 'w1',
+            companyName: 'Orca AI',
+            websiteUrl: 'https://orca-ai.io',
+            careersUrl: 'https://orca-ai.io/careers',
+            whyInterested: 'Maritime AI',
+            notes: 'Tel Aviv office',
+            tags: ['startup', 'ai'],
+          }),
+          seedEntry({ id: 'w2', companyName: 'BigID' }),
+        ],
+        filePath,
+      )
+
+      const result = await promoteEntry(
+        'w1',
+        { roleTitle: '  Senior Backend Engineer  ' },
+        { watchlistFilePath: filePath, trackerFilePath },
+      )
+
+      expect(result).not.toBeNull()
+      expect(result?.removedFromWatchlist).toBe(true)
+      expect(result?.trackerEntry).toMatchObject({
+        companyName: 'Orca AI',
+        roleTitle: 'Senior Backend Engineer',
+        jobPostingUrl: 'https://orca-ai.io/careers',
+        currentStage: 'Applied',
+        companySize: 'startup',
+        techStack: [],
+        notes: 'Why interested: Maritime AI\n\nTel Aviv office',
+      })
+      expect(result?.trackerEntry.stageHistory).toHaveLength(1)
+      expect(result?.trackerEntry.stageHistory[0].stage).toBe('Applied')
+
+      const remainingWatchlist = await readAll(filePath)
+      expect(remainingWatchlist.map((e) => e.id)).toEqual(['w2'])
+
+      const trackerEntries = await readAllTracker(trackerFilePath)
+      expect(trackerEntries).toHaveLength(1)
+      expect(trackerEntries[0].id).toBe(result?.trackerEntry.id)
+    })
+
+    it('keeps the watchlist entry when removeFromWatchlist is false and respects explicit overrides', async () => {
+      await writeAll(
+        [
+          seedEntry({
+            id: 'w1',
+            companyName: 'Acme',
+            careersUrl: 'https://acme.com/careers',
+            notes: 'Old note',
+            tags: ['startup'],
+          }),
+        ],
+        filePath,
+      )
+
+      const result = await promoteEntry(
+        'w1',
+        {
+          companyName: 'Acme Corp',
+          roleTitle: 'Staff Engineer',
+          jobPostingUrl: 'https://acme.com/jobs/123',
+          currentStage: 'Screen',
+          workMode: 'hybrid',
+          companySize: 'mid',
+          techStack: [' TypeScript ', '', 'Go'],
+          referralSource: 'referral',
+          notes: '',
+          removeFromWatchlist: false,
+        },
+        { watchlistFilePath: filePath, trackerFilePath },
+      )
+
+      expect(result?.removedFromWatchlist).toBe(false)
+      expect(result?.trackerEntry).toMatchObject({
+        companyName: 'Acme Corp',
+        roleTitle: 'Staff Engineer',
+        jobPostingUrl: 'https://acme.com/jobs/123',
+        currentStage: 'Screen',
+        workMode: 'hybrid',
+        companySize: 'mid',
+        techStack: ['TypeScript', 'Go'],
+        referralSource: 'referral',
+      })
+      expect(result?.trackerEntry.notes).toBeUndefined()
+      expect((await readAll(filePath)).map((e) => e.id)).toEqual(['w1'])
+    })
+
+    it('returns null and leaves tracker untouched when the watchlist entry does not exist', async () => {
+      const result = await promoteEntry(
+        'missing',
+        { roleTitle: 'Engineer' },
+        { watchlistFilePath: filePath, trackerFilePath },
+      )
+
+      expect(result).toBeNull()
+      expect(await readAllTracker(trackerFilePath)).toEqual([])
     })
   })
 })

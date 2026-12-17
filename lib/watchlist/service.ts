@@ -1,10 +1,18 @@
 import { randomUUID } from 'crypto'
+import { createEntry as createTrackerEntry } from '@/lib/tracker/service'
+import type { TrackerEntryInput } from '@/lib/tracker/types'
 import { fetchLogo } from './logo'
+import { buildTrackerDraftFromWatchlist } from './promote'
 import { readAll, writeAll } from './storage'
 import { filterByTags, normalizeTags } from './tags'
-import type { WatchlistEntry, WatchlistEntryInput } from './types'
+import type {
+  PromoteWatchlistInput,
+  PromoteWatchlistResult,
+  WatchlistEntry,
+  WatchlistEntryInput,
+} from './types'
 
-export { filterByTags, normalizeTags }
+export { buildTrackerDraftFromWatchlist, filterByTags, normalizeTags }
 
 const LOGO_FETCH_CONCURRENCY = 5
 
@@ -136,4 +144,50 @@ export async function deleteEntry(id: string, filePath?: string): Promise<boolea
   entries.splice(index, 1)
   await writeAll(entries, filePath)
   return true
+}
+
+export type PromoteEntryOptions = {
+  watchlistFilePath?: string
+  trackerFilePath?: string
+}
+
+/**
+ * Promotes a watchlisted company into an active Application Tracker entry.
+ * Creates the tracker entry first so data is never lost, then removes the
+ * watchlist entry when `removeFromWatchlist` is true (the default).
+ */
+export async function promoteEntry(
+  id: string,
+  input: PromoteWatchlistInput,
+  options: PromoteEntryOptions = {},
+): Promise<PromoteWatchlistResult | null> {
+  const entries = await readAll(options.watchlistFilePath)
+  const watchlistEntry = entries.find((entry) => entry.id === id)
+  if (!watchlistEntry) return null
+
+  const defaults = buildTrackerDraftFromWatchlist(watchlistEntry)
+  const trackerInput: TrackerEntryInput = {
+    companyName: input.companyName?.trim() || defaults.companyName,
+    roleTitle: input.roleTitle.trim(),
+    jobPostingUrl:
+      input.jobPostingUrl !== undefined
+        ? input.jobPostingUrl.trim() || undefined
+        : defaults.jobPostingUrl,
+    currentStage: input.currentStage ?? 'Applied',
+    workMode: input.workMode || undefined,
+    companySize:
+      input.companySize !== undefined ? input.companySize || undefined : defaults.companySize,
+    techStack: (input.techStack ?? []).map((tech) => tech.trim()).filter(Boolean),
+    referralSource: input.referralSource || undefined,
+    notes: input.notes !== undefined ? input.notes.trim() || undefined : defaults.notes,
+  }
+
+  const trackerEntry = await createTrackerEntry(trackerInput, options.trackerFilePath)
+
+  const shouldRemove = input.removeFromWatchlist ?? true
+  const removedFromWatchlist = shouldRemove
+    ? await deleteEntry(id, options.watchlistFilePath)
+    : false
+
+  return { trackerEntry, removedFromWatchlist }
 }

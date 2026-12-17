@@ -17,7 +17,7 @@ import {
   verticalListSortingStrategy,
 } from '@dnd-kit/sortable'
 import { CSS } from '@dnd-kit/utilities'
-import { GripVertical, Pencil, Trash2 } from 'lucide-react'
+import { GripVertical, Pencil, Send, Trash2 } from 'lucide-react'
 import { Badge } from '@/components/ui/badge'
 import { Button } from '@/components/ui/button'
 import { cn } from '@/lib/utils'
@@ -30,6 +30,7 @@ type RowProps = {
   reorderDisabled?: boolean
   selectedTags?: string[]
   onTagClick?: (tag: string) => void
+  onPromote: (entry: WatchlistEntry) => void
   onEdit: (entry: WatchlistEntry) => void
   onDelete: (entry: WatchlistEntry) => void
 }
@@ -40,6 +41,7 @@ function WatchlistRow({
   reorderDisabled = false,
   selectedTags = [],
   onTagClick,
+  onPromote,
   onEdit,
   onDelete,
 }: RowProps) {
@@ -97,13 +99,25 @@ function WatchlistRow({
       <span className="hidden min-w-0 flex-1 truncate text-sm text-muted-foreground md:block">
         {entry.whyInterested}
       </span>
-      <div className="ml-auto flex shrink-0 gap-1 opacity-0 transition-opacity group-hover:opacity-100 focus-within:opacity-100">
-        <Button variant="ghost" size="icon-sm" onClick={() => onEdit(entry)} aria-label="Edit">
-          <Pencil className="size-3.5" />
+      <div className="ml-auto flex shrink-0 items-center gap-1.5">
+        <Button
+          variant="outline"
+          size="sm"
+          onClick={() => onPromote(entry)}
+          aria-label={`Promote ${entry.companyName} to tracker`}
+          className="h-7 gap-1 px-2 text-xs"
+        >
+          <Send className="size-3" />
+          Promote
         </Button>
-        <Button variant="ghost" size="icon-sm" onClick={() => onDelete(entry)} aria-label="Delete">
-          <Trash2 className="size-3.5" />
-        </Button>
+        <div className="flex gap-1 opacity-0 transition-opacity group-hover:opacity-100 focus-within:opacity-100">
+          <Button variant="ghost" size="icon-sm" onClick={() => onEdit(entry)} aria-label="Edit">
+            <Pencil className="size-3.5" />
+          </Button>
+          <Button variant="ghost" size="icon-sm" onClick={() => onDelete(entry)} aria-label="Delete">
+            <Trash2 className="size-3.5" />
+          </Button>
+        </div>
       </div>
     </li>
   )
@@ -115,6 +129,7 @@ type Props = {
   selectedTags?: string[]
   onTagClick?: (tag: string) => void
   onReorder: (entries: WatchlistEntry[]) => void
+  onPromote: (entry: WatchlistEntry) => void
   onEdit: (entry: WatchlistEntry) => void
   onDelete: (entry: WatchlistEntry) => void
 }
@@ -125,6 +140,7 @@ export function WatchlistRows({
   selectedTags = [],
   onTagClick,
   onReorder,
+  onPromote,
   onEdit,
   onDelete,
 }: Props) {
@@ -152,6 +168,7 @@ export function WatchlistRows({
               reorderDisabled={reorderDisabled}
               selectedTags={selectedTags}
               onTagClick={onTagClick}
+              onPromote={onPromote}
               onEdit={onEdit}
               onDelete={onDelete}
             />

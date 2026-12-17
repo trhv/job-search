@@ -1,15 +1,22 @@
 'use client'
 
-import { LayoutGrid, List, Plus } from 'lucide-react'
+import { ArrowRight, CheckCircle2, LayoutGrid, List, Plus, X } from 'lucide-react'
+import Link from 'next/link'
 import { useEffect, useMemo, useState } from 'react'
 import { Badge } from '@/components/ui/badge'
 import { Button } from '@/components/ui/button'
+import { PromoteToTrackerDialog } from '@/components/watchlist/promote-to-tracker-dialog'
 import { WatchlistFormDialog } from '@/components/watchlist/watchlist-form-dialog'
 import { WatchlistCards } from '@/components/watchlist/watchlist-cards'
 import { WatchlistRows } from '@/components/watchlist/watchlist-rows'
 import { cn } from '@/lib/utils'
 import { filterByTags } from '@/lib/watchlist/tags'
-import type { WatchlistEntry, WatchlistEntryInput } from '@/lib/watchlist/types'
+import type {
+  PromoteWatchlistInput,
+  PromoteWatchlistResult,
+  WatchlistEntry,
+  WatchlistEntryInput,
+} from '@/lib/watchlist/types'
 
 type Layout = 'cards' | 'rows'
 
@@ -28,6 +35,9 @@ export default function WatchlistPage() {
   const [loading, setLoading] = useState(true)
   const [dialogOpen, setDialogOpen] = useState(false)
   const [editingEntry, setEditingEntry] = useState<WatchlistEntry | null>(null)
+  const [promoteDialogOpen, setPromoteDialogOpen] = useState(false)
+  const [promotingEntry, setPromotingEntry] = useState<WatchlistEntry | null>(null)
+  const [promotedResult, setPromotedResult] = useState<PromoteWatchlistResult | null>(null)
   const [layout, setLayout] = useState<Layout>('cards')
   const [selectedTags, setSelectedTags] = useState<string[]>([])
   const [reorderError, setReorderError] = useState<string | null>(null)
@@ -96,6 +106,26 @@ export default function WatchlistPage() {
   function openEditDialog(entry: WatchlistEntry) {
     setEditingEntry(entry)
     setDialogOpen(true)
+  }
+
+  function openPromoteDialog(entry: WatchlistEntry) {
+    setPromotingEntry(entry)
+    setPromoteDialogOpen(true)
+  }
+
+  async function handlePromote(entry: WatchlistEntry, input: PromoteWatchlistInput) {
+    const res = await fetch(`/api/watchlist/${entry.id}/promote`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(input),
+    })
+    if (!res.ok) {
+      const body = (await res.json().catch(() => null)) as { error?: string } | null
+      throw new Error(body?.error ?? `Failed to promote (HTTP ${res.status})`)
+    }
+    const result = (await res.json()) as PromoteWatchlistResult
+    setPromotedResult(result)
+    await refresh()
   }
 
   async function handleSubmit(input: WatchlistEntryInput) {
@@ -184,6 +214,52 @@ export default function WatchlistPage() {
 
       {reorderError && <p className="mb-4 text-sm text-destructive">{reorderError}</p>}
 
+      {promotedResult && (
+        <div
+          role="status"
+          className="mb-6 flex flex-wrap items-center justify-between gap-3 rounded-md border border-border bg-card px-4 py-3 text-sm"
+        >
+          <div className="flex items-center gap-2">
+            <CheckCircle2 className="size-4 shrink-0 text-emerald-500" />
+            <span>
+              Promoted{' '}
+              <span className="font-medium">{promotedResult.trackerEntry.companyName}</span> (
+              {promotedResult.trackerEntry.roleTitle}) to{' '}
+              <span className="font-medium">{promotedResult.trackerEntry.currentStage}</span>.
+            </span>
+          </div>
+          <div className="flex flex-wrap items-center gap-3">
+            <Link
+              href={`/tracker/${promotedResult.trackerEntry.id}`}
+              className="inline-flex items-center gap-1 text-xs font-medium text-primary underline-offset-4 hover:underline"
+            >
+              Open application
+              <ArrowRight className="size-3" />
+            </Link>
+            <Link
+              href={`/interview-prep/${promotedResult.trackerEntry.id}`}
+              className="text-xs font-medium text-muted-foreground underline-offset-4 hover:text-foreground hover:underline"
+            >
+              Interview prep
+            </Link>
+            <Link
+              href="/tracker"
+              className="text-xs font-medium text-muted-foreground underline-offset-4 hover:text-foreground hover:underline"
+            >
+              View tracker
+            </Link>
+            <Button
+              variant="ghost"
+              size="icon-sm"
+              onClick={() => setPromotedResult(null)}
+              aria-label="Dismiss notification"
+            >
+              <X className="size-3.5" />
+            </Button>
+          </div>
+        </div>
+      )}
+
       {loading ? (
         <p className="text-sm text-muted-foreground">Loading…</p>
       ) : layout === 'rows' && visibleEntries.length > 0 ? (
@@ -193,6 +269,7 @@ export default function WatchlistPage() {
           selectedTags={selectedTags}
           onTagClick={toggleTag}
           onReorder={handleReorder}
+          onPromote={openPromoteDialog}
           onEdit={openEditDialog}
           onDelete={handleDelete}
         />
@@ -201,6 +278,7 @@ export default function WatchlistPage() {
           entries={visibleEntries}
           selectedTags={selectedTags}
           onTagClick={toggleTag}
+          onPromote={openPromoteDialog}
           onEdit={openEditDialog}
           onDelete={handleDelete}
         />
@@ -211,6 +289,13 @@ export default function WatchlistPage() {
         onOpenChange={setDialogOpen}
         entry={editingEntry}
         onSubmit={handleSubmit}
+      />
+
+      <PromoteToTrackerDialog
+        open={promoteDialogOpen}
+        onOpenChange={setPromoteDialogOpen}
+        entry={promotingEntry}
+        onPromote={handlePromote}
       />
     </main>
   )
