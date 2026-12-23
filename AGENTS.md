@@ -1,6 +1,18 @@
-# CLAUDE.md
+# AGENTS.md
 
-This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
+This file provides guidance to AI agents when working with code in this repository.
+
+## Tickets (Trello)
+
+Whenever referencing, looking up, creating, or updating tickets/tasks for this
+project, always use the **Job Search** Trello board as the source of truth:
+
+- **Board:** `Job Search`
+- **URL:** https://trello.com/b/PgwTQ2uN/job-search
+- **Board ARI:** `ari:cloud:trello::board/workspace/6af36d9784ddb105dadd5adb/6af36f16af157074b2818bc1`
+- **Workspace:** `Private` (`ari:cloud:trello::workspace/6af36d9784ddb105dadd5adb`)
+- **Lists:** `ToDo`, `In Progress`, `Done`
+- **Title convention:** Job search tasks include `[Job Search]` in the card title.
 
 ## Status
 
