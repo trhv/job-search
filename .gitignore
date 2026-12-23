@@ -16,6 +16,8 @@
 # next.js
 /.next/
 /out/
+/public/static-data/
+/.next-static-api-backup/
 
 # production
 /build
