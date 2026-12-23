@@ -3,10 +3,11 @@ import type { TipEntry } from '@/lib/tips/types'
 
 vi.mock('@/lib/tips/service', () => ({
   deleteEntry: vi.fn(),
+  getEntry: vi.fn(),
   updateEntry: vi.fn(),
 }))
-import { deleteEntry, updateEntry } from '@/lib/tips/service'
-import { DELETE, PATCH } from './route'
+import { deleteEntry, getEntry, updateEntry } from '@/lib/tips/service'
+import { DELETE, GET, PATCH } from './route'
 
 function jsonRequest(body: unknown): Request {
   return new Request('https://example.com/api/tips/abc', {
@@ -18,6 +19,39 @@ function jsonRequest(body: unknown): Request {
 function params(id: string) {
   return { params: Promise.resolve({ id }) }
 }
+
+describe('GET /api/tips/[id]', () => {
+  beforeEach(() => {
+    vi.mocked(getEntry).mockReset()
+  })
+
+  it('returns the entry when found', async () => {
+    const entry: TipEntry = {
+      id: 'abc',
+      title: 'A title',
+      content: 'Some content',
+      createdAt: '2026-01-01T00:00:00.000Z',
+      updatedAt: '2026-01-01T00:00:00.000Z',
+    }
+    vi.mocked(getEntry).mockResolvedValue(entry)
+
+    const response = await GET(new Request('https://example.com/api/tips/abc'), params('abc'))
+
+    expect(response.status).toBe(200)
+    expect(await response.json()).toEqual(entry)
+  })
+
+  it('returns 404 when not found', async () => {
+    vi.mocked(getEntry).mockResolvedValue(null)
+
+    const response = await GET(
+      new Request('https://example.com/api/tips/missing'),
+      params('missing'),
+    )
+
+    expect(response.status).toBe(404)
+  })
+})
 
 describe('PATCH /api/tips/[id]', () => {
   beforeEach(() => {

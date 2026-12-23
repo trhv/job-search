@@ -10,6 +10,11 @@ export async function listEntries(filePath?: string): Promise<TipEntry[]> {
   return sortEntries(await readAll(filePath))
 }
 
+export async function getEntry(id: string, filePath?: string): Promise<TipEntry | null> {
+  const entries = await readAll(filePath)
+  return entries.find((entry) => entry.id === id) ?? null
+}
+
 export async function createEntry(input: TipEntryInput, filePath?: string): Promise<TipEntry> {
   const entries = await readAll(filePath)
   const now = new Date().toISOString()

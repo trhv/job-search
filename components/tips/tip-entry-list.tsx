@@ -1,11 +1,10 @@
 'use client'
 
 import { Eye, Pencil, Trash2 } from 'lucide-react'
-import { useState } from 'react'
+import Link from 'next/link'
 import { Badge } from '@/components/ui/badge'
 import { Button } from '@/components/ui/button'
 import type { TipEntry } from '@/lib/tips/types'
-import { TipViewDialog } from './tip-view-dialog'
 
 const CONTENT_CLAMP_THRESHOLD = 240
 
@@ -16,40 +15,33 @@ type Props = {
 }
 
 export function TipEntryList({ entries, onEdit, onDelete }: Props) {
-  const [viewingEntry, setViewingEntry] = useState<TipEntry | null>(null)
-
   if (entries.length === 0) {
     return <p className="text-sm text-muted-foreground">No tips yet.</p>
   }
 
   return (
     <div className="flex flex-col gap-3">
-      {entries.map((entry) => (
+      {entries.map((entry, index) => (
         <TipEntryRow
           key={entry.id}
+          number={index + 1}
           entry={entry}
-          onView={setViewingEntry}
           onEdit={onEdit}
           onDelete={onDelete}
         />
       ))}
-      <TipViewDialog
-        key={viewingEntry?.id}
-        entry={viewingEntry}
-        onOpenChange={(open) => !open && setViewingEntry(null)}
-      />
     </div>
   )
 }
 
 function TipEntryRow({
+  number,
   entry,
-  onView,
   onEdit,
   onDelete,
 }: {
+  number: number
   entry: TipEntry
-  onView: (entry: TipEntry) => void
   onEdit: (entry: TipEntry) => void
   onDelete: (entry: TipEntry) => void
 }) {
@@ -58,9 +50,23 @@ function TipEntryRow({
   return (
     <div className="nautical-card flex flex-col gap-2 rounded-[4px] border border-(--rule) p-4">
       <div className="flex items-start justify-between gap-4">
-        <p className="font-medium">{entry.title}</p>
+        <p className="font-medium">
+          <span className="mr-2 text-muted-foreground tabular-nums">{number}.</span>
+          <Link
+            href={`/tips/${entry.id}`}
+            className="transition-colors hover:text-primary hover:underline"
+          >
+            {entry.title}
+          </Link>
+        </p>
         <div className="flex shrink-0 gap-1">
-          <Button variant="ghost" size="icon-sm" onClick={() => onView(entry)} aria-label="View">
+          <Button
+            variant="ghost"
+            size="icon-sm"
+            aria-label="View"
+            nativeButton={false}
+            render={<Link href={`/tips/${entry.id}`} />}
+          >
             <Eye className="size-4" />
           </Button>
           <Button variant="ghost" size="icon-sm" onClick={() => onEdit(entry)} aria-label="Edit">
@@ -76,21 +82,22 @@ function TipEntryRow({
           </Button>
         </div>
       </div>
-      <p
-        className={`whitespace-pre-wrap text-sm text-muted-foreground ${
-          isLong ? 'line-clamp-4' : ''
-        }`}
-      >
-        {entry.content}
-      </p>
+      {entry.content && (
+        <p
+          className={`whitespace-pre-wrap text-sm text-muted-foreground ${
+            isLong ? 'line-clamp-4' : ''
+          }`}
+        >
+          {entry.content}
+        </p>
+      )}
       {isLong && (
-        <button
-          type="button"
-          onClick={() => onView(entry)}
+        <Link
+          href={`/tips/${entry.id}`}
           className="self-start text-xs font-medium text-primary hover:underline"
         >
           View full tip
-        </button>
+        </Link>
       )}
       {entry.category && (
         <div className="flex flex-wrap gap-1.5">

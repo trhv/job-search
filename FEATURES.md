@@ -98,6 +98,7 @@ manually. Cross-cutting features pull data from all others.
 ## Tips — `lib/tips/`
 
 - [x] Tips with title, content, optional category
+- [x] Dedicated detail page (`/tips/[id]`) replacing the modal dialog — Markdown rendering with auto-RTL direction for Hebrew content, Copy/Edit/Delete actions, Previous/Next tip navigation, and clickable numbered titles in the list
 
 ## Themes
 

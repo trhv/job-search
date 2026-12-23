@@ -2,7 +2,7 @@ import { mkdtemp, rm } from 'fs/promises'
 import { tmpdir } from 'os'
 import path from 'path'
 import { afterEach, beforeEach, describe, expect, it } from 'vitest'
-import { createEntry, deleteEntry, listEntries, updateEntry } from './service'
+import { createEntry, deleteEntry, getEntry, listEntries, updateEntry } from './service'
 import { readAll, writeAll } from './storage'
 import type { TipEntry, TipEntryInput } from './types'
 
@@ -98,5 +98,11 @@ describe('tips service', () => {
   it('returns false when deleting an unknown id', async () => {
     const deleted = await deleteEntry('missing-id', filePath)
     expect(deleted).toBe(false)
+  })
+
+  it('gets a single entry by id or returns null when missing', async () => {
+    const entry = await createEntry(baseInput, filePath)
+    expect(await getEntry(entry.id, filePath)).toEqual(entry)
+    expect(await getEntry('missing-id', filePath)).toBeNull()
   })
 })

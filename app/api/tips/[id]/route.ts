@@ -1,5 +1,5 @@
 import { NextResponse } from 'next/server'
-import { deleteEntry, updateEntry } from '@/lib/tips/service'
+import { deleteEntry, getEntry, updateEntry } from '@/lib/tips/service'
 import type { TipEntryInput } from '@/lib/tips/types'
 
 type Params = { params: Promise<{ id: string }> }
@@ -26,6 +26,15 @@ function parsePartialTipInput(body: unknown): Partial<TipEntryInput> | null {
   }
 
   return update
+}
+
+export async function GET(_request: Request, { params }: Params) {
+  const { id } = await params
+  const entry = await getEntry(id)
+  if (!entry) {
+    return NextResponse.json({ error: 'Not found' }, { status: 404 })
+  }
+  return NextResponse.json(entry)
 }
 
 export async function PATCH(request: Request, { params }: Params) {
