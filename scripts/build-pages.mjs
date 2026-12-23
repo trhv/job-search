@@ -254,6 +254,8 @@ async function main() {
     await rename(API_DIR, API_BACKUP_DIR)
     apiMoved = true
 
+    const buildId = String(Date.now())
+
     execFileSync('pnpm', ['exec', 'next', 'build'], {
       cwd: ROOT_DIR,
       stdio: 'inherit',
@@ -261,6 +263,7 @@ async function main() {
         ...process.env,
         NEXT_PUBLIC_STATIC_EXPORT: 'true',
         NEXT_PUBLIC_BASE_PATH: basePath,
+        NEXT_PUBLIC_STATIC_BUILD_ID: buildId,
       },
     })
 

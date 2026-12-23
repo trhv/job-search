@@ -4,14 +4,16 @@ import { resolveStaticApiRequest, type StaticSnapshot } from '@/lib/static-api'
 
 const IS_STATIC_EXPORT = process.env.NEXT_PUBLIC_STATIC_EXPORT === 'true'
 const STATIC_BASE_PATH = process.env.NEXT_PUBLIC_BASE_PATH ?? '/job-search'
+const STATIC_BUILD_ID = process.env.NEXT_PUBLIC_STATIC_BUILD_ID ?? ''
 
 let installed = false
 let snapshotPromise: Promise<StaticSnapshot> | null = null
 
 function loadSnapshot(nativeFetch: typeof window.fetch): Promise<StaticSnapshot> {
   if (!snapshotPromise) {
-    const url = `${STATIC_BASE_PATH}/static-data/snapshot.json`
-    snapshotPromise = nativeFetch(url).then((res) => {
+    const query = STATIC_BUILD_ID ? `?v=${encodeURIComponent(STATIC_BUILD_ID)}` : ''
+    const url = `${STATIC_BASE_PATH}/static-data/snapshot.json${query}`
+    snapshotPromise = nativeFetch(url, { cache: 'no-store' }).then((res) => {
       if (!res.ok) {
         throw new Error(`Failed to load static snapshot (${res.status})`)
       }

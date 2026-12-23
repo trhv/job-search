@@ -35,16 +35,19 @@ function formatDate(iso: string): string {
 
 const IS_STATIC_EXPORT = process.env.NEXT_PUBLIC_STATIC_EXPORT === 'true'
 const STATIC_BASE_PATH = process.env.NEXT_PUBLIC_BASE_PATH ?? '/job-search'
+const STATIC_BUILD_ID = process.env.NEXT_PUBLIC_STATIC_BUILD_ID ?? ''
 
 function buildPdfUrl(relativePath: string, params?: Record<string, string>): string {
   const encodedPath = relativePath
     .split('/')
     .map((segment) => encodeURIComponent(segment))
     .join('/')
-  const base = IS_STATIC_EXPORT
-    ? `${STATIC_BASE_PATH}/static-data/cv/${encodedPath}`
-    : `/api/cv/${encodedPath}`
-  if (!params || IS_STATIC_EXPORT) return base
+  if (IS_STATIC_EXPORT) {
+    const query = STATIC_BUILD_ID ? `?v=${encodeURIComponent(STATIC_BUILD_ID)}` : ''
+    return `${STATIC_BASE_PATH}/static-data/cv/${encodedPath}${query}`
+  }
+  const base = `/api/cv/${encodedPath}`
+  if (!params) return base
   const query = new URLSearchParams(params).toString()
   return query ? `${base}?${query}` : base
 }
